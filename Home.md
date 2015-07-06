@@ -9,7 +9,7 @@
 		// class definition goes here
 	}
 
-        class SomeClass : SomeSuperClass {
+     class SomeClass : SomeSuperClass {
 		// class definition goes here
 	}
 	```
