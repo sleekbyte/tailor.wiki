@@ -55,7 +55,7 @@
 	var someVariable = someValue
 	```
 
-* [Restrict redundant parentheses](https://github.com/alykhank/tailor/issues/72)
+* [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
 	- control flow constructs
 	```swift
 	if (x == 2) {
@@ -72,19 +72,76 @@
 	}
 	```
 
-	- `for`
-	- `while`
-	- `repeat while`
-	- `if`
-	- `switch`
-	- `guard`
+	- for loop
+	```swift
+	for (var i = 0; i < 10; i+=1) {
+
+	}
+	```
+
+	- while loop
+	```swift
+	while (SomeCondition) {
+
+	}
+	```
+
+	- repeat-while loop
+	```swift
+	repeat {
+
+	} while (SomeCondition)
+	```
+
+	- if statement
+	```swift
+	if (SomeCondition) {
+
+	}
+	```
+
+	- switch statement
+	```swift
+	switch (SomeData) {
+		default:
+			break
+	}
+	```
+
+	- guard clause
+	```swift
+	guard (true) else {  }
+	```
+
 	- exception handling constructs
-	- `throw`
-	- `catch`
-	- collections
-	- `array items`
-	- `dictionary items`
-	- `initializer`
+	```swift
+	do  {
+
+	} catch (SomeException) {
+
+	}
+	```
+
+	- throw statement
+	```swift
+	throw (SomeException)
+	```
+
+	- array items
+	```swift
+	var shoppingList: [String] = [("Eggs"), ("Milk")]
+	```
+	- dictionary items
+	```swift
+	var airports: [String: String] = [("YYZ"): ("Toronto Pearson"), ("DUB"): ("Dublin")]
+	```
+
+	- initializer patterns
+	```swift
+	var x: Int = (2)
+	var y: String = ("Sleekbyte")
+	var x = (2)
+	```
 
 * [Enforce naming convention for global and local constants](https://github.com/alykhank/tailor/issues/12)
 * [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
