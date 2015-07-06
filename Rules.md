@@ -56,6 +56,36 @@
 	```
 
 * [Restrict redundant parentheses](https://github.com/alykhank/tailor/issues/72)
+	- control flow constructs
+	```swift
+	if (x == 2) {
+		
+	}
+
+	else if (x == 1) {
+
+	}
+
+	switch (x) {
+		default:
+			break
+	}
+	```
+
+	- `for`
+	- `while`
+	- `repeat while`
+	- `if`
+	- `switch`
+	- `guard`
+	- exception handling constructs
+	- `throw`
+	- `catch`
+	- collections
+	- `array items`
+	- `dictionary items`
+	- `initializer`
+
 * [Enforce naming convention for global and local constants](https://github.com/alykhank/tailor/issues/12)
 * [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
 * [Flag "k" prefixed constants](https://github.com/alykhank/tailor/issues/11)
