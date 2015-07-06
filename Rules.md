@@ -44,6 +44,17 @@
 	}
 	```
 * [Enforce lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
+	- method and selector names
+	```swift
+	func someMethod() {
+			// method definition goes here
+	}
+	```
+	- variable names
+	```swift
+	var someVariable = someValue
+	```
+
 * [Restrict redundant parentheses](https://github.com/alykhank/tailor/issues/72)
 * [Enforce naming convention for global and local constants](https://github.com/alykhank/tailor/issues/12)
 * [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
