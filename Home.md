@@ -24,3 +24,14 @@
 * Please check the [Contribution Guidelines](https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md)
 
 ## External Resources
+| Tool  | License |
+| ------------- | ------------- |
+| [ANTLR 4.5](https://theantlrguy.atlassian.net/wiki/display/ANTLR4/ANTLR+4+Documentation)  | [The BSD License](http://www.antlr.org/license.html)  |
+| [Gradle](https://gradle.org)  | [Apache License, Version 2.0](http://gradle.org/license/) |
+| [Travis CI](https://travis-ci.org)| [Free for Open Source Projects] (https://travis-ci.com/plans) |
+| [Mockito](http://mockito.org) | [MIT](https://code.google.com/p/mockito/wiki/License) |
+| [JUnit](http://junit.org) | [Eclipse Public License 1.0](http://junit.org/license) |
+| [Java Hamcrest](http://hamcrest.org/JavaHamcrest/) | [The BSD 3-Clause License](http://opensource.org/licenses/BSD-3-Clause) |
+| [FindBugs](http://findbugs.sourceforge.net) | [GNU Lesser General Public License](http://findbugs.sourceforge.net/manual/license.html) | 
+| [Checkstyle](http://checkstyle.sourceforge.net) | [GNU Lesser General Public License](http://checkstyle.sourceforge.net/license.html)|
+| [PMD](http://pmd.sourceforge.net) | [BSD-style](http://pmd.sourceforge.net/pmd-5.3.2/license.html)|
