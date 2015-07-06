@@ -143,8 +143,7 @@
 	var x = (2)
 	```
 
-* [Enforce naming convention for global and local constants](https://github.com/alykhank/tailor/issues/12)
-	* [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
+* [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
 	```swift
 	// imports
 	import Foundation;
@@ -199,11 +198,13 @@
 
 	};
 
-	// Classes
+	// Class examples
+
 	class SomeClass {
 		let b = 2; // constants
 	};
 	```
+
 * [Flag "k" prefixed constants](https://github.com/alykhank/tailor/issues/11)
 * [Restrict number of lines per file and method](https://github.com/alykhank/tailor/issues/14)
 * [List import statements on separate lines](https://github.com/alykhank/tailor/issues/66)
