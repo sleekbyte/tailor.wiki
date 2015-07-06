@@ -144,7 +144,66 @@
 	```
 
 * [Enforce naming convention for global and local constants](https://github.com/alykhank/tailor/issues/12)
-* [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
+	* [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
+	```swift
+	// imports
+	import Foundation;
+
+	// enums
+	enum CompassPoint {
+		case North; // enum cases
+		case South;
+		case East;
+		case West;
+
+	};
+
+	// protocols
+	protocol SomeProtocol {
+		var fullName: String { get  }; // functions
+		func demo();
+		func dummy(f: Int);
+		func foo(bar: String, baz: Double);
+
+	};
+
+	// extensions
+	extension SomeType {
+		// new functionality to add to SomeType goes here
+	};
+
+	// structs
+	struct DemoStruct {
+		var x: String; // variables
+
+		func SomeFunc() {
+			// while loop
+			while true
+			{
+
+			};
+
+			// for loop
+			for ; ; {
+
+
+			};
+
+			// repeat while
+			repeat {
+
+
+			} while true;
+
+		};
+
+	};
+
+	// Classes
+	class SomeClass {
+		let b = 2; // constants
+	};
+	```
 * [Flag "k" prefixed constants](https://github.com/alykhank/tailor/issues/11)
 * [Restrict number of lines per file and method](https://github.com/alykhank/tailor/issues/14)
 * [List import statements on separate lines](https://github.com/alykhank/tailor/issues/66)
