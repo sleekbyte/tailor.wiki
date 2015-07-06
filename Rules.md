@@ -1,5 +1,15 @@
 
-* [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
+# Rules
+* [UpperCamelCase naming](#uppercamelcase-naming)
+* [lowerCamelCase naming](#lowercamelcase-naming)
+* [Flag redundant parentheses](#flag-redundant-parentheses)
+* [Flag semicolon terminated statements](#flag-semicolon-terminated-statements)
+* [Flag "k" prefixed constants](#flag-k-prefixed-constants]
+* [Restrict number of lines per file and method](#restrict-number-of-lines-per-file-and-method)
+* [One line imports](#one-line-imports)
+* [New-line terminated source file](#newline-terminated-source-file)
+
+### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
 
 	- class names
 	```swift
@@ -43,7 +53,7 @@
 		// protocol definition goes here
 	}
 	```
-* [Enforce lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
+### [lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
 	- method and selector names
 	```swift
 	func someMethod() {
@@ -55,7 +65,7 @@
 	var someVariable = someValue
 	```
 
-* [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
+### [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
 	- control flow constructs
 	```swift
 	if (x == 2) {
@@ -143,7 +153,7 @@
 	var x = (2)
 	```
 
-* [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
+### [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
 	```swift
 	// imports
 	import Foundation;
@@ -205,7 +215,7 @@
 	};
 	```
 
-* [Flag "k" prefixed constants](https://github.com/alykhank/tailor/issues/11)
-* [Restrict number of lines per file and method](https://github.com/alykhank/tailor/issues/14)
-* [List import statements on separate lines](https://github.com/alykhank/tailor/issues/66)
-* [Ensure that swift source files end with a newline character](https://github.com/alykhank/tailor/issues/67)
+### [Flag "k" prefixed constants](https://github.com/alykhank/tailor/issues/11)
+### [Restrict number of lines per file and method](https://github.com/alykhank/tailor/issues/14)
+### [One line imports](https://github.com/alykhank/tailor/issues/66)
+### [New-line terminated source file](https://github.com/alykhank/tailor/issues/67)
