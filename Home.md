@@ -1,4 +1,4 @@
-**Welcome to the tailor wiki!**
+**Welcome to the Tailor wiki!**
 
 ## Features
 * [Rules](https://github.com/alykhank/tailor/wiki/Rules)
