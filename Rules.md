@@ -169,63 +169,64 @@ var x = (2)
 ```
 
 ### [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
+* imports
 ```swift
-// imports
 import Foundation;
-
-// enums
+```
+* enums and enum cases
+```swift
 enum CompassPoint {
-	case North; // enum cases
+	case North;
 	case South;
 	case East;
 	case West;
-
-
 };
-
-// protocols
+```
+* protocols
+```swift
 protocol SomeProtocol {
-	var fullName: String { get   }; // functions
-	func demo();
-	func dummy(f: Int);
-	func foo(bar: String, baz: Double);
+	var SomeMethod: String { get };
+	func SomeMethod();
+	func SomeMethod(f: Int);
+	func SomeMethod(bar: String, baz: Double);
 };
-
-// extensions
+```
+* extensions
+```swift
 extension SomeType {
 
 };
-
-// structs
+```
+* structs
+```swift
 struct DemoStruct {
-var x: String; // variables
-
-	func SomeFunc() {
-		// while loop
-		while true
-		{
-
-		};
-
-		// for loop
-		for ; ; {
-
-		};
-
-		// repeat while
-		repeat {
-
-		} while true;
-
-	}
+        var x: String; // variables
 };
-
-// Class examples
-
+```
+* classes
+```swift
 class SomeClass {
 	let b = 2; // constants
 };
 ```
+* loops
+```swift
+// while loop
+while true
+{
+
+};
+
+// for loop
+for ; ; {
+	};
+
+// repeat while
+repeat {
+
+} while true;
+```
+
 ### [Flag "k" prefixed constants](https://github.com/alykhank/tailor/issues/11)
 ```swift
 // List examples here
