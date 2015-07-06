@@ -4,7 +4,7 @@
 * [lowerCamelCase naming](#lowercamelcase-naming)
 * [Flag redundant parentheses](#flag-redundant-parentheses)
 * [Flag semicolon terminated statements](#flag-semicolon-terminated-statements)
-* [Flag "k" prefixed constants](#flag-k-prefixed-constants]
+* [Flag k prefixed constants](#flag-k-prefixed-constants]
 * [Restrict number of lines per file and method](#restrict-number-of-lines-per-file-and-method)
 * [One line imports](#one-line-imports)
 * [New-line terminated source file](#newline-terminated-source-file)
@@ -215,7 +215,7 @@
 	};
 	```
 
-### [Flag "k" prefixed constants](https://github.com/alykhank/tailor/issues/11)
+### [Flag k prefixed constants](https://github.com/alykhank/tailor/issues/11)
 ### [Restrict number of lines per file and method](https://github.com/alykhank/tailor/issues/14)
 ### [One line imports](https://github.com/alykhank/tailor/issues/66)
 ### [New-line terminated source file](https://github.com/alykhank/tailor/issues/67)
