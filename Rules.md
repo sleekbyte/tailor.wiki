@@ -13,21 +13,16 @@
 ```swift
 class SomeClass {
 	// class definition goes here
-
 }
 
 class SomeClass : SomeSuperClass {
 	// class definition goes here
-
-
-
 }
 ```
 - enumeration types
 ```swift
 enum SomeEnumeration {
 	// enumeration definition goes here
-
 }
 ```
 
@@ -35,10 +30,9 @@ enum SomeEnumeration {
 ```swift
 enum CompassPoint {
 	case North
-		case South
-		case East
-		case West
-
+	case South
+	case East
+	case West
 }
 ```
 
@@ -46,7 +40,6 @@ enum CompassPoint {
 ```swift
 struct SomeStructure {
 	// structure definition goes here
-
 }
 ```
 
@@ -54,7 +47,6 @@ struct SomeStructure {
 ```swift
 protocol SomeProtocol {
 	// protocol definition goes here
-
 }
 ```
 ### [lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
@@ -62,7 +54,6 @@ protocol SomeProtocol {
 ```swift
 func someMethod() {
 	// method definition goes here
-
 }
 ```
 - variable names
@@ -75,25 +66,21 @@ var someVariable = someValue
 ```swift
 if (x == 2) {
 
-
 }
 
 else if (x == 1) {
-
 
 }
 
 switch (x) {
 	default:
 		break
-
 }
 ```
 
 - for loop
 ```swift
 for (var i = 0; i < 10; i+=1) {
-
 
 }
 ```
@@ -102,7 +89,6 @@ for (var i = 0; i < 10; i+=1) {
 ```swift
 while (SomeCondition) {
 
-
 }
 ```
 
@@ -110,14 +96,12 @@ while (SomeCondition) {
 ```swift
 repeat {
 
-
 } while (SomeCondition)
 ```
 
 - if statement
 ```swift
 if (SomeCondition) {
-
 
 }
 ```
@@ -127,7 +111,6 @@ if (SomeCondition) {
 switch (SomeData) {
 	default:
 		break
-
 }
 ```
 
@@ -140,9 +123,7 @@ guard (true) else {   }
 ```swift
 do  {
 
-
 } catch (SomeException) {
-
 
 }
 ```
@@ -219,7 +200,7 @@ while true
 
 // for loop
 for ; ; {
-	};
+};
 
 // repeat while
 repeat {
