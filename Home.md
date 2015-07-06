@@ -2,47 +2,53 @@
 
 ## Features
 * Rules
-  * [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
-	- class names
-	```swift
-	class SomeClass {
-		// class definition goes here
-	}
+	* [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
+		- class names
+		```swift
+		class SomeClass {
+			// class definition goes here
 
-     class SomeClass : SomeSuperClass {
-		// class definition goes here
-	}
-	```
-	- enumeration types
-	```swift
-	enum SomeEnumeration {
-		// enumeration definition goes here
-	}
-	```
+		}
 
-	- enumeration values
-	```swift
-	enum CompassPoint {
-		case North
-			case South
-			case East
-			case West
-	}
-	```
+		class SomeClass : SomeSuperClass {
+			// class definition goes here
 
-	- struct names
-	```swift
-	struct SomeStructure {
-		// structure definition goes here
-	}
-	```
+		}
+		```
+		- enumeration types
+		```swift
+		enum SomeEnumeration {
+			// enumeration definition goes here
 
-	- protocol names
-	```swift
-	protocol SomeProtocol {
-		// protocol definition goes here
-	}
-	```
+		}
+		```
+
+		- enumeration values
+		```swift
+		enum CompassPoint {
+			case North
+				case South
+				case East
+				case West
+
+		}
+		```
+
+		- struct names
+		```swift
+		struct SomeStructure {
+			// structure definition goes here
+
+		}
+		```
+
+		- protocol names
+		```swift
+		protocol SomeProtocol {
+			// protocol definition goes here
+
+		}
+		```
   * [Enforce lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
   * [Restrict redundant parentheses](https://github.com/alykhank/tailor/issues/72)
   * [Enforce naming convention for global and local constants](https://github.com/alykhank/tailor/issues/12)
