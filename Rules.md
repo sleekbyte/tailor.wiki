@@ -1,5 +1,3 @@
-
-# Rules
 * [UpperCamelCase naming](#uppercamelcase-naming)
 * [lowerCamelCase naming](#lowercamelcase-naming)
 * [Flag redundant parentheses](#flag-redundant-parentheses)
