@@ -5,7 +5,7 @@
 * [Flag "k" prefixed constants](#flag-k-prefixed-constants)
 * [Restrict number of lines per file and method](#restrict-number-of-lines-per-file-and-method)
 * [One line imports](#one-line-imports)
-* [New-line terminated source file](#newline-terminated-source-file)
+* [Newline terminated source file](#newline-terminated-source-file)
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
 
@@ -220,7 +220,5 @@ repeat {
 ```swift
 // List examples here
 ```
-### [New-line terminated source file](https://github.com/alykhank/tailor/issues/67)
-```swift
-// List examples here
-```
+### [Newline terminated source file](https://github.com/alykhank/tailor/issues/67)
+Verify that source files terminate with a '\n' character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
