@@ -1,6 +1,7 @@
 * [UpperCamelCase naming](#uppercamelcase-naming)
 * [lowerCamelCase naming](#lowercamelcase-naming)
 * [Flag redundant parentheses](#flag-redundant-parentheses)
+* [One true brace style](#one-true-brace-style)
 * [Flag semicolon terminated statements](#flag-semicolon-terminated-statements)
 * [Flag "k" prefixed constants](#flag-k-prefixed-constants)
 * [Restrict number of lines per file and method](#restrict-number-of-lines-per-file-and-method)
@@ -147,6 +148,134 @@ var airports: [String: String] = [("YYZ"): ("Toronto Pearson"), ("DUB"): ("Dubli
 var x: Int = (2)
 var y: String = ("Sleekbyte")
 var x = (2)
+```
+
+### [One true brace style](https://github.com/alykhank/tailor/issues/86)
+* class
+**Preferred**
+```swift
+class SomeClass {
+}
+
+class SomeClass: SomeSuperClass {
+}
+```
+**Not Preferred**
+```swift
+class SomeClass
+{
+}
+
+class SomeClass: SomeSuperClass
+{
+}
+```
+
+* struct
+**Preferred**
+```swift
+struct SomeStruct {
+}
+
+struct SomeStruct : SomeParentStruct {
+}
+```
+**Not Preferred**
+```swift
+struct SomeStruct
+{
+}
+
+struct SomeStruct : SomeParentStruct
+{
+}
+```
+
+* function
+**Preferred**
+```swift
+func someMethod() {
+}
+
+func someOtherFunction () -> () {
+}
+```
+
+**Not Preferred**
+```swift
+func someMethod()
+{
+}
+
+func someOtherFunction () -> ()
+{
+}
+```
+
+* conditional
+**Preferred**
+```swift
+
+```
+
+**Not Preferred**
+```swift
+
+```
+
+* loops
+**Preferred**
+```swift
+
+```
+
+**Not Preferred**
+```swift
+
+```
+
+* initializer
+**Preferred**
+```swift
+
+```
+
+**Not Preferred**
+```swift
+
+```
+
+* protocol
+**Preferred**
+```swift
+
+```
+
+**Not Preferred**
+```swift
+
+```
+
+* enum
+**Preferred**
+```swift
+
+```
+
+**Not Preferred**
+```swift
+
+```
+
+* closure
+**Preferred**
+```swift
+
+```
+
+**Not Preferred**
+```swift
+
 ```
 
 ### [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
