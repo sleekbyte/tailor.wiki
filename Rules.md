@@ -255,11 +255,25 @@ func someOtherFunction () -> ()
 
 **Preferred**
 ```swift
+protocol SomeProtocol {
 
+}
+
+protocol SomeOtherProtocol : X {
+
+}
 ```
 
 **Not Preferred**
 ```swift
+protocol SomeProtocol
+{
+
+}
+
+protocol SomeOtherProtocol : X
+{
+}
 
 ```
 
@@ -267,12 +281,41 @@ func someOtherFunction () -> ()
 
 **Preferred**
 ```swift
+enum SomeEnum {
+    case A, B, C, D
+}
 
+enum SomeEnum {
+    case A
+    case B
+    case C
+    case D
+}
+
+enum SomeEnum: Int {
+    case A, B, C = 5, D
+}
 ```
 
 **Not Preferred**
 ```swift
+enum SomeEnum
+{
+    case A, B, C, D
+}
 
+enum SomeEnum
+{
+    case A
+    case B
+    case C
+    case D
+}
+
+enum SomeEnum: Int
+{
+    case A, B, C = 5, D
+}
 ```
 
 * closure
