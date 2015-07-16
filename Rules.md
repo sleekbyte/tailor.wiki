@@ -266,6 +266,7 @@ repeat
 ```
 
 - if statement
+
 **Preferred**
 ```swift
 if SomeCondition {
