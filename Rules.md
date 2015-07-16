@@ -215,28 +215,90 @@ func someOtherFunction () -> ()
 }
 ```
 
-* conditional
+- for loop
 
 **Preferred**
 ```swift
+for (var i = 0; i < 10; i+=1) {
 
+}
 ```
 
 **Not Preferred**
 ```swift
+for (var i = 0; i < 10; i+=1)
+{
 
+}
 ```
 
-* loops
-
+- while loop
 **Preferred**
 ```swift
+while (SomeCondition) {
 
+}
 ```
 
 **Not Preferred**
 ```swift
+while (SomeCondition)
+{
 
+}
+```
+
+- repeat-while loop
+
+**Preferred**
+```swift
+repeat {
+
+} while (SomeCondition)
+```
+
+**Not Preferred**
+```swift
+repeat
+{
+
+} while (SomeCondition)
+```
+
+- if statement
+**Preferred**
+```swift
+if (SomeCondition) {
+
+}
+```
+
+**Not Preferred**
+```swift
+if (SomeCondition)
+{
+
+}
+```
+
+
+- switch statement
+
+**Preferred**
+```swift
+switch (SomeData) {
+	default:
+		break
+}
+```
+
+**Not Preferred**
+```swift
+switch (SomeData)
+{
+	default:
+		break
+}
 ```
 
 * initializer
