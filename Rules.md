@@ -152,6 +152,7 @@ var x = (2)
 
 ### [One true brace style](https://github.com/alykhank/tailor/issues/86)
 * class
+
 **Preferred**
 ```swift
 class SomeClass {
@@ -172,6 +173,7 @@ class SomeClass: SomeSuperClass
 ```
 
 * struct
+
 **Preferred**
 ```swift
 struct SomeStruct {
@@ -192,6 +194,7 @@ struct SomeStruct : SomeParentStruct
 ```
 
 * function
+
 **Preferred**
 ```swift
 func someMethod() {
@@ -213,6 +216,7 @@ func someOtherFunction () -> ()
 ```
 
 * conditional
+
 **Preferred**
 ```swift
 
@@ -224,6 +228,7 @@ func someOtherFunction () -> ()
 ```
 
 * loops
+
 **Preferred**
 ```swift
 
@@ -235,6 +240,7 @@ func someOtherFunction () -> ()
 ```
 
 * initializer
+
 **Preferred**
 ```swift
 
@@ -246,6 +252,7 @@ func someOtherFunction () -> ()
 ```
 
 * protocol
+
 **Preferred**
 ```swift
 
@@ -257,6 +264,7 @@ func someOtherFunction () -> ()
 ```
 
 * enum
+
 **Preferred**
 ```swift
 
@@ -268,6 +276,7 @@ func someOtherFunction () -> ()
 ```
 
 * closure
+
 **Preferred**
 ```swift
 
