@@ -243,12 +243,19 @@ func someOtherFunction () -> ()
 
 **Preferred**
 ```swift
-
+init(someParameter:Double, someOtherParameter:Double) {
+   self.someMember = someParameter
+   self.someOtherMember = someOtherParameter
+}
 ```
 
 **Not Preferred**
 ```swift
-
+init(someParameter:Double, someOtherParameter:Double)
+{
+   self.someMember = someParameter
+   self.someOtherMember = someOtherParameter
+}
 ```
 
 * protocol
