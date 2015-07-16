@@ -219,14 +219,14 @@ func someOtherFunction () -> ()
 
 **Preferred**
 ```swift
-for (var i = 0; i < 10; i+=1) {
+for var i = 0; i < 10; i+=1 {
 
 }
 ```
 
 **Not Preferred**
 ```swift
-for (var i = 0; i < 10; i+=1)
+for var i = 0; i < 10; i+=1
 {
 
 }
@@ -235,14 +235,14 @@ for (var i = 0; i < 10; i+=1)
 - while loop
 **Preferred**
 ```swift
-while (SomeCondition) {
+while SomeCondition {
 
 }
 ```
 
 **Not Preferred**
 ```swift
-while (SomeCondition)
+while SomeCondition
 {
 
 }
@@ -254,7 +254,7 @@ while (SomeCondition)
 ```swift
 repeat {
 
-} while (SomeCondition)
+} while SomeCondition
 ```
 
 **Not Preferred**
@@ -262,20 +262,20 @@ repeat {
 repeat
 {
 
-} while (SomeCondition)
+} while SomeCondition
 ```
 
 - if statement
 **Preferred**
 ```swift
-if (SomeCondition) {
+if SomeCondition {
 
 }
 ```
 
 **Not Preferred**
 ```swift
-if (SomeCondition)
+if SomeCondition
 {
 
 }
@@ -286,7 +286,7 @@ if (SomeCondition)
 
 **Preferred**
 ```swift
-switch (SomeData) {
+switch SomeData {
 	default:
 		break
 }
@@ -294,7 +294,7 @@ switch (SomeData) {
 
 **Not Preferred**
 ```swift
-switch (SomeData)
+switch SomeData
 {
 	default:
 		break
