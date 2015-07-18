@@ -2,6 +2,7 @@
 * [lowerCamelCase naming](#lowercamelcase-naming)
 * [Flag redundant parentheses](#flag-redundant-parentheses)
 * [One true brace style](#one-true-brace-style)
+* [Flag force casts](#flag-force-casts)
 * [Flag semicolon terminated statements](#flag-semicolon-terminated-statements)
 * [Flag "k" prefixed constants](#flag-k-prefixed-constants)
 * [Restrict number of lines per file and method](#restrict-number-of-lines-per-file-and-method)
@@ -60,6 +61,21 @@ func someMethod() {
 - variable names
 ```swift
 var someVariable = someValue
+```
+
+### [Flag force casts](https://github.com/alykhank/tailor/issues/114)
+
+**Preferred**
+```swift
+if let movie = item as? Movie {
+    print("Movie: '\(movie.name)', dir. \(movie.director)")
+}
+```
+
+**Not Preferred**
+```swift
+let movie = item as! Movie
+print("Movie: '\(movie.name)', dir. \(movie.director)")
 ```
 
 ### [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
