@@ -6,6 +6,7 @@
 * [Flag semicolon terminated statements](#flag-semicolon-terminated-statements)
 * [Flag "k-prefixed" constants](#flag-k-prefixed-constants)
 * [Restrict number of lines per file and method](#restrict-number-of-lines-per-file-and-method)
+* [Restrict lengths of lines and construct names](#restrict-lengths-of-lines-and-construct-names)
 * [One line imports](#one-line-imports)
 * [Newline terminated source file](#newline-terminated-source-file)
 
@@ -491,9 +492,27 @@ let kMaxHeight = 42
 ```swift
 // List examples here
 ```
+
+### [Restrict lengths of lines and construct names](https://github.com/alykhank/tailor/issues/13)
+Enforce a character limit on the length of each line, and names of:
+* classes
+* enums
+* enumcases
+* structs
+* protocols
+* elements
+* functions
+* labels
+* setters
+* typealiases
+* types
+* variables
+* constants
+
 ### [One line imports](https://github.com/alykhank/tailor/issues/66)
 ```swift
 // List examples here
 ```
+
 ### [Newline terminated source file](https://github.com/alykhank/tailor/issues/67)
 Verify that source files terminate with a '\n' character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
