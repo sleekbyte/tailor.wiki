@@ -7,7 +7,7 @@
 * [Flag "k-prefixed" constants](#flag-k-prefixed-constants)
 * [Restrict number of lines per file and construct body](#restrict-number-of-lines-per-file-and-construct-body)
 * [Restrict lengths of lines and construct names](#restrict-lengths-of-lines-and-construct-names)
-* [One line imports](#one-line-imports)
+* [One import per line](#one-import-per-line)
 * [Newline terminated source file](#newline-terminated-source-file)
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
@@ -533,9 +533,16 @@ For example, limiting names to 10 characters would trigger a violation for the f
 let my12CharName = 42
 ```
 
-### [One line imports](https://github.com/alykhank/tailor/issues/66)
+### [One import per line](https://github.com/alykhank/tailor/issues/66)
+**Preferred:**
 ```swift
-// List examples here
+import Foundation
+import Cocoa
+```
+
+**Not Preferred:**
+```swift
+import Foundation; import Cocoa
 ```
 
 ### [Newline terminated source file](https://github.com/alykhank/tailor/issues/67)
