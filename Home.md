@@ -17,6 +17,7 @@
 | Tool  | License |
 | ------------- | ------------- |
 | [ANTLR 4.5](https://theantlrguy.atlassian.net/wiki/display/ANTLR4/Home)  | [The BSD License](http://www.antlr.org/license.html)  |
+| [Apache Commons CLI](http://commons.apache.org/proper/commons-cli/) | [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0) |
 | [Gradle](https://gradle.org)  | [Apache License, Version 2.0](http://gradle.org/license/) |
 | [Travis CI](https://travis-ci.org)| [Free for Open Source Projects] (https://travis-ci.com/plans) |
 | [Mockito](http://mockito.org) | [MIT](https://code.google.com/p/mockito/wiki/License) |
