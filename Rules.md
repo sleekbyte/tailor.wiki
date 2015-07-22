@@ -8,7 +8,7 @@
 * [Restrict number of lines per file and construct body](#restrict-number-of-lines-per-file-and-construct-body)
 * [Restrict lengths of lines and construct names](#restrict-lengths-of-lines-and-construct-names)
 * [One import per line](#one-import-per-line)
-* [Newline terminated source file](#newline-terminated-source-file)
+* [Single newline at end of source file](#single-newline-at-end-of-source-file)
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
 
@@ -534,16 +534,32 @@ let my12CharName = 42
 ```
 
 ### [One import per line](https://github.com/alykhank/tailor/issues/66)
-**Preferred:**
+**Preferred**
 ```swift
 import Foundation
 import Cocoa
 ```
 
-**Not Preferred:**
+**Not Preferred**
 ```swift
 import Foundation; import Cocoa
 ```
 
-### [Newline terminated source file](https://github.com/alykhank/tailor/issues/67)
-Verify that source files terminate with a '\n' character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
+### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/67)
+Verify that source files terminate with a `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
+
+Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
+
+**Preferred**
+```swift
+let myConstant = 42¬
+```
+**Not Preferred**
+```swift
+let myConstant = 42
+```
+```swift
+let myConstant = 42¬
+¬
+¬
+```
