@@ -5,7 +5,7 @@
 * [Flag force casts](#flag-force-casts)
 * [Flag semicolon terminated statements](#flag-semicolon-terminated-statements)
 * [Flag "k-prefixed" constants](#flag-k-prefixed-constants)
-* [Restrict number of lines per file and method](#restrict-number-of-lines-per-file-and-method)
+* [Restrict number of lines per file and construct body](#restrict-number-of-lines-per-file-and-construct-body)
 * [Restrict lengths of lines and construct names](#restrict-lengths-of-lines-and-construct-names)
 * [One line imports](#one-line-imports)
 * [Newline terminated source file](#newline-terminated-source-file)
@@ -488,12 +488,31 @@ let MaxHeight = 42
 let kMaxHeight = 42
 ```
 
-### [Restrict number of lines per file and method](https://github.com/alykhank/tailor/issues/14)
+### [Restrict number of lines per file and construct body](https://github.com/alykhank/tailor/issues/14)
+```bash
+tailor [--max-file-length <x>]
+tailor [--max-class-length <x>]
+tailor [--max-closure-length <x>]
+tailor [--max-funtion-length <x>]
+tailor [--max-struct-length <x>]
+```
+
+Enforce a line limit on the lengths of files, and class, closure, function, or struct bodies.
+
+For example, limiting structs to 2 lines would trigger a violation for the following 3 line struct:
 ```swift
-// List examples here
+1 struct ThreeLineStruct {
+2     // This struct spans from lines 1-4.
+3
+4 }
 ```
 
 ### [Restrict lengths of lines and construct names](https://github.com/alykhank/tailor/issues/13)
+```bash
+tailor [-l <x>|--max-line-length <x>]
+tailor [--max-name-length <x>]
+```
+
 Enforce a character limit on the length of each line, and names of:
 * classes
 * enums
@@ -508,6 +527,11 @@ Enforce a character limit on the length of each line, and names of:
 * types
 * variables
 * constants
+
+For example, limiting names to 10 characters would trigger a violation for the following 12 character constant name:
+```swift
+let my12CharName = 42
+```
 
 ### [One line imports](https://github.com/alykhank/tailor/issues/66)
 ```swift
