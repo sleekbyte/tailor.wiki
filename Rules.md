@@ -4,7 +4,7 @@
 * [One true brace style](#one-true-brace-style)
 * [Flag force casts](#flag-force-casts)
 * [Flag semicolon terminated statements](#flag-semicolon-terminated-statements)
-* [Flag "k" prefixed constants](#flag-k-prefixed-constants)
+* [Flag "k-prefixed" constants](#flag-k-prefixed-constants)
 * [Restrict number of lines per file and method](#restrict-number-of-lines-per-file-and-method)
 * [One line imports](#one-line-imports)
 * [Newline terminated source file](#newline-terminated-source-file)
@@ -475,10 +475,18 @@ repeat {
 } while true;
 ```
 
-### [Flag "k" prefixed constants](https://github.com/alykhank/tailor/issues/11)
+### [Flag "k-prefixed" constants](https://github.com/alykhank/tailor/issues/11)
+**Preferred**
 ```swift
-// List examples here
+let maxHeight = 42
+let MaxHeight = 42
 ```
+
+**Not Preferred**
+```swift
+let kMaxHeight = 42
+```
+
 ### [Restrict number of lines per file and method](https://github.com/alykhank/tailor/issues/14)
 ```swift
 // List examples here
