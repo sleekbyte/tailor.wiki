@@ -1,11 +1,11 @@
 # Menu
 * [Wiki][wiki]
-* [Home][home]
 * [Rules][rules]
-* [Contribution guidelines][contribution]
+* [Source code][home]
+* [Guidelines for contributing][contribution]
 
 
 [wiki]: https://github.com/alykhank/tailor/wiki
-[home]: https://github.com/alykhank/tailor
 [rules]: https://github.com/alykhank/tailor/wiki/Rules
+[home]: https://github.com/alykhank/tailor
 [contribution]: https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md
