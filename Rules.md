@@ -8,6 +8,7 @@
 * [Restrict number of lines per file and construct body](#restrict-number-of-lines-per-file-and-construct-body)
 * [Restrict lengths of lines and construct names](#restrict-lengths-of-lines-and-construct-names)
 * [One import per line](#one-import-per-line)
+* [Flag leading whitespace in a file](#flag-leading-whitespace-in-a-file)
 * [Single newline at end of source file](#single-newline-at-end-of-source-file)
 * [Flag trailing whitespace](#flag-trailing-whitespace)
 
@@ -546,6 +547,21 @@ import Cocoa
 import Foundation; import Cocoa
 ```
 
+### [Flag leading whitespace in a file](https://github.com/alykhank/tailor/issues/115)
+**Preferred**
+```swift
+1 import Foundation
+```
+
+**Not Preferred**
+```swift
+1 ¬
+2 import Foundation
+```
+```swift
+1 ••import Foundation
+```
+
 ### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/122)
 Verify that source files terminate with a `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
 
@@ -554,16 +570,18 @@ Swift source files should terminate with exactly 1 `\n` character, not 0 nor mor
 **Preferred**
 ```swift
 let myConstant = 42¬
+<EOF>
 ```
 
 **Not Preferred**
 ```swift
-let myConstant = 42
+let myConstant = 42<EOF>
 ```
 ```swift
 let myConstant = 42¬
 ¬
 ¬
+<EOF>
 ```
 
 ### [Flag trailing whitespace](https://github.com/alykhank/tailor/issues/113)
