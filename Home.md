@@ -7,7 +7,7 @@
 
 * [Java version 8 update 45](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 * [Homebrew](http://brew.sh)
-* [Gradle 2.4](https://gradle.org) (optional) 
+* [Gradle](https://gradle.org) (optional) 
 
 ## Developers
 
