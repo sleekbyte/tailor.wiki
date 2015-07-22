@@ -9,6 +9,7 @@
 * [Restrict lengths of lines and construct names](#restrict-lengths-of-lines-and-construct-names)
 * [One import per line](#one-import-per-line)
 * [Single newline at end of source file](#single-newline-at-end-of-source-file)
+* [Flag trailing whitespace](#flag-trailing-whitespace)
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
 
@@ -545,7 +546,7 @@ import Cocoa
 import Foundation; import Cocoa
 ```
 
-### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/67)
+### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/122)
 Verify that source files terminate with a `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
 
 Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
@@ -554,6 +555,7 @@ Swift source files should terminate with exactly 1 `\n` character, not 0 nor mor
 ```swift
 let myConstant = 42¬
 ```
+
 **Not Preferred**
 ```swift
 let myConstant = 42
@@ -562,4 +564,15 @@ let myConstant = 42
 let myConstant = 42¬
 ¬
 ¬
+```
+
+### [Flag trailing whitespace](https://github.com/alykhank/tailor/issues/113)
+**Preferred**
+```swift
+let number = 42¬
+```
+
+**Not Preferred**
+```swift
+let number = 42••¬
 ```
