@@ -13,6 +13,7 @@
 * [Flag trailing whitespace](#flag-trailing-whitespace)
 * [Whitespace around colon](#whitespace-around-colon)
 * [Whitespace around arrow](#whitespace-around-arrow)
+* [Whitespace between construct and opening brace](#whitespace-between-construct-and-opening-brace)
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
 
@@ -796,3 +797,26 @@ func something() -> (Int, Int)  -> (Int) {
   // do something
 }
 ```
+
+### [Whitespace between construct and opening brace](https://github.com/alykhank/tailor/issues/89)
+
+Single whitespace preferred between construct and opening brace.
+
+**Preferred**
+```swift
+func helloWorld {
+ // do something
+}
+```
+
+**Not Preferred**
+```swift
+func helloWorld{
+    // do something
+}
+
+class helloWorld     {
+    var message: String
+}
+```
+
