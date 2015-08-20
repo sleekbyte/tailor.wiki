@@ -11,6 +11,7 @@
 * [Flag leading whitespace in a file](#flag-leading-whitespace-in-a-file)
 * [Single newline at end of source file](#single-newline-at-end-of-source-file)
 * [Flag trailing whitespace](#flag-trailing-whitespace)
+* [Whitespace around colon](#whitespace-around-colon)
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
 
@@ -593,4 +594,124 @@ let number = 42¬
 **Not Preferred**
 ```swift
 let number = 42••¬
+```
+
+### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
+
+#### No whitespace preceding colon, exactly one whitespace after colon
+
+_Variable declarations_
+
+**Preferred**
+```swift
+var x: Int = 2
+```
+**Not Preferred**
+```swift
+var x : Int
+var y:   String
+```
+_Dictionary literals and types_
+
+**Preferred**
+```swift
+var x = [ 'key1': 1, 'key2': 2 ]
+var y: [ Int: String ]
+```
+
+**Not Preferred**
+```swift
+var x = [ 'key1' : 1, 'key2':  3]
+var y: [ Int :    String ]
+```
+
+_Case statements_
+
+**Preferred**
+```swift
+switch character {
+case "a": doSomething(a);
+default: alert();
+}
+```
+
+**Not Preferred**
+```swift
+switch character {
+case "a" : doSomething(a);
+default:     alert();
+}
+```
+
+_Class/Struct/Protocol/Extension declarations_
+
+**Preferred**
+```swift
+class ClassName: BaseClass {
+}
+
+struct StructName: BaseStruct {
+}
+
+protocol ProtocolName: AnotherProtocol {
+}
+
+extension TypeName: ProtocolName {
+}
+```
+
+**Not Preferred**
+```swift
+class ClassName : BaseClass {
+}
+
+struct StructName:  BaseStruct {
+}
+
+protocol ProtocolName:AnotherProtocol {
+}
+
+extension TypeName : ProtocolName {
+}
+```
+
+_Tuple declarations_
+
+**Preferred**
+```swift
+var y = (key: 1, value: 2)
+```
+
+**Not Preferred**
+```swift
+var y = (key:1, value : 2)
+```
+
+_Function declarations_
+
+**Preferred**
+```swift
+func someFunction<T: SomeClass, U: SomeProtocol>(someT: T, someU: U) {
+}
+```
+
+**Not Preferred** 
+```swift
+func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
+}
+```
+
+#### Single whitespace before and after colon
+
+_Conditional expressions_
+
+**Preferred**
+```swift
+var x = condition ? a : b
+```
+
+**Not Preferred**
+```swift
+var x = condition ? a: b
+var x = condition ? a   : b
 ```
