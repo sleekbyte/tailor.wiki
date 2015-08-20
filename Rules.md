@@ -12,6 +12,7 @@
 * [Single newline at end of source file](#single-newline-at-end-of-source-file)
 * [Flag trailing whitespace](#flag-trailing-whitespace)
 * [Whitespace around colon](#whitespace-around-colon)
+* [Whitespace around arrow](#whitespace-around-arrow)
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
 
@@ -714,4 +715,84 @@ var x = condition ? a : b
 ```swift
 var x = condition ? a: b
 var x = condition ? a   : b
+```
+
+### [Whitespace around arrow](https://github.com/alykhank/tailor/issues/89)
+
+Prefer a single space before and after '->'.
+
+#### Function and Closure declarations
+
+**Preferred**
+
+```swift
+func onePlusTwo() -> Int {
+  return 1 + 2
+}
+
+names.map() {
+  (name) -> Int in
+  return 1
+}
+```
+
+**Not Preferred**
+
+```swift
+func onePlusTwo()->Int {
+  return 1 + 2
+}
+
+names.map() {
+  (name)  ->  Int in
+  return 1
+}
+```
+
+#### Subscript declarations
+
+**Preferred**
+
+```swift
+struct TimesTable {
+    let multiplier: Int
+
+    subscript(index: Int) -> Int {
+        return multiplier * index
+    }
+}
+```
+
+**Not Preferred**
+
+```swift
+struct TimesTable {
+    let multiplier: Int
+
+    subscript(index: Int)-> Int {
+        return multiplier * index
+    }
+}
+```
+
+#### Function Types
+
+**Preferred**
+
+```swift
+func something() -> (Int, Int) -> (Int) {
+  // do something
+}
+```
+
+**Not Preferred**
+
+```swift
+func something() -> (Int, Int)-> (Int) {
+  // do something
+}
+
+func something() -> (Int, Int)  -> (Int) {
+  // do something
+}
 ```
