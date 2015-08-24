@@ -11,7 +11,7 @@
 
 ## Developers
 
-* Please check the [Contribution Guidelines](https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md)
+Please review the [guidelines for contributing](https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md) to this repository.
 
 ## External Resources
 | Tool  | License |
