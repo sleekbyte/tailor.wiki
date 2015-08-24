@@ -3,14 +3,18 @@
 ## Features
 * [Rules](https://github.com/alykhank/tailor/wiki/Rules)
 
-## Environment
+### Disable violations within Source Code
+Violations on a specific line may be disabled with a **trailing** single-line comment: `// tailor:disable`.
+```swift
+import Foundation; // tailor:disable
+```
 
+## Environment
 * [Java version 8 update 45](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 * [Homebrew](http://brew.sh)
 * [Gradle](https://gradle.org) (optional) 
 
 ## Developers
-
 Please review the [guidelines for contributing](https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md) to this repository.
 
 ## External Resources
