@@ -4,7 +4,7 @@
 * [Rules](https://github.com/alykhank/tailor/wiki/Rules)
 
 ### Disable violations within Source Code
-Violations on a specific line may be disabled with a **trailing** single-line comment: `// tailor:disable`.
+Violations on a specific line may be disabled with a **trailing** single-line comment.
 ```swift
 import Foundation; // tailor:disable
 ```
