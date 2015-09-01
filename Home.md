@@ -22,9 +22,10 @@ Please review the [guidelines for contributing](https://github.com/alykhank/tail
 ### Development & Runtime
 | Tool  | License |
 | ------------- | ------------- |
-| [ANTLR 4.5](https://theantlrguy.atlassian.net/wiki/display/ANTLR4/Home)  | [The BSD License](http://www.antlr.org/license.html)  |
+| [ANTLR 4.5](https://theantlrguy.atlassian.net/wiki/display/ANTLR4/Home)  | [The BSD License](http://www.antlr.org/license.html) |
 | [Apache Commons CLI](http://commons.apache.org/proper/commons-cli/) | [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0) |
 | [Jansi](https://github.com/fusesource/jansi) | [Apache License, Version 2.0](https://github.com/fusesource/jansi/blob/master/license.txt) |
+| [Xcodeproj](https://github.com/CocoaPods/Xcodeproj) | [MIT](https://github.com/CocoaPods/Xcodeproj/blob/master/LICENSE) |
 
 ### Development Only
 | Tool  | License |
@@ -34,10 +35,11 @@ Please review the [guidelines for contributing](https://github.com/alykhank/tail
 | [Mockito](http://mockito.org) | [MIT](https://code.google.com/p/mockito/wiki/License) |
 | [JUnit](http://junit.org) | [Eclipse Public License 1.0](http://junit.org/license) |
 | [Java Hamcrest](http://hamcrest.org/JavaHamcrest/) | [The BSD 3-Clause License](http://opensource.org/licenses/BSD-3-Clause) |
-| [FindBugs](http://findbugs.sourceforge.net) | [GNU Lesser General Public License](http://findbugs.sourceforge.net/manual/license.html) | 
-| [Checkstyle](http://checkstyle.sourceforge.net) | [GNU Lesser General Public License](http://checkstyle.sourceforge.net/license.html)|
-| [PMD](http://pmd.sourceforge.net) | [BSD-style](http://pmd.sourceforge.net/pmd-5.3.2/license.html)|
-| [pre-commit](http://pre-commit.com) | [MIT](https://github.com/pre-commit/pre-commit/blob/master/LICENSE)
+| [FindBugs](http://findbugs.sourceforge.net) | [GNU Lesser General Public License](http://findbugs.sourceforge.net/manual/license.html) |
+| [Checkstyle](http://checkstyle.sourceforge.net) | [GNU Lesser General Public License](http://checkstyle.sourceforge.net/license.html) |
+| [PMD](http://pmd.sourceforge.net) | [BSD-style](http://pmd.sourceforge.net/pmd-5.3.2/license.html) |
+| [pre-commit](http://pre-commit.com) | [MIT](https://github.com/pre-commit/pre-commit/blob/master/LICENSE) |
+| [Bundler](http://bundler.io) | [MIT](https://github.com/bundler/bundler/blob/master/LICENSE.md) |
 
 ## Contact
 team@sleekbyte.com
