@@ -13,7 +13,7 @@
 #### Development
 * [Guidelines for contributing][contribution]
 * [Source code][home]
-* [External resources](#third-party-tools-and-libraries)
+* [External tools and libraries](#third-party-tools-and-libraries)
 
 [rules]: https://github.com/alykhank/tailor/wiki/Rules
 [home]: https://github.com/alykhank/tailor
