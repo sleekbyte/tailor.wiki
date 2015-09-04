@@ -33,7 +33,7 @@ Please review the [guidelines for contributing](https://github.com/alykhank/tail
 
 # Third-Party Tools and Libraries
 
-## Development & Runtime
+### Development & Runtime
 | Tool  | License |
 | ------------- | ------------- |
 | [ANTLR 4.5](https://theantlrguy.atlassian.net/wiki/display/ANTLR4/Home)  | [The BSD License](http://www.antlr.org/license.html) |
@@ -41,7 +41,7 @@ Please review the [guidelines for contributing](https://github.com/alykhank/tail
 | [Jansi](https://github.com/fusesource/jansi) | [Apache License, Version 2.0](https://github.com/fusesource/jansi/blob/master/license.txt) |
 | [Xcodeproj](https://github.com/CocoaPods/Xcodeproj) | [MIT](https://github.com/CocoaPods/Xcodeproj/blob/master/LICENSE) |
 
-## Development Only
+### Development Only
 | Tool  | License |
 | ------------- | ------------- |
 | [Gradle](https://gradle.org)  | [Apache License, Version 2.0](http://gradle.org/license/) |
