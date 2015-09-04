@@ -3,8 +3,8 @@
 ## Features
 * [Rules](https://github.com/alykhank/tailor/wiki/Rules)
 * [Automatic Xcode Integration](###automatic-xcode-integration)
-* [Disable violations within Source Code]()
-* [Colourized Output]()
+* [Disable violations within Source Code](###automatic-xcode-integration)
+* [Colourized Output](###automatic-xcode-integration)
 
 ### Automatic Xcode Integration
 Tailor can be integrated with Xcode projects using the `--xcode` option.
