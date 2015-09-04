@@ -1,10 +1,10 @@
 # Menu
-## Getting started
+#### Getting started
 
-## Features
+#### Features
 * [Rules][rules]
 
-## Development
+#### Development
 * [Guidelines for contributing][contribution]
 * [Source code][home]
 
