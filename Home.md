@@ -17,15 +17,19 @@ import Foundation; // tailor:disable
 ```
 
 ### Colourized Output
-Tailor colourizes CLI output.
+Tailor uses the following colour schemes to format CLI output:
 
-Dark theme (default)
+* **Dark theme** (enabled by default)
+
+
 **INSERT DARK SCHEME SCREENSHOT**
 
-Light theme (`--invert-color` option)
+* **Light theme** (enabled via `--invert-color` option)
+
 **INSERT LIGHT SCHEME SCREENSHOT**
 
-No colour (`--no-color`)
+* **No colour theme** (enabled via `--no-color` option)
+
 **INSERT NO COLOUR SCHEME SCREENSHOT**
 
 # Environment
