@@ -3,6 +3,10 @@
 
 #### Features
 * [Rules][rules]
+* [Automatic Xcode Integration](#automatic-xcode-integration)
+* [Disable violations within Source Code](#disable-violations-within-source-code)
+* [Colourized Output](#colourized-output)
+
 
 #### Development
 * [Guidelines for contributing][contribution]
