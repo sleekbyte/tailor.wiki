@@ -36,7 +36,7 @@ No colour (`--no-color`)
 # Developers
 Please review the [guidelines for contributing](https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md) to this repository.
 
-# Third-Party Tools and Libraries
+# External Tools and Libraries
 
 ### Development & Runtime
 | Tool  | License |
