@@ -1,5 +1,3 @@
-**Welcome to the Tailor wiki!**
-
 # Features
 * [Rules](https://github.com/alykhank/tailor/wiki/Rules)
 * [Automatic Xcode Integration](#automatic-xcode-integration)
