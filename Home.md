@@ -17,8 +17,16 @@ import Foundation; // tailor:disable
 ```
 
 ### Colourized Output
+Tailor colourizes CLI output.
+
+Dark theme (default)
 **INSERT DARK SCHEME SCREENSHOT**
+
+Light theme (`--invert-color` option)
 **INSERT LIGHT SCHEME SCREENSHOT**
+
+No colour (`--no-color`)
+**INSERT NO COLOUR SCHEME SCREENSHOT**
 
 # Environment
 * [Java version 8 update 45](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
