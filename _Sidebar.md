@@ -13,10 +13,12 @@
 * [Guidelines for contributing][contribution]
 * [Source code][home]
 * [External tools and libraries](#external-tools-and-libraries)
+* [Team][team]
 
 [rules]: https://github.com/alykhank/tailor/wiki/Rules
 [home]: https://github.com/alykhank/tailor
 [contribution]: https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md
+[team]: https://github.com/alykhank/tailor/wiki/Team
 
 #### License
 * Add link to license
