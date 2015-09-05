@@ -12,8 +12,8 @@
 #### Development
 * [Team][team]
 * [Guidelines for contributing][contribution]
-* [Source code][home]
-* [External tools and libraries](#external-tools-and-libraries)
+* [Source Code][home]
+* [External Tools and Libraries](#external-tools-and-libraries)
 
 [rules]: https://github.com/alykhank/tailor/wiki/Rules
 [home]: https://github.com/alykhank/tailor
