@@ -14,6 +14,7 @@
 * [Guidelines for contributing][contribution]
 * [Source Code][home]
 * [External Tools and Libraries](#external-tools-and-libraries)
+* Changelog
 
 [rules]: https://github.com/alykhank/tailor/wiki/Rules
 [home]: https://github.com/alykhank/tailor
