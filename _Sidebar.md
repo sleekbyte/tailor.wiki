@@ -22,4 +22,5 @@
 [team]: https://github.com/alykhank/tailor/wiki/Team
 
 #### License
-* Add link to license
+* [MIT][license]
+[license]: https://github.com/alykhank/tailor/blob/master/LICENSE.md
