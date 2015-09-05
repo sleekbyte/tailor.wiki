@@ -10,10 +10,10 @@
 * [Colourized Output](#colourized-output)
 
 #### Development
+* [Team][team]
 * [Guidelines for contributing][contribution]
 * [Source code][home]
 * [External tools and libraries](#external-tools-and-libraries)
-* [Team][team]
 
 [rules]: https://github.com/alykhank/tailor/wiki/Rules
 [home]: https://github.com/alykhank/tailor
