@@ -18,8 +18,13 @@
 * [Blank lines around functions] (#blank-lines-around-functions)
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
+[`class`](#class-names), [`enum`](#enumeration-types), [enum values](#enumeration-values), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention (several words are joined together, and the first letter of every word is capitalized).
 
-- class names
+
+
+#### Class names
+
+*Preferred*
 ```swift
 class SomeClass {
 	// class definition goes here
@@ -29,14 +34,34 @@ class SomeClass : SomeSuperClass {
 	// class definition goes here
 }
 ```
-- enumeration types
+*Not Preferred*
+```swift
+class invalidClassName {
+	// class definition goes here
+}
+
+class inval1dCla$$Name : SomeSuperClass {
+	// class definition goes here
+}
+```
+#### Enumeration types
+
+*Preferred*
 ```swift
 enum SomeEnumeration {
 	// enumeration definition goes here
 }
 ```
+*Not Preferred*
+```swift
+enum S0me_Enumer4t!on {
+	// enumeration definition goes here
+}
+```
 
-- enumeration values
+#### Enumeration values
+
+*Preferred*
 ```swift
 enum CompassPoint {
 	case North
@@ -46,19 +71,46 @@ enum CompassPoint {
 }
 ```
 
-- struct names
+*Not Preferred*
+```swift
+enum CompassPoint {
+	case N0rth
+	case Sou-th
+	case EAST
+	case We_$t
+}
+```
+
+#### Struct names
+
+**Preferred**
 ```swift
 struct SomeStructure {
 	// structure definition goes here
 }
 ```
+**Not Preferred**
+```swift
+struct Some-Structure {
+	// structure definition goes here
+}
+```
 
-- protocol names
+#### Protocol names
+
+**Preferred**
 ```swift
 protocol SomeProtocol {
 	// protocol definition goes here
 }
 ```
+**Not Preferred**
+```swift
+protocol someprotocol {
+	// protocol definition goes here
+}
+```
+
 ### [lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
 - method and selector names
 ```swift
@@ -907,7 +959,6 @@ func function5() {
   // something goes here
 }
 ```
-
 
 
 
