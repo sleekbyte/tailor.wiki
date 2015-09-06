@@ -18,7 +18,7 @@
 * [Blank lines around functions] (#blank-lines-around-functions)
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
-[`class`](#class-names), [`enum`](#enumeration-types), [enum values](#enumeration-values), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention (several words are joined together, and the first letter of every word is capitalized).
+[`class`](#class-names), [`enum`](#enumeration-types), [enum value](#enumeration-values), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention (several words are joined together, and the first letter of every word is capitalized).
 
 
 
@@ -112,15 +112,29 @@ protocol someprotocol {
 ```
 
 ### [lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
-- method and selector names
+[`method`](#method-and-selector-names) and [`var`](#variable-names) should follow *lowerCamelCase* naming convention (first letter of the entire word is lowercase, but subsequent first letters are uppercase).
+#### method and selector names
+*Preferred*
 ```swift
 func someMethod() {
 	// method definition goes here
 }
 ```
-- variable names
+*Not Preferred*
+```swift
+func some-method() {
+	// method definition goes here
+}
+```
+
+#### variable names
+*Preferred*
 ```swift
 var someVariable = someValue
+```
+*Not Preferred*
+```swift
+var Some_Var1able = someValue
 ```
 
 ### [Flag force casts](https://github.com/alykhank/tailor/issues/114)
@@ -959,7 +973,6 @@ func function5() {
   // something goes here
 }
 ```
-
 
 
 
