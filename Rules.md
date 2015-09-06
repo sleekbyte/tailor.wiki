@@ -83,13 +83,13 @@ enum CompassPoint {
 
 #### Struct names
 
-**Preferred**
+*Preferred*
 ```swift
 struct SomeStructure {
 	// structure definition goes here
 }
 ```
-**Not Preferred**
+*Not Preferred*
 ```swift
 struct Some-Structure {
 	// structure definition goes here
@@ -98,13 +98,13 @@ struct Some-Structure {
 
 #### Protocol names
 
-**Preferred**
+*Preferred*
 ```swift
 protocol SomeProtocol {
 	// protocol definition goes here
 }
 ```
-**Not Preferred**
+*Not Preferred*
 ```swift
 protocol someprotocol {
 	// protocol definition goes here
