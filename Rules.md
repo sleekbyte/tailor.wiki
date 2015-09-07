@@ -201,7 +201,7 @@ repeat {
 guard true else {   }
 ```
 
-##### exception handling constructs
+##### Exception handling constructs
 ```swift
 do  {
 
@@ -276,7 +276,7 @@ repeat {
 guard (true) else {   }
 ```
 
-##### exception handling constructs
+##### Exception handling constructs
 ```swift
 do  {
 
