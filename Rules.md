@@ -112,7 +112,7 @@ protocol someprotocol {
 ```
 
 ### [lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
-[`method`](#method-and-selector-names) and [`var`](#variable-names) should follow *lowerCamelCase* naming convention (first letter of the entire word is lowercase, but subsequent first letters are uppercase).
+[`method`](#method-and-selector-names) and [`var`](#variable-names) names should follow *lowerCamelCase* naming convention (first letter of the entire word is lowercase, but subsequent first letters are uppercase).
 #### method and selector names
 *Preferred*
 ```swift
@@ -138,15 +138,15 @@ var Some_Var1able = someValue
 ```
 
 ### [Flag force casts](https://github.com/alykhank/tailor/issues/114)
-
-**Preferred**
+Avoid using forced casting because Swift is not able to determine at compile time if the type conversion will succeed.  In the event of an unsuccessful conversation, a runtime error will be triggered. Optional conversions are safer and should be used when possible.
+*Preferred*
 ```swift
 if let movie = item as? Movie {
     print("Movie: '\(movie.name)', dir. \(movie.director)")
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 let movie = item as! Movie
 print("Movie: '\(movie.name)', dir. \(movie.director)")
@@ -973,7 +973,6 @@ func function5() {
   // something goes here
 }
 ```
-
 
 
 
