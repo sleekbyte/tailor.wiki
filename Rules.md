@@ -112,7 +112,7 @@ protocol someprotocol {
 ```
 
 ### [lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
-[`method`](#method-and-selector-names) and [`var`](#variable-names) names should follow *lowerCamelCase* naming convention (first letter of the entire word is lowercase, but subsequent first letters are uppercase).
+[`Method`](#method-and-selector-names) and [`var`](#variable-names) names should follow *lowerCamelCase* naming convention (first letter of the entire word is lowercase, but subsequent first letters are uppercase).
 #### method and selector names
 *Preferred*
 ```swift
@@ -127,7 +127,7 @@ func some-method() {
 }
 ```
 
-#### variable names
+#### Variable names
 *Preferred*
 ```swift
 var someVariable = someValue
@@ -154,7 +154,11 @@ print("Movie: '\(movie.name)', dir. \(movie.director)")
 ```
 
 ### [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
-- control flow constructs
+[Control flow constructs](#control-flow-constructs) (`if`, `else if`, `else`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Error handling constructs](#error-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dict`, `initializer patterns`) should not be enclosed in redundant parentheses.
+
+##### Control flow constructs
+
+*Preferred*
 ```swift
 if (x == 2) {
 
@@ -211,7 +215,7 @@ switch (SomeData) {
 guard (true) else {   }
 ```
 
-- exception handling constructs
+##### exception handling constructs
 ```swift
 do  {
 
@@ -224,6 +228,8 @@ do  {
 ```swift
 throw (SomeException)
 ```
+
+##### Initializers
 
 - array items
 ```swift
@@ -974,6 +980,5 @@ func function5() {
   // something goes here
 }
 ```
-
 
 
