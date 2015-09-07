@@ -154,21 +154,97 @@ print("Movie: '\(movie.name)', dir. \(movie.director)")
 ```
 
 ### [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
-[Control flow constructs](#control-flow-constructs) (`if`, `else if`, `else`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Error handling constructs](#error-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dict`, `initializer patterns`) should not be enclosed in redundant parentheses.
+[Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Error handling constructs](#error-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dict`, `initializer patterns`) should not be enclosed in redundant parentheses.
 
 ##### Control flow constructs
 
 *Preferred*
+- if, else if statement
 ```swift
-if (x == 2) {
+if SomeCondition {
+
+} else if SomeOtherCondition {
+}
+```
+
+- switch statement
+```swift
+switch SomeData {
+	default:
+		break
+}
+```
+
+- for loop
+```swift
+for var i = 0; i < 10; i+=1 {
 
 }
+```
 
-else if (x == 1) {
+- while loop
+```swift
+while SomeCondition {
 
 }
+```
 
-switch (x) {
+- repeat-while loop
+```swift
+repeat {
+
+} while SomeCondition
+```
+
+- guard clause
+```swift
+guard true else {   }
+```
+
+##### exception handling constructs
+```swift
+do  {
+
+} catch SomeException {
+
+}
+```
+
+- throw statement
+```swift
+throw SomeException
+```
+
+##### Initializers
+
+- array items
+```swift
+var shoppingList: [String] = ["Eggs", "Milk"]
+```
+- dictionary items
+```swift
+var airports: [String: String] = ["YYZ": "Toronto Pearson", "DUB": "Dublin"]
+```
+
+- initializer patterns
+```swift
+var x: Int = 2
+var y: String = "Sleekbyte"
+var x = 2
+```
+
+*Not Preferred*
+- if/else if statement
+```swift
+if (SomeCondition) {
+
+} else if (SomeOtherCondition) {
+}
+```
+
+- switch statement
+```swift
+switch (SomeData) {
 	default:
 		break
 }
@@ -193,21 +269,6 @@ while (SomeCondition) {
 repeat {
 
 } while (SomeCondition)
-```
-
-- if statement
-```swift
-if (SomeCondition) {
-
-}
-```
-
-- switch statement
-```swift
-switch (SomeData) {
-	default:
-		break
-}
 ```
 
 - guard clause
@@ -980,5 +1041,4 @@ func function5() {
   // something goes here
 }
 ```
-
 
