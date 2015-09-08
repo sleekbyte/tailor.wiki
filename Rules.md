@@ -1018,7 +1018,7 @@ var y = (key: 1, value: 2)
 var y = (key:1, value : 2)
 ```
 
-_Function declarations_
+#### Function declarations
 
 *Preferred*
 ```swift
@@ -1035,14 +1035,14 @@ func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
 
 #### Single whitespace before and after colon
 
-_Conditional expressions_
+#### Conditional expressions
 
-**Preferred**
+*Preferred*
 ```swift
 var x = condition ? a : b
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 var x = condition ? a: b
 var x = condition ? a   : b
@@ -1094,7 +1094,7 @@ struct TimesTable {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 
 ```swift
 struct TimesTable {
