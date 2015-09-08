@@ -314,7 +314,7 @@ var airports: [String: String] = ["YYZ": "Toronto Pearson", "DUB": "Dublin"]
 var airports: [String: String] = [("YYZ"): ("Toronto Pearson"), ("DUB"): ("Dublin")]
 ```
 
-- Initializer patterns
+- initializer patterns
 
 *Preferred*
 ```swift
@@ -329,6 +329,7 @@ var x: Int = (2)
 var y: String = ("Sleekbyte")
 var x = (2)
 ```
+***
 
 ### [One true brace style](https://github.com/alykhank/tailor/issues/86)
 * class
