@@ -336,11 +336,12 @@ Definitions of
 - [`class`](#classes)
 - [`struct`](#structs)
 - [`function`](#functions)
-- [Control flow constructs](#control-flow-constructs)(`for`, `while`, `repeat-while`, `if`, `else if`, `else`, `switch`
+- [Control flow constructs](#control-flow-constructs) (`if`, `else if`, `else`, `switch`, `for`, `while`, `repeat-while`)
 - [`init`](#initializers)
 - [`protocol`](#protocols)
 - [`enum`](#enums)
 - [`closure`](#closures)
+
 should follow the [One True Brace (OTB)](https://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS) style: 
 each construct has its opening brace one the same line along with the same indentation level as its header, the statements within the braces are indented, and the closing brace at the end is on the same indentation level as the header of the function at a line of its own. Braces are not omitted for a control statement with only a single statement in its scope.
 
@@ -410,6 +411,51 @@ func someOtherFunction () -> ()
 
 #### Control flow constructs
 
+
+- if, else if, and else statement
+
+*Preferred*
+```swift
+if SomeCondition {
+
+} else if someOtherCondition {
+} else {
+}
+```
+
+*Not Preferred*
+```swift
+if SomeCondition
+{
+
+}
+else if someOtherCondition
+{
+}
+else
+{
+}
+```
+
+- switch statement
+
+*Preferred*
+```swift
+switch SomeData {
+	default:
+		break
+}
+```
+
+*Not Preferred*
+```swift
+switch SomeData
+{
+	default:
+		break
+}
+```
+
 - for loop
 
 *Preferred*
@@ -459,51 +505,6 @@ repeat
 {
 
 } while SomeCondition
-```
-
-- if, else if, and else statement
-
-*Preferred*
-```swift
-if SomeCondition {
-
-} else if someOtherCondition {
-} else {
-}
-```
-
-*Not Preferred*
-```swift
-if SomeCondition
-{
-
-}
-else if someOtherCondition
-{
-}
-else
-{
-}
-```
-
-
-- switch statement
-
-*Preferred*
-```swift
-switch SomeData {
-	default:
-		break
-}
-```
-
-*Not Preferred*
-```swift
-switch SomeData
-{
-	default:
-		break
-}
 ```
 
 #### Initializers
@@ -604,11 +605,82 @@ enum SomeEnum: Int
 
 ```
 
+#### Setters, Getters
+
+- construct
+*Preferred*
+```swift
+
+```
+
+*Not Preferred*
+```swift
+
+```
+
+- construct
+*Preferred*
+```swift
+
+```
+
+*Not Preferred*
+```swift
+
+```
+
+- construct
+*Preferred*
+```swift
+
+```
+
+*Not Preferred*
+```swift
+
+```
+
+- construct
+*Preferred*
+```swift
+
+```
+
+*Not Preferred*
+```swift
+
+```
+
+- construct
+*Preferred*
+```swift
+
+```
+
+*Not Preferred*
+```swift
+
+```
+
+- construct
+*Preferred*
+```swift
+
+```
+
+*Not Preferred*
+```swift
+
+```
+***
+
 ### [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
+
 * imports
 ```swift
 import Foundation;
 ```
+
 * enums and enum cases
 ```swift
 enum CompassPoint {
@@ -618,6 +690,7 @@ enum CompassPoint {
 	case West;
 };
 ```
+
 * protocols
 ```swift
 protocol SomeProtocol {
@@ -627,18 +700,21 @@ protocol SomeProtocol {
 	func SomeMethod(bar: String, baz: Double);
 };
 ```
+
 * extensions
 ```swift
 extension SomeType {
 
 };
 ```
+
 * structs
 ```swift
 struct DemoStruct {
         var x: String; // variables
 };
 ```
+
 * classes
 ```swift
 class SomeClass {
