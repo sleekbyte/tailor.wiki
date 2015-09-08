@@ -341,6 +341,8 @@ Definitions of
 - [`protocol`](#protocols)
 - [`enum`](#enums)
 - [`closure`](#closures)
+- [Getters and Setters](#getters-and-setters) (`set`, `get`)
+- [`extension`](#extensions)
 
 should follow the [One True Brace (OTB)](https://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS) style: 
 each construct has its opening brace one the same line along with the same indentation level as its header, the statements within the braces are indented, and the closing brace at the end is on the same indentation level as the header of the function at a line of its own. Braces are not omitted for a control statement with only a single statement in its scope.
@@ -368,7 +370,7 @@ class SomeClass: SomeSuperClass
 
 #### Structs
 
-**Preferred**
+*Preferred*
 ```swift
 struct SomeStruct {
 }
@@ -376,7 +378,7 @@ struct SomeStruct {
 struct SomeStruct : SomeParentStruct {
 }
 ```
-**Not Preferred**
+*Not Preferred*
 ```swift
 struct SomeStruct
 {
@@ -410,7 +412,6 @@ func someOtherFunction () -> ()
 ```
 
 #### Control flow constructs
-
 
 - if, else if, and else statement
 
@@ -597,81 +598,70 @@ enum SomeEnum: Int
 
 *Preferred*
 ```swift
-
+func someFunction () -> () {
+// closure
+}
 ```
 
 *Not Preferred*
 ```swift
-
+func someFunction () -> ()
+{
+// closure
+}
 ```
 
 #### Setters, Getters
 
-- construct
+- set
+
 *Preferred*
 ```swift
-
+set {
+    oldValue = newValue / 2
+}
 ```
 
 *Not Preferred*
 ```swift
-
+set
+{
+    oldValue = newValue / 2
+}
 ```
 
-- construct
+- get
+
 *Preferred*
 ```swift
-
+get {
+    return value * 2
+}
 ```
 
 *Not Preferred*
 ```swift
-
+get
+{
+    return value * 2
+}
 ```
 
-- construct
+#### Extensions
+
 *Preferred*
 ```swift
-
+extension someExtension {
+}
 ```
 
 *Not Preferred*
 ```swift
-
+extension someExtension
+{
+}
 ```
 
-- construct
-*Preferred*
-```swift
-
-```
-
-*Not Preferred*
-```swift
-
-```
-
-- construct
-*Preferred*
-```swift
-
-```
-
-*Not Preferred*
-```swift
-
-```
-
-- construct
-*Preferred*
-```swift
-
-```
-
-*Not Preferred*
-```swift
-
-```
 ***
 
 ### [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
