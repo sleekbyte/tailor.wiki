@@ -174,10 +174,26 @@ if SomeCondition {
 }
 ```
 
+*Not Preferred*
+```swift
+if (SomeCondition) {
+
+} else if (SomeOtherCondition) {
+}
+```
+
 *Preferred*
 - switch statement
 ```swift
 switch SomeData {
+	default:
+		break
+}
+```
+
+*Not Preferred*
+```swift
+switch (SomeData) {
 	default:
 		break
 }
@@ -191,10 +207,24 @@ for var i = 0; i < 10; i+=1 {
 }
 ```
 
+*Not Preferred*
+```swift
+for (var i = 0; i < 10; i+=1) {
+
+}
+```
+
 *Preferred*
 - while loop
 ```swift
 while SomeCondition {
+
+}
+```
+
+*Not Preferred*
+```swift
+while (SomeCondition) {
 
 }
 ```
@@ -207,12 +237,23 @@ repeat {
 } while SomeCondition
 ```
 
+*Not Preferred*
+```swift
+repeat {
+
+} while (SomeCondition)
+```
+
 *Preferred*
 - guard clause
 ```swift
 guard true else {   }
 ```
 
+*Not Preferred*
+```swift
+guard (true) else {   }
+```
 
 ##### Exception handling constructs
 - do/catch statement
@@ -226,11 +267,25 @@ do  {
 }
 ```
 
+*Not Preferred*
+```swift
+do  {
+
+} catch (SomeException) {
+
+}
+```
+
 - throw statement
 
 *Preferred*
 ```swift
 throw SomeException
+```
+
+*Not Preferred*
+```swift
+throw (SomeException)
 ```
 
 ##### Initializers
@@ -241,6 +296,12 @@ throw SomeException
 ```swift
 var shoppingList: [String] = ["Eggs", "Milk"]
 ```
+
+*Not Preferred*
+```swift
+var shoppingList: [String] = [("Eggs"), ("Milk")]
+```
+
 - dictionary items
 
 *Preferred*
@@ -248,8 +309,14 @@ var shoppingList: [String] = ["Eggs", "Milk"]
 var airports: [String: String] = ["YYZ": "Toronto Pearson", "DUB": "Dublin"]
 ```
 
-- initializer patterns
+*Not Preferred*
+```swift
+var airports: [String: String] = [("YYZ"): ("Toronto Pearson"), ("DUB"): ("Dublin")]
+```
 
+- Initializer patterns
+
+*Preferred*
 ```swift
 var x: Int = 2
 var y: String = "Sleekbyte"
@@ -257,74 +324,6 @@ var x = 2
 ```
 
 *Not Preferred*
-- if, else if statement
-```swift
-if (SomeCondition) {
-
-} else if (SomeOtherCondition) {
-}
-```
-
-- switch statement
-```swift
-switch (SomeData) {
-	default:
-		break
-}
-```
-
-- for loop
-```swift
-for (var i = 0; i < 10; i+=1) {
-
-}
-```
-
-- while loop
-```swift
-while (SomeCondition) {
-
-}
-```
-
-- repeat-while loop
-```swift
-repeat {
-
-} while (SomeCondition)
-```
-
-- guard clause
-```swift
-guard (true) else {   }
-```
-
-##### Exception handling constructs
-```swift
-do  {
-
-} catch (SomeException) {
-
-}
-```
-
-- throw statement
-```swift
-throw (SomeException)
-```
-
-##### Initializers
-
-- array items
-```swift
-var shoppingList: [String] = [("Eggs"), ("Milk")]
-```
-- dictionary items
-```swift
-var airports: [String: String] = [("YYZ"): ("Toronto Pearson"), ("DUB"): ("Dublin")]
-```
-
-- initializer patterns
 ```swift
 var x: Int = (2)
 var y: String = ("Sleekbyte")
