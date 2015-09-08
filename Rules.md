@@ -22,7 +22,7 @@
 ***
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
-[`class`](#class-names), [`enum`](#enumeration-types), [enum value](#enumeration-values), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention (several words are joined together, and the first letter of every word is capitalized).
+[`class`](#class-names), [`enum`](#enumeration-types), [enum value](#enumeration-values), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention : several words are joined together, and the first letter of every word is capitalized.
 
 
 
@@ -117,8 +117,8 @@ protocol someprotocol {
 ***
 
 ### [lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
-[`Method`](#method-and-selector-names) and [`var`](#variable-names) names should follow *lowerCamelCase* naming convention (first letter of the entire word is lowercase, but subsequent first letters are uppercase).
-#### method and selector names
+[`method`](#method-and-selector-names) and [`var`](#variable-names) names should follow *lowerCamelCase* naming convention: first letter of the entire word is lowercase, but subsequent first letters are uppercase.
+#### Method and selector names
 *Preferred*
 ```swift
 func someMethod() {
@@ -161,12 +161,12 @@ print("Movie: '\(movie.name)', dir. \(movie.director)")
 ***
 
 ### [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
-[Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Error handling constructs](#error-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dictionary`, `initializer patterns`) should not be enclosed in redundant parentheses.
+[Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Error handling constructs](#error-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dictionary`, `initializer patterns`) should not be enclosed in parentheses.
 
 ##### Control flow constructs
 
-*Preferred*
 - if, else if statement
+*Preferred*
 ```swift
 if SomeCondition {
 
@@ -182,8 +182,8 @@ if (SomeCondition) {
 }
 ```
 
-*Preferred*
 - switch statement
+*Preferred*
 ```swift
 switch SomeData {
 	default:
@@ -199,8 +199,8 @@ switch (SomeData) {
 }
 ```
 
-*Preferred*
 - for loop
+*Preferred*
 ```swift
 for var i = 0; i < 10; i+=1 {
 
@@ -214,8 +214,8 @@ for (var i = 0; i < 10; i+=1) {
 }
 ```
 
-*Preferred*
 - while loop
+*Preferred*
 ```swift
 while SomeCondition {
 
@@ -229,8 +229,8 @@ while (SomeCondition) {
 }
 ```
 
-*Preferred*
 - repeat-while loop
+*Preferred*
 ```swift
 repeat {
 
@@ -332,9 +332,21 @@ var x = (2)
 ***
 
 ### [One true brace style](https://github.com/alykhank/tailor/issues/86)
-* class
+Definitions of
+- [`class`](#classes)
+- [`struct`](#structs)
+- [`function`](#functions)
+- [Control flow constructs](#control-flow-constructs)(`for`, `while`, `repeat-while`, `if`, `else if`, `else`, `switch`
+- [`init`](#initializers)
+- [`protocol`](#protocols)
+- [`enum`](#enums)
+- [`closure`](#closures)
+should follow the [One True Brace (OTB)](https://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS) style: 
+each construct has its opening brace one the same line along with the same indentation level as its header, the statements within the braces are indented, and the closing brace at the end is on the same indentation level as the header of the function at a line of its own. Braces are not omitted for a control statement with only a single statement in its scope.
 
-**Preferred**
+#### Classes
+
+*Preferred*
 ```swift
 class SomeClass {
 }
@@ -342,7 +354,7 @@ class SomeClass {
 class SomeClass: SomeSuperClass {
 }
 ```
-**Not Preferred**
+*Not Preferred*
 ```swift
 class SomeClass
 {
@@ -353,7 +365,7 @@ class SomeClass: SomeSuperClass
 }
 ```
 
-* struct
+#### Structs
 
 **Preferred**
 ```swift
@@ -374,9 +386,9 @@ struct SomeStruct : SomeParentStruct
 }
 ```
 
-* function
+#### Functions
 
-**Preferred**
+*Preferred*
 ```swift
 func someMethod() {
 }
@@ -385,7 +397,7 @@ func someOtherFunction () -> () {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 func someMethod()
 {
@@ -396,16 +408,18 @@ func someOtherFunction () -> ()
 }
 ```
 
+#### Control flow constructs
+
 - for loop
 
-**Preferred**
+*Preferred*
 ```swift
 for var i = 0; i < 10; i+=1 {
 
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 for var i = 0; i < 10; i+=1
 {
@@ -414,14 +428,15 @@ for var i = 0; i < 10; i+=1
 ```
 
 - while loop
-**Preferred**
+
+*Preferred*
 ```swift
 while SomeCondition {
 
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 while SomeCondition
 {
@@ -431,14 +446,14 @@ while SomeCondition
 
 - repeat-while loop
 
-**Preferred**
+*Preferred*
 ```swift
 repeat {
 
 } while SomeCondition
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 repeat
 {
@@ -446,27 +461,35 @@ repeat
 } while SomeCondition
 ```
 
-- if statement
+- if, else if, and else statement
 
-**Preferred**
+*Preferred*
 ```swift
 if SomeCondition {
 
+} else if someOtherCondition {
+} else {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 if SomeCondition
 {
 
+}
+else if someOtherCondition
+{
+}
+else
+{
 }
 ```
 
 
 - switch statement
 
-**Preferred**
+*Preferred*
 ```swift
 switch SomeData {
 	default:
@@ -474,7 +497,7 @@ switch SomeData {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 switch SomeData
 {
@@ -483,9 +506,9 @@ switch SomeData
 }
 ```
 
-* initializer
+#### Initializers
 
-**Preferred**
+*Preferred*
 ```swift
 init(someParameter:Double, someOtherParameter:Double) {
    self.someMember = someParameter
@@ -493,7 +516,7 @@ init(someParameter:Double, someOtherParameter:Double) {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 init(someParameter:Double, someOtherParameter:Double)
 {
@@ -502,9 +525,9 @@ init(someParameter:Double, someOtherParameter:Double)
 }
 ```
 
-* protocol
+#### Protocols
 
-**Preferred**
+*Preferred*
 ```swift
 protocol SomeProtocol {
 
@@ -515,7 +538,7 @@ protocol SomeOtherProtocol : X {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 protocol SomeProtocol
 {
@@ -528,9 +551,9 @@ protocol SomeOtherProtocol : X
 
 ```
 
-* enum
+#### Enums
 
-**Preferred**
+*Preferred*
 ```swift
 enum SomeEnum {
     case A, B, C, D
@@ -548,7 +571,7 @@ enum SomeEnum: Int {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 enum SomeEnum
 {
@@ -569,14 +592,14 @@ enum SomeEnum: Int
 }
 ```
 
-* closure
+#### Closures
 
-**Preferred**
+*Preferred*
 ```swift
 
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 
 ```
