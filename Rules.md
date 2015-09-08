@@ -666,12 +666,33 @@ extension someExtension
 
 ### [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
 
-* imports
+Swift does not require a semicolon after each statement in your code unless you wish to combine multiple statements on a single line. Do not write multiple statements on a single line separated with semicolons.
+
+#### Imports
+*Preferred*
+```swift
+import Foundation
+```
+
+*Not Preferred*
 ```swift
 import Foundation;
 ```
 
-* enums and enum cases
+
+#### Enums and enum cases
+*Preferred*
+```swift
+enum CompassPoint {
+	case North
+	case South
+	case East
+	case West
+}
+```
+
+
+*Not Preferred*
 ```swift
 enum CompassPoint {
 	case North;
@@ -681,7 +702,18 @@ enum CompassPoint {
 };
 ```
 
-* protocols
+#### Protocols
+*Preferred*
+```swift
+protocol SomeProtocol {
+	var SomeMethod: String { get }
+	func SomeMethod()
+	func SomeMethod(f: Int)
+	func SomeMethod(bar: String, baz: Double)
+}
+```
+
+*Not Preferred*
 ```swift
 protocol SomeProtocol {
 	var SomeMethod: String { get };
@@ -691,31 +723,73 @@ protocol SomeProtocol {
 };
 ```
 
-* extensions
+#### Extensions
+*Preferred*
+```swift
+extension SomeType {
+
+}
+```
+
+*Not Preferred*
 ```swift
 extension SomeType {
 
 };
 ```
 
-* structs
+#### Structs
+*Preferred*
 ```swift
 struct DemoStruct {
-        var x: String; // variables
+        var x: String // variables
+}
+```
+
+*Not Preferred*
+```swift
+struct DemoStruct {
+        var x: String // variables
 };
 ```
 
-* classes
+#### Classes
+*Preferred*
 ```swift
 class SomeClass {
-	let b = 2; // constants
+	let b = 2 // constants
+}
+```
+
+*Not Preferred*
+```swift
+class SomeClass {
+	let b = 2 // constants
 };
 ```
-* loops
+
+#### Loops
+*Preferred*
 ```swift
 // while loop
-while true
-{
+while true {
+
+}
+
+// for loop
+for ; ; {
+}
+
+// repeat while
+repeat {
+
+} while true
+```
+
+*Not Preferred*
+```swift
+// while loop
+while true {
 
 };
 
@@ -728,18 +802,19 @@ repeat {
 
 } while true;
 ```
-
+***
 ### [Flag "k-prefixed" constants](https://github.com/alykhank/tailor/issues/11)
-**Preferred**
+*Preferred*
 ```swift
 let maxHeight = 42
 let MaxHeight = 42
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 let kMaxHeight = 42
 ```
+***
 
 ### [Restrict number of lines per file and construct body](https://github.com/alykhank/tailor/issues/14)
 ```bash
@@ -759,6 +834,7 @@ For example, limiting structs to 2 lines would trigger a violation for the follo
 3
 4 }
 ```
+***
 
 ### [Restrict lengths of lines and construct names](https://github.com/alykhank/tailor/issues/13)
 ```bash
@@ -785,26 +861,28 @@ For example, limiting names to 10 characters would trigger a violation for the f
 ```swift
 let my12CharName = 42
 ```
+***
 
 ### [One import per line](https://github.com/alykhank/tailor/issues/66)
-**Preferred**
+*Preferred*
 ```swift
 import Foundation
 import Cocoa
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 import Foundation; import Cocoa
 ```
+***
 
 ### [Flag leading whitespace in a file](https://github.com/alykhank/tailor/issues/115)
-**Preferred**
+*Preferred*
 ```swift
 1 import Foundation
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 1 ¬
 2 import Foundation
@@ -812,19 +890,20 @@ import Foundation; import Cocoa
 ```swift
 1 ••import Foundation
 ```
+***
 
 ### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/122)
 Verify that source files terminate with a `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
 
 Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
 
-**Preferred**
+*Preferred*
 ```swift
 let myConstant = 42¬
 <EOF>
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 let myConstant = 42<EOF>
 ```
@@ -834,50 +913,52 @@ let myConstant = 42¬
 ¬
 <EOF>
 ```
+***
 
 ### [Flag trailing whitespace](https://github.com/alykhank/tailor/issues/113)
-**Preferred**
+*Preferred*
 ```swift
 let number = 42¬
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 let number = 42••¬
 ```
+***
 
 ### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
 
 #### No whitespace preceding colon, exactly one whitespace after colon
 
-_Variable declarations_
+**Variable declarations**
 
-**Preferred**
+*Preferred*
 ```swift
 var x: Int = 2
 ```
-**Not Preferred**
+*Not Preferred*
 ```swift
 var x : Int
 var y:   String
 ```
-_Dictionary literals and types_
+**Dictionary literals and types**
 
-**Preferred**
+*Preferred*
 ```swift
 var x = [ 'key1': 1, 'key2': 2 ]
 var y: [ Int: String ]
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 var x = [ 'key1' : 1, 'key2':  3]
 var y: [ Int :    String ]
 ```
 
-_Case statements_
+**Case statements**
 
-**Preferred**
+*Preferred*
 ```swift
 switch character {
 case "a": doSomething(a);
@@ -885,7 +966,7 @@ default: alert();
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 switch character {
 case "a" : doSomething(a);
@@ -893,9 +974,9 @@ default:     alert();
 }
 ```
 
-_Class/Struct/Protocol/Extension declarations_
+**Class, Struct, Protocol, and Extension declarations**
 
-**Preferred**
+*Preferred*
 ```swift
 class ClassName: BaseClass {
 }
@@ -910,7 +991,7 @@ extension TypeName: ProtocolName {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 class ClassName : BaseClass {
 }
@@ -925,31 +1006,32 @@ extension TypeName : ProtocolName {
 }
 ```
 
-_Tuple declarations_
+**Tuple declarations**
 
-**Preferred**
+*Preferred*
 ```swift
 var y = (key: 1, value: 2)
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 var y = (key:1, value : 2)
 ```
 
 _Function declarations_
 
-**Preferred**
+*Preferred*
 ```swift
 func someFunction<T: SomeClass, U: SomeProtocol>(someT: T, someU: U) {
 }
 ```
 
-**Not Preferred** 
+*Not Preferred*
 ```swift
 func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
 }
 ```
+***
 
 #### Single whitespace before and after colon
 
@@ -972,7 +1054,7 @@ Prefer a single space before and after '->'.
 
 #### Function and Closure declarations
 
-**Preferred**
+*Preferred*
 
 ```swift
 func onePlusTwo() -> Int {
@@ -985,7 +1067,7 @@ names.map() {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 
 ```swift
 func onePlusTwo()->Int {
@@ -997,10 +1079,10 @@ names.map() {
   return 1
 }
 ```
+***
 
 #### Subscript declarations
-
-**Preferred**
+*Preferred*
 
 ```swift
 struct TimesTable {
@@ -1023,10 +1105,11 @@ struct TimesTable {
     }
 }
 ```
+***
 
 #### Function Types
 
-**Preferred**
+*Preferred*
 
 ```swift
 func something() -> (Int, Int) -> (Int) {
@@ -1034,7 +1117,7 @@ func something() -> (Int, Int) -> (Int) {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 
 ```swift
 func something() -> (Int, Int)-> (Int) {
@@ -1045,19 +1128,20 @@ func something() -> (Int, Int)  -> (Int) {
   // do something
 }
 ```
+***
 
 ### [Whitespace between construct and opening brace](https://github.com/alykhank/tailor/issues/89)
 
 Single whitespace preferred between construct and opening brace.
 
-**Preferred**
+*Preferred*
 ```swift
 func helloWorld {
  // do something
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 func helloWorld{
     // do something
@@ -1067,12 +1151,13 @@ class helloWorld     {
     var message: String
 }
 ```
+***
 
 ### [Comment Whitespace Checks](https://github.com/alykhank/tailor/issues/89)
 
 Prefer _at least one_ whitespace character after a comment opening symbol (`//` or `/*`) and _at least one_ whitespace character before a comment closing symbol (`*/`).
 
-**Preferred**
+*Preferred*
 ```swift
 // this is a comment
 
@@ -1084,19 +1169,20 @@ multiline comment
 */
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 //this is a comment
 
 /*This is a
 multiline comment*/
 ```
+***
 
 ### [Blank lines around functions](https://github.com/alykhank/tailor/issues/89)
 
 Every function and method declaration should have _one_ blank line before and after itself. An exception to this rule are functions that are declared at the start of a file (only need one blank line after their declaration) or at the end of a file (only need one blank line before their declaration). Comments immediately before a function declaration (no blank lines between them and the function) are considered to be part of the declaration. 
 
-**Preferred**
+*Preferred*
 
 ```swift
 func function1() {
@@ -1128,7 +1214,7 @@ func function5() {
 }
 ```
 
-**Not Preferred**
+*Not Preferred*
 ```swift
 func function1() {
   var text = 1
