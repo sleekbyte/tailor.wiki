@@ -611,7 +611,7 @@ func someFunction () -> ()
 }
 ```
 
-#### Setters, Getters
+#### Setters and Getters
 
 - set
 
