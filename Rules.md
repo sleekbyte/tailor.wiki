@@ -17,6 +17,10 @@
 * [Comment Whitespace Checks] (#comment-whitespace-checks)
 * [Blank lines around functions] (#blank-lines-around-functions)
 
+**Total: 18**
+
+***
+
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
 [`class`](#class-names), [`enum`](#enumeration-types), [enum value](#enumeration-values), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention (several words are joined together, and the first letter of every word is capitalized).
 
@@ -110,6 +114,7 @@ protocol someprotocol {
 	// protocol definition goes here
 }
 ```
+***
 
 ### [lowerCamelCase naming](https://github.com/alykhank/tailor/issues/9)
 [`Method`](#method-and-selector-names) and [`var`](#variable-names) names should follow *lowerCamelCase* naming convention (first letter of the entire word is lowercase, but subsequent first letters are uppercase).
@@ -136,6 +141,7 @@ var someVariable = someValue
 ```swift
 var Some_Var1able = someValue
 ```
+***
 
 ### [Flag force casts](https://github.com/alykhank/tailor/issues/114)
 Avoid using forced casting because Swift is not able to determine at compile time if the type conversion will succeed.  In the event of an unsuccessful conversation, a runtime error will be triggered. Optional conversions are safer and should be used when possible.
@@ -152,9 +158,10 @@ if let movie = item as? Movie {
 let movie = item as! Movie
 print("Movie: '\(movie.name)', dir. \(movie.director)")
 ```
+***
 
 ### [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
-[Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Error handling constructs](#error-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dict`, `initializer patterns`) should not be enclosed in redundant parentheses.
+[Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Error handling constructs](#error-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dictionary`, `initializer patterns`) should not be enclosed in redundant parentheses.
 
 ##### Control flow constructs
 
@@ -234,7 +241,7 @@ var x = 2
 ```
 
 *Not Preferred*
-- if/else if statement
+- if, else if statement
 ```swift
 if (SomeCondition) {
 
@@ -1041,4 +1048,3 @@ func function5() {
   // something goes here
 }
 ```
-
