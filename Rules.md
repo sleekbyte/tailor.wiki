@@ -161,7 +161,7 @@ print("Movie: '\(movie.name)', dir. \(movie.director)")
 ***
 
 ### [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
-[Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Error handling constructs](#error-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dictionary`, `initializer patterns`) should not be enclosed in parentheses.
+[Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Exception handling constructs](#exception-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dictionary`, `initializer patterns`) should not be enclosed in parentheses.
 
 ##### Control flow constructs
 
