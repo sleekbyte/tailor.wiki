@@ -174,6 +174,7 @@ if SomeCondition {
 }
 ```
 
+*Preferred*
 - switch statement
 ```swift
 switch SomeData {
@@ -182,6 +183,7 @@ switch SomeData {
 }
 ```
 
+*Preferred*
 - for loop
 ```swift
 for var i = 0; i < 10; i+=1 {
@@ -189,6 +191,7 @@ for var i = 0; i < 10; i+=1 {
 }
 ```
 
+*Preferred*
 - while loop
 ```swift
 while SomeCondition {
@@ -196,6 +199,7 @@ while SomeCondition {
 }
 ```
 
+*Preferred*
 - repeat-while loop
 ```swift
 repeat {
@@ -203,12 +207,17 @@ repeat {
 } while SomeCondition
 ```
 
+*Preferred*
 - guard clause
 ```swift
 guard true else {   }
 ```
 
+
 ##### Exception handling constructs
+- do/catch statement
+
+*Preferred*
 ```swift
 do  {
 
@@ -218,6 +227,8 @@ do  {
 ```
 
 - throw statement
+
+*Preferred*
 ```swift
 throw SomeException
 ```
@@ -225,15 +236,20 @@ throw SomeException
 ##### Initializers
 
 - array items
+
+*Preferred*
 ```swift
 var shoppingList: [String] = ["Eggs", "Milk"]
 ```
 - dictionary items
+
+*Preferred*
 ```swift
 var airports: [String: String] = ["YYZ": "Toronto Pearson", "DUB": "Dublin"]
 ```
 
 - initializer patterns
+
 ```swift
 var x: Int = 2
 var y: String = "Sleekbyte"
