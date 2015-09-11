@@ -950,7 +950,7 @@ let number = 42••¬
 
 No whitespace preceding colon, exactly one whitespace after colon.
 
-**Variable declarations**
+####Variable declarations
 
 *Preferred*
 ```swift
@@ -961,7 +961,7 @@ var x: Int = 2
 var x : Int
 var y:   String
 ```
-**Dictionary literals and types**
+#### Dictionary literals and types
 
 *Preferred*
 ```swift
@@ -975,7 +975,7 @@ var x = [ 'key1' : 1, 'key2':  3]
 var y: [ Int :    String ]
 ```
 
-**Case statements**
+#### Case statements
 
 *Preferred*
 ```swift
@@ -993,7 +993,7 @@ default:     alert();
 }
 ```
 
-**Class, Struct, Protocol, and Extension declarations**
+#### Class, Struct, Protocol, and Extension declarations
 
 *Preferred*
 ```swift
@@ -1025,7 +1025,7 @@ extension TypeName : ProtocolName {
 }
 ```
 
-**Tuple declarations**
+#### Tuple declarations
 
 *Preferred*
 ```swift
