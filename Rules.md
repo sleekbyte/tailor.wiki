@@ -12,7 +12,7 @@
 * [ [constant-k-prefix]](#flag-k-prefixed-constants) Flag "k-prefixed" constants
 
 ### Whitespace
-* [ [whitespace]](#whitespace-around-colon)
+* [ [whitespace]](#whitespace-rules)
   * Whitespace around colon
   * Whitespace around arrow
   * Whitespace between construct and opening brace
@@ -829,7 +829,7 @@ let MaxHeight = 42
 ```swift
 let kMaxHeight = 42
 ```
-
+***
 
 ### [Restrict number of lines per file and construct body](https://github.com/alykhank/tailor/issues/14)
 ```bash
@@ -944,10 +944,14 @@ let number = 42••¬
 ```
 ***
 
-### Whitespace
+### Whitespace rules
+  * [Whitespace around colon](#whitespace-around-colon)
+  * [Whitespace around arrow](#whitespace-around-arrow)
+  * [Whitespace between construct and opening brace](#whitespace-between-construct-and-opening-brace)
+
 ### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
 
-#### No whitespace preceding colon, exactly one whitespace after colon
+No whitespace preceding colon, exactly one whitespace after colon.
 
 **Variable declarations**
 
@@ -1036,7 +1040,7 @@ var y = (key: 1, value: 2)
 var y = (key:1, value : 2)
 ```
 
-#### Function declarations
+Function declarations.
 
 *Preferred*
 ```swift
@@ -1050,7 +1054,7 @@ func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
 }
 ```
 
-#### Single whitespace before and after colon
+Single whitespace before and after colon.
 
 #### Conditional expressions
 
