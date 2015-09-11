@@ -898,8 +898,7 @@ import Foundation; import Cocoa
 ### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
 
 There should be no whitespace preceding the colon, exactly one whitespace after the colon for:
-* [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations)
-* [`tuple`](#tuple-declarations) declarations
+* [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations
 * [`dict`](#) literals and type
 * [`case`](#) statements
 
