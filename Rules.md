@@ -12,10 +12,7 @@
 * [ [constant-k-prefix]](#flag-k-prefixed-constants) Flag "k-prefixed" constants
 
 ### Whitespace
-* [ [whitespace]](#whitespace-rules)
-  * Whitespace around colon
-  * Whitespace around arrow
-  * Whitespace between construct and opening brace
+* [ [whitespace]](#whitespace-rules) Whitespace rules
 * [ [file-leading-whitespace]](#flag-leading-whitespace-in-a-file) Flag leading whitespace in a file
 * [ [file-terminating-newline]](#single-newline-at-end-of-source-file) Single newline at end of source file
 * [ [trailing-whitespace]](#flag-trailing-whitespace) Flag trailing whitespace
@@ -177,7 +174,7 @@ print("Movie: '\(movie.name)', dir. \(movie.director)")
 ### [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
 [Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Exception handling constructs](#exception-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dictionary`, `initializer patterns`) should not be enclosed in parentheses.
 
-##### Control flow constructs
+#### Control flow constructs
 
 - if, else if statement
 *Preferred*
@@ -269,7 +266,7 @@ guard true else {   }
 guard (true) else {   }
 ```
 
-##### Exception handling constructs
+#### Exception handling constructs
 - do/catch statement
 
 *Preferred*
@@ -302,7 +299,7 @@ throw SomeException
 throw (SomeException)
 ```
 
-##### Initializers
+#### Initializers
 
 - array items
 
