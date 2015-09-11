@@ -8,7 +8,7 @@
 ### Naming
 * [ [upper-camel-case]](#uppercamelcase-naming) UpperCamelCase naming
 * [ [lower-camel-case]](#lowercamelcase-naming) lowerCamelCase naming
-* [ [constant-naming]](#)
+* [ [constant-naming]](#constant-naming) Constant naming
 * [ [constant-k-prefix]](#flag-k-prefixed-constants) Flag "k-prefixed" constants
 
 ### Whitespace
@@ -818,6 +818,21 @@ for ; ; {
 repeat {
 
 } while true;
+```
+***
+
+### [Constant Naming](https://github.com/alykhank/tailor/issues/12)
+Global constants should follow either UpperCamelCase or lowerCamelCase naming conventions. Local constants should follow lowerCamelCase naming conventions.
+
+*Preferred*
+```swift
+let MaxHeight = 42
+let maxHeight = 42
+```
+
+*Not Preferred*
+```swift
+let max_height = 42
 ```
 ***
 
