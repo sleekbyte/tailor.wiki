@@ -20,17 +20,15 @@ import Foundation; // tailor:disable
 Tailor uses the following colour schemes to format CLI output:
 
 * **Dark theme** (enabled by default)
-
-
-**INSERT DARK SCHEME SCREENSHOT**
+<img width="962" alt="dark-color" src="https://cloud.githubusercontent.com/assets/1791760/9807304/fe010084-586e-11e5-8039-2d803cc57ec8.png">
 
 * **Light theme** (enabled via `--invert-color` option)
 
-**INSERT LIGHT SCHEME SCREENSHOT**
+<img width="962" alt="light-color" src="https://cloud.githubusercontent.com/assets/1791760/9807312/129ce45e-586f-11e5-8e26-fe818af0ec09.png">
 
 * **No colour theme** (enabled via `--no-color` option)
 
-**INSERT NO COLOUR SCHEME SCREENSHOT**
+<img width="962" alt="no-color" src="https://cloud.githubusercontent.com/assets/1791760/9807318/261811d4-586f-11e5-9010-0e627431bbb9.png">
 
 # Environment
 * [Java version 8 update 45](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
