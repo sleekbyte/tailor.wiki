@@ -890,57 +890,6 @@ import Foundation; import Cocoa
 ```
 ***
 
-### [Flag leading whitespace in a file](https://github.com/alykhank/tailor/issues/115)
-*Preferred*
-```swift
-1 import Foundation
-```
-
-*Not Preferred*
-```swift
-1 ¬
-2 import Foundation
-```
-```swift
-1 ••import Foundation
-```
-***
-
-### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/122)
-Verify that source files terminate with a `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
-
-Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
-
-*Preferred*
-```swift
-let myConstant = 42¬
-<EOF>
-```
-
-*Not Preferred*
-```swift
-let myConstant = 42<EOF>
-```
-```swift
-let myConstant = 42¬
-¬
-¬
-<EOF>
-```
-***
-
-### [Flag trailing whitespace](https://github.com/alykhank/tailor/issues/113)
-*Preferred*
-```swift
-let number = 42¬
-```
-
-*Not Preferred*
-```swift
-let number = 42••¬
-```
-***
-
 ### Whitespace rules
   * [Whitespace around colon](#whitespace-around-colon)
   * [Whitespace around arrow](#whitespace-around-arrow)
@@ -948,7 +897,12 @@ let number = 42••¬
 
 ### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
 
-For [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations, [`dict`](#) literals and type, and [`case`](#) statements, there should be no whitespace preceding the colon and exactly one whitespace after the colon.
+There should be no whitespace preceding the colon, exactly one whitespace after the colon for:
+* [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations)
+* [`tuple`](#tuple-declarations) declarations
+* [`dict`](#) literals and type
+* [`case`](#) statements
+
 However, for [conditional expressions](#conditional-expresions) there should be a single whitespace before and after the colon.
 ####Variable declarations
 
@@ -1165,6 +1119,57 @@ func helloWorld{
 class helloWorld     {
     var message: String
 }
+```
+***
+
+### [Flag leading whitespace in a file](https://github.com/alykhank/tailor/issues/115)
+*Preferred*
+```swift
+1 import Foundation
+```
+
+*Not Preferred*
+```swift
+1 ¬
+2 import Foundation
+```
+```swift
+1 ••import Foundation
+```
+***
+
+### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/122)
+Verify that source files terminate with a `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
+
+Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
+
+*Preferred*
+```swift
+let myConstant = 42¬
+<EOF>
+```
+
+*Not Preferred*
+```swift
+let myConstant = 42<EOF>
+```
+```swift
+let myConstant = 42¬
+¬
+¬
+<EOF>
+```
+***
+
+### [Flag trailing whitespace](https://github.com/alykhank/tailor/issues/113)
+*Preferred*
+```swift
+let number = 42¬
+```
+
+*Not Preferred*
+```swift
+let number = 42••¬
 ```
 ***
 
