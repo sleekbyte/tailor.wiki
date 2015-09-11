@@ -20,8 +20,7 @@ import Foundation; // tailor:disable
 Tailor uses the following colour schemes to format CLI output:
 
 * **Dark theme** (enabled by default)
-<img width="962" alt="dark-color" src="https://cloud.githubusercontent.com/assets/1791760/9807304/fe010084-586e-11e5-8039-2d803cc57ec8.png">
-
+<img width="962" alt="dark-color" src="https://cloud.githubusercontent.com/assets/1791760/9807444/fde82de6-5870-11e5-9e20-05a9d736e136.png">
 * **Light theme** (enabled via `--invert-color` option)
 
 <img width="962" alt="light-color" src="https://cloud.githubusercontent.com/assets/1791760/9807312/129ce45e-586f-11e5-8e26-fe818af0ec09.png">
