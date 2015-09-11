@@ -155,7 +155,7 @@ var Some_Var1able = someValue
 ***
 
 ### [Flag force casts](https://github.com/alykhank/tailor/issues/114)
-Avoid using forced casting because Swift is not able to determine at compile time if the type conversion will succeed.  In the event of an unsuccessful conversation, a runtime error will be triggered. Optional conversions are safer and should be used when possible.
+Avoid using the forced form of the type cast operator (`as!`) because Swift is not able to determine at compile time if the type conversion will succeed.  In the event of an unsuccessful conversion, a runtime error will be triggered. The conditional form of the type cast operator (`as?`) is safer and should be used when possible.
 
 *Preferred*
 ```swift
