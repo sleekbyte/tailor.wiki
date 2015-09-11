@@ -1,23 +1,36 @@
-* [UpperCamelCase naming](#uppercamelcase-naming)
-* [lowerCamelCase naming](#lowercamelcase-naming)
-* [Flag redundant parentheses](#flag-redundant-parentheses)
-* [One true brace style](#one-true-brace-style)
-* [Flag force casts](#flag-force-casts)
-* [Flag semicolon terminated statements](#flag-semicolon-terminated-statements)
-* [Flag "k-prefixed" constants](#flag-k-prefixed-constants)
-* [Restrict number of lines per file and construct body](#restrict-number-of-lines-per-file-and-construct-body)
-* [Restrict lengths of lines and construct names](#restrict-lengths-of-lines-and-construct-names)
-* [One import per line](#one-import-per-line)
-* [Flag leading whitespace in a file](#flag-leading-whitespace-in-a-file)
-* [Single newline at end of source file](#single-newline-at-end-of-source-file)
-* [Flag trailing whitespace](#flag-trailing-whitespace)
-* [Whitespace around colon](#whitespace-around-colon)
-* [Whitespace around arrow](#whitespace-around-arrow)
-* [Whitespace between construct and opening brace](#whitespace-between-construct-and-opening-brace)
-* [Comment Whitespace Checks] (#comment-whitespace-checks)
-* [Blank lines around functions] (#blank-lines-around-functions)
+* [ [upper-camel-case]](#uppercamelcase-naming) UpperCamelCase naming
+* [ [lower-camel-case]](#lowercamelcase-naming) lowerCamelCase naming
+* [ [redundant-parentheses]](#flag-redundant-parentheses) Flag redundant parentheses
+* [ [brace-style]](#one-true-brace-style) One true brace style
+* [ [forced-type-cast]](#flag-force-casts) Flag force casts
+* [ [terminating-semicolon]](#flag-semicolon-terminated-statements) Flag semicolon terminated statements
+* [ [constant-k-prefix]](#flag-k-prefixed-constants) Flag "k-prefixed" constants
+* [ [multiple-imports]](#one-import-per-line) One import per line
+* [ [file-leading-whitespace]](#flag-leading-whitespace-in-a-file) Flag leading whitespace in a file
+* [ [file-terminating-newline]](#single-newline-at-end-of-source-file) Single newline at end of source file
+* [ [trailing-whitespace]](#flag-trailing-whitespace) Flag trailing whitespace
 
-**Total: 18**
+-- group them
+* [ [whitespace]](#whitespace-around-colon) Whitespace around colon
+* [ [whitespace]](#whitespace-around-arrow) Whitespace around arrow
+* [ [whitespace]](#whitespace-between-construct-and-opening-brace) Whitespace between construct and opening brace
+
+* [ [comment-whitespace]](#comment-whitespace-checks) Comment Whitespace Checks
+* [ [function-whitespace]](#blank-lines-around-functions) Blank lines around functions
+* [ [constant-naming]](#)
+
+--- group them
+* [ [blank]](#restrict-number-of-lines-per-file-and-construct-body) Restrict number of lines per file and construct body
+* [ [blank]](#restrict-lengths-of-lines-and-construct-names) Restrict lengths of lines and construct names
+* [ [max-class-length]](#)
+* [ [max-struct-length]](#)
+* [ [max-closure-length]](#)
+* [ [max-function-length]](#)
+* [ [max-file-length]](#)
+* [ [max-line-length]](#)
+* [ [max-name-length]](#)
+
+**Total: __**
 
 ***
 
