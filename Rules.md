@@ -21,14 +21,14 @@
 
 ### Length
 * [ [blank]](#restrict-number-of-lines-per-file-and-construct-body) Restrict number of lines per file and construct body
+  * [ [max-class-length]](#)
+  * [ [max-struct-length]](#)
+  * [ [max-closure-length]](#)
+  * [ [max-function-length]](#)
+  * [ [max-file-length]](#)
 * [ [blank]](#restrict-lengths-of-lines-and-construct-names) Restrict lengths of lines and construct names
-* [ [max-class-length]](#)
-* [ [max-struct-length]](#)
-* [ [max-closure-length]](#)
-* [ [max-function-length]](#)
-* [ [max-file-length]](#)
-* [ [max-line-length]](#)
-* [ [max-name-length]](#)
+  * [ [max-line-length]](#)
+  * [ [max-name-length]](#)
 
 **Total: 22**
 
