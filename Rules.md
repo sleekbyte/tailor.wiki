@@ -948,8 +948,8 @@ let number = 42••¬
 
 ### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
 
-No whitespace preceding colon, exactly one whitespace after colon.
-
+For [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations, [`dict`](#) literals and type, and [`case`](#) statements, there should be no whitespace preceding the colon and exactly one whitespace after the colon.
+However, for [conditional expressions](#conditional-expresions) there should be a single whitespace before and after the colon.
 ####Variable declarations
 
 *Preferred*
@@ -1050,8 +1050,6 @@ func someFunction<T: SomeClass, U: SomeProtocol>(someT: T, someU: U) {
 func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
 }
 ```
-
-Single whitespace before and after colon.
 
 #### Conditional expressions
 
