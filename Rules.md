@@ -12,9 +12,10 @@
 * [ [constant-k-prefix]](#flag-k-prefixed-constants) Flag "k-prefixed" constants
 
 ### Whitespace
-* [ [whitespace]](#whitespace-around-colon) Whitespace around colon
-* [ [whitespace]](#whitespace-around-arrow) Whitespace around arrow
-* [ [whitespace]](#whitespace-between-construct-and-opening-brace) Whitespace between construct and opening brace
+* [ [whitespace]](#whitespace-around-colon)
+  * Whitespace around colon
+  * Whitespace around arrow
+  * Whitespace between construct and opening brace
 * [ [file-leading-whitespace]](#flag-leading-whitespace-in-a-file) Flag leading whitespace in a file
 * [ [file-terminating-newline]](#single-newline-at-end-of-source-file) Single newline at end of source file
 * [ [trailing-whitespace]](#flag-trailing-whitespace) Flag trailing whitespace
@@ -816,6 +817,7 @@ repeat {
 } while true;
 ```
 ***
+
 ### [Flag "k-prefixed" constants](https://github.com/alykhank/tailor/issues/11)
 *Preferred*
 ```swift
@@ -827,7 +829,7 @@ let MaxHeight = 42
 ```swift
 let kMaxHeight = 42
 ```
-***
+
 
 ### [Restrict number of lines per file and construct body](https://github.com/alykhank/tailor/issues/14)
 ```bash
@@ -942,6 +944,7 @@ let number = 42••¬
 ```
 ***
 
+### Whitespace
 ### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
 
 #### No whitespace preceding colon, exactly one whitespace after colon
@@ -1046,7 +1049,6 @@ func someFunction<T: SomeClass, U: SomeProtocol>(someT: T, someU: U) {
 func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
 }
 ```
-***
 
 #### Single whitespace before and after colon
 
@@ -1062,6 +1064,7 @@ var x = condition ? a : b
 var x = condition ? a: b
 var x = condition ? a   : b
 ```
+***
 
 ### [Whitespace around arrow](https://github.com/alykhank/tailor/issues/89)
 
@@ -1094,7 +1097,6 @@ names.map() {
   return 1
 }
 ```
-***
 
 #### Subscript declarations
 *Preferred*
@@ -1120,7 +1122,6 @@ struct TimesTable {
     }
 }
 ```
-***
 
 #### Function Types
 
