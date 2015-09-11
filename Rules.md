@@ -990,7 +990,7 @@ var y = (key: 1, value: 2)
 var y = (key:1, value : 2)
 ```
 
-Function declarations.
+#### Function declarations
 
 *Preferred*
 ```swift
