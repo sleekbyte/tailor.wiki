@@ -177,6 +177,7 @@ print("Movie: '\(movie.name)', dir. \(movie.director)")
 #### Control flow constructs
 
 - if, else if statement
+
 *Preferred*
 ```swift
 if SomeCondition {
@@ -194,6 +195,7 @@ if (SomeCondition) {
 ```
 
 - switch statement
+
 *Preferred*
 ```swift
 switch SomeData {
@@ -211,6 +213,7 @@ switch (SomeData) {
 ```
 
 - for loop
+
 *Preferred*
 ```swift
 for var i = 0; i < 10; i+=1 {
@@ -226,6 +229,7 @@ for (var i = 0; i < 10; i+=1) {
 ```
 
 - while loop
+
 *Preferred*
 ```swift
 while SomeCondition {
@@ -241,6 +245,7 @@ while (SomeCondition) {
 ```
 
 - repeat-while loop
+
 *Preferred*
 ```swift
 repeat {
@@ -255,8 +260,9 @@ repeat {
 } while (SomeCondition)
 ```
 
-*Preferred*
 - guard clause
+
+*Preferred*
 ```swift
 guard true else {   }
 ```
