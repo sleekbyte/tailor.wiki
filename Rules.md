@@ -1,25 +1,27 @@
-* [ [upper-camel-case]](#uppercamelcase-naming) UpperCamelCase naming
-* [ [lower-camel-case]](#lowercamelcase-naming) lowerCamelCase naming
+### Others
 * [ [redundant-parentheses]](#flag-redundant-parentheses) Flag redundant parentheses
 * [ [brace-style]](#one-true-brace-style) One true brace style
 * [ [forced-type-cast]](#flag-force-casts) Flag force casts
-* [ [terminating-semicolon]](#flag-semicolon-terminated-statements) Flag semicolon terminated statements
-* [ [constant-k-prefix]](#flag-k-prefixed-constants) Flag "k-prefixed" constants
 * [ [multiple-imports]](#one-import-per-line) One import per line
-* [ [file-leading-whitespace]](#flag-leading-whitespace-in-a-file) Flag leading whitespace in a file
-* [ [file-terminating-newline]](#single-newline-at-end-of-source-file) Single newline at end of source file
-* [ [trailing-whitespace]](#flag-trailing-whitespace) Flag trailing whitespace
+* [ [terminating-semicolon]](#flag-semicolon-terminated-statements) Flag semicolon terminated statements
 
--- group them
+### Naming
+* [ [upper-camel-case]](#uppercamelcase-naming) UpperCamelCase naming
+* [ [lower-camel-case]](#lowercamelcase-naming) lowerCamelCase naming
+* [ [constant-naming]](#)
+* [ [constant-k-prefix]](#flag-k-prefixed-constants) Flag "k-prefixed" constants
+
+### Whitespace
 * [ [whitespace]](#whitespace-around-colon) Whitespace around colon
 * [ [whitespace]](#whitespace-around-arrow) Whitespace around arrow
 * [ [whitespace]](#whitespace-between-construct-and-opening-brace) Whitespace between construct and opening brace
-
+* [ [file-leading-whitespace]](#flag-leading-whitespace-in-a-file) Flag leading whitespace in a file
+* [ [file-terminating-newline]](#single-newline-at-end-of-source-file) Single newline at end of source file
+* [ [trailing-whitespace]](#flag-trailing-whitespace) Flag trailing whitespace
 * [ [comment-whitespace]](#comment-whitespace-checks) Comment Whitespace Checks
 * [ [function-whitespace]](#blank-lines-around-functions) Blank lines around functions
-* [ [constant-naming]](#)
 
---- group them
+### Length
 * [ [blank]](#restrict-number-of-lines-per-file-and-construct-body) Restrict number of lines per file and construct body
 * [ [blank]](#restrict-lengths-of-lines-and-construct-names) Restrict lengths of lines and construct names
 * [ [max-class-length]](#)
@@ -30,14 +32,12 @@
 * [ [max-line-length]](#)
 * [ [max-name-length]](#)
 
-**Total: __**
+**Total: 22**
 
 ***
 
 ### [UpperCamelCase naming](https://github.com/alykhank/tailor/issues/8)
 [`class`](#class-names), [`enum`](#enumeration-types), [enum value](#enumeration-values), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention : several words are joined together, and the first letter of every word is capitalized.
-
-
 
 #### Class names
 
