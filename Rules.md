@@ -184,20 +184,472 @@ let kMaxHeight = 42
 ```
 ***
 
-### [Flag force casts](https://github.com/alykhank/tailor/issues/114)
-Avoid using the forced form of the type cast operator (`as!`) because Swift is not able to determine at compile time if the type conversion will succeed.  In the event of an unsuccessful conversion, a runtime error will be triggered. The conditional form of the type cast operator (`as?`) is safer and should be used when possible.
+### Whitespace rules
+  * [Whitespace around colon](#whitespace-around-colon)
+  * [Whitespace around arrow](#whitespace-around-arrow)
+  * [Whitespace between construct and opening brace](#whitespace-between-construct-and-opening-brace)
+
+### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
+
+There should be no whitespace preceding the colon, exactly one whitespace after the colon for:
+* [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations
+* [`dict`](#) literals and type
+* [`case`](#) statements
+
+However, for [conditional expressions](#conditional-expresions) there should be a single whitespace before and after the colon.
+####Variable declarations
 
 *Preferred*
 ```swift
-if let movie = item as? Movie {
-    print("Movie: '\(movie.name)', dir. \(movie.director)")
+var x: Int = 2
+```
+*Not Preferred*
+```swift
+var x : Int
+var y:   String
+```
+#### Dictionary literals and types
+
+*Preferred*
+```swift
+var x = [ 'key1': 1, 'key2': 2 ]
+var y: [ Int: String ]
+```
+
+*Not Preferred*
+```swift
+var x = [ 'key1' : 1, 'key2':  3]
+var y: [ Int :    String ]
+```
+
+#### Case statements
+
+*Preferred*
+```swift
+switch character {
+case "a": doSomething(a);
+default: alert();
 }
 ```
 
 *Not Preferred*
 ```swift
-let movie = item as! Movie
-print("Movie: '\(movie.name)', dir. \(movie.director)")
+switch character {
+case "a" : doSomething(a);
+default:     alert();
+}
+```
+
+#### Class, Struct, Protocol, and Extension declarations
+
+*Preferred*
+```swift
+class ClassName: BaseClass {
+}
+
+struct StructName: BaseStruct {
+}
+
+protocol ProtocolName: AnotherProtocol {
+}
+
+extension TypeName: ProtocolName {
+}
+```
+
+*Not Preferred*
+```swift
+class ClassName : BaseClass {
+}
+
+struct StructName:  BaseStruct {
+}
+
+protocol ProtocolName:AnotherProtocol {
+}
+
+extension TypeName : ProtocolName {
+}
+```
+
+#### Tuple declarations
+
+*Preferred*
+```swift
+var y = (key: 1, value: 2)
+```
+
+*Not Preferred*
+```swift
+var y = (key:1, value : 2)
+```
+
+#### Function declarations
+
+*Preferred*
+```swift
+func someFunction<T: SomeClass, U: SomeProtocol>(someT: T, someU: U) {
+}
+```
+
+*Not Preferred*
+```swift
+func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
+}
+```
+
+#### Conditional expressions
+
+*Preferred*
+```swift
+var x = condition ? a : b
+```
+
+*Not Preferred*
+```swift
+var x = condition ? a: b
+var x = condition ? a   : b
+```
+***
+
+### [Whitespace around arrow](https://github.com/alykhank/tailor/issues/89)
+
+Prefer a single space before and after '->'.
+
+#### Function and Closure declarations
+
+*Preferred*
+
+```swift
+func onePlusTwo() -> Int {
+  return 1 + 2
+}
+
+names.map() {
+  (name) -> Int in
+  return 1
+}
+```
+
+*Not Preferred*
+
+```swift
+func onePlusTwo()->Int {
+  return 1 + 2
+}
+
+names.map() {
+  (name)  ->  Int in
+  return 1
+}
+```
+
+#### Subscript declarations
+*Preferred*
+
+```swift
+struct TimesTable {
+    let multiplier: Int
+
+    subscript(index: Int) -> Int {
+        return multiplier * index
+    }
+}
+```
+
+*Not Preferred*
+
+```swift
+struct TimesTable {
+    let multiplier: Int
+
+    subscript(index: Int)-> Int {
+        return multiplier * index
+    }
+}
+```
+
+#### Function Types
+
+*Preferred*
+
+```swift
+func something() -> (Int, Int) -> (Int) {
+  // do something
+}
+```
+
+*Not Preferred*
+
+```swift
+func something() -> (Int, Int)-> (Int) {
+  // do something
+}
+
+func something() -> (Int, Int)  -> (Int) {
+  // do something
+}
+```
+***
+
+### [Whitespace between construct and opening brace](https://github.com/alykhank/tailor/issues/89)
+
+Single whitespace preferred between construct and opening brace.
+
+*Preferred*
+```swift
+func helloWorld {
+ // do something
+}
+```
+
+*Not Preferred*
+```swift
+func helloWorld{
+    // do something
+}
+
+class helloWorld     {
+    var message: String
+}
+```
+***
+
+### [Flag leading whitespace in a file](https://github.com/alykhank/tailor/issues/115)
+*Preferred*
+```swift
+1 import Foundation
+```
+
+*Not Preferred*
+```swift
+1 ¬
+2 import Foundation
+```
+```swift
+1 ••import Foundation
+```
+***
+
+### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/122)
+Verify that source files terminate with a `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
+
+Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
+
+*Preferred*
+```swift
+let myConstant = 42¬
+<EOF>
+```
+
+*Not Preferred*
+```swift
+let myConstant = 42<EOF>
+```
+```swift
+let myConstant = 42¬
+¬
+¬
+<EOF>
+```
+***
+
+### [Flag trailing whitespace](https://github.com/alykhank/tailor/issues/113)
+*Preferred*
+```swift
+let number = 42¬
+```
+
+*Not Preferred*
+```swift
+let number = 42••¬
+```
+***
+
+### [Comment Whitespace Checks](https://github.com/alykhank/tailor/issues/89)
+
+Prefer _at least one_ whitespace character after a comment opening symbol (`//` or `/*`) and _at least one_ whitespace character before a comment closing symbol (`*/`).
+
+*Preferred*
+```swift
+// this is a comment
+
+/* This is a
+multiline comment */
+
+/* This is a
+multiline comment
+*/
+```
+
+*Not Preferred*
+```swift
+//this is a comment
+
+/*This is a
+multiline comment*/
+```
+***
+
+### [Blank lines around functions](https://github.com/alykhank/tailor/issues/89)
+
+Every function and method declaration should have _one_ blank line before and after itself. An exception to this rule are functions that are declared at the start of a file (only need one blank line after their declaration) or at the end of a file (only need one blank line before their declaration). Comments immediately before a function declaration (no blank lines between them and the function) are considered to be part of the declaration. 
+
+*Preferred*
+
+```swift
+func function1() {
+  var text = 1
+  var text = 2
+}
+
+function1()
+
+// a comment
+func function2() {
+  // something goes here
+}
+
+struct SomeStruct {
+
+  func function3() {
+    // something goes here
+  }
+
+  func function4() {
+    // something else goes here
+  };
+
+}
+
+func function5() {
+  // something goes here
+}
+```
+
+*Not Preferred*
+```swift
+func function1() {
+  var text = 1
+  var text = 2
+}
+function1()
+// a comment
+func function2() {
+  // something goes here
+}
+
+struct SomeStruct {
+  func function3() {
+    // something goes here
+  }
+  
+  func function4() {
+    // something else goes here
+  };
+}
+func function5() {
+  // something goes here
+}
+```
+***
+
+### [max-class-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the lengths of class bodies.
+```bash
+tailor [--max-class-length <x>]
+```
+
+For example, limiting classes to 2 lines would trigger a violation for the following 3 line class:
+```swift
+1 class ThreeLineClass {
+2     // This class spans from lines 1-4.
+3
+4 }
+```
+***
+
+### [max-closure-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the lengths of closure bodies.
+```bash
+tailor [--max-closure-length <x>]
+```
+
+For example, limiting closures to 2 lines would trigger a violation for the following 3 line closure:
+```swift
+1 reversed = names.sort({ (s1: String, s2: String) -> Bool in
+2     // This closure spans from lines 1-4.
+3     return s1 > s2
+4 })
+```
+***
+
+### [max-file-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the length of each file.
+```bash
+tailor [--max-file-length <x>]
+```
+
+For example, limiting files to 2 lines would trigger a violation for the following 3 line file:
+```swift
+1 let myHello = "Hello,"
+2 let myWorld = " world!"
+3 println(myHello + myWorld)
+```
+***
+
+### [max-function-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the lengths of function bodies.
+```bash
+tailor [--max-function-length <x>]
+```
+
+For example, limiting functions to 2 lines would trigger a violation for the following 3 line function:
+```swift
+1 func helloWorld() {
+2     // This function spans from lines 1-4.
+3     println("Hello, world!")
+4 }
+```
+***
+
+### [max-struct-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the lengths of struct bodies.
+```bash
+tailor [--max-struct-length <x>]
+```
+
+For example, limiting structs to 2 lines would trigger a violation for the following 3 line struct:
+```swift
+1 struct ThreeLineStruct {
+2     // This struct spans from lines 1-4.
+3
+4 }
+```
+***
+
+### [max-line-length](https://github.com/alykhank/tailor/issues/13)
+Enforce a character limit on the length of each line.
+```bash
+tailor [-l <x>|--max-line-length <x>]
+```
+
+For example, limiting lines to 10 characters would trigger a violation for the following 14 character line:
+```swift
+let hello = 42
+```
+***
+
+### [max-name-length](https://github.com/alykhank/tailor/issues/13)
+Enforce a character limit on the length of each construct name for classes, enums, enumcases, structs, protocols, elements, functions, labels, setters, typealiases, types, variables, and constants.
+
+```bash
+tailor [--max-name-length <x>]
+```
+
+For example, limiting names to 10 characters would trigger a violation for the following 12 character constant name:
+```swift
+let my12CharName = 42
 ```
 ***
 
@@ -711,6 +1163,38 @@ extension someExtension
 
 ***
 
+### [Flag force casts](https://github.com/alykhank/tailor/issues/114)
+Avoid using the forced form of the type cast operator (`as!`) because Swift is not able to determine at compile time if the type conversion will succeed.  In the event of an unsuccessful conversion, a runtime error will be triggered. The conditional form of the type cast operator (`as?`) is safer and should be used when possible.
+
+*Preferred*
+```swift
+if let movie = item as? Movie {
+    print("Movie: '\(movie.name)', dir. \(movie.director)")
+}
+```
+
+*Not Preferred*
+```swift
+let movie = item as! Movie
+print("Movie: '\(movie.name)', dir. \(movie.director)")
+```
+***
+
+### [One import per line](https://github.com/alykhank/tailor/issues/66)
+Multiple `import` statements should not be defined on a single line.
+
+*Preferred*
+```swift
+import Foundation
+import Cocoa
+```
+
+*Not Preferred*
+```swift
+import Foundation; import Cocoa
+```
+***
+
 ### [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
 
 Swift does not require a semicolon after each statement in your code unless you wish to combine multiple statements on a single line. Do not write multiple statements on a single line separated with semicolons.
@@ -848,488 +1332,4 @@ for ; ; {
 repeat {
 
 } while true;
-```
-***
-
-### [max-class-length](https://github.com/alykhank/tailor/issues/14)
-Enforce a line limit on the lengths of class bodies.
-```bash
-tailor [--max-class-length <x>]
-```
-
-For example, limiting classes to 2 lines would trigger a violation for the following 3 line class:
-```swift
-1 class ThreeLineClass {
-2     // This class spans from lines 1-4.
-3
-4 }
-```
-***
-
-### [max-closure-length](https://github.com/alykhank/tailor/issues/14)
-Enforce a line limit on the lengths of closure bodies.
-```bash
-tailor [--max-closure-length <x>]
-```
-
-For example, limiting closures to 2 lines would trigger a violation for the following 3 line closure:
-```swift
-1 reversed = names.sort({ (s1: String, s2: String) -> Bool in
-2     // This closure spans from lines 1-4.
-3     return s1 > s2
-4 })
-```
-***
-
-### [max-file-length](https://github.com/alykhank/tailor/issues/14)
-Enforce a line limit on the length of each file.
-```bash
-tailor [--max-file-length <x>]
-```
-
-For example, limiting files to 2 lines would trigger a violation for the following 3 line file:
-```swift
-1 let myHello = "Hello,"
-2 let myWorld = " world!"
-3 println(myHello + myWorld)
-```
-***
-
-### [max-function-length](https://github.com/alykhank/tailor/issues/14)
-Enforce a line limit on the lengths of function bodies.
-```bash
-tailor [--max-function-length <x>]
-```
-
-For example, limiting functions to 2 lines would trigger a violation for the following 3 line function:
-```swift
-1 func helloWorld() {
-2     // This function spans from lines 1-4.
-3     println("Hello, world!")
-4 }
-```
-***
-
-### [max-struct-length](https://github.com/alykhank/tailor/issues/14)
-Enforce a line limit on the lengths of struct bodies.
-```bash
-tailor [--max-struct-length <x>]
-```
-
-For example, limiting structs to 2 lines would trigger a violation for the following 3 line struct:
-```swift
-1 struct ThreeLineStruct {
-2     // This struct spans from lines 1-4.
-3
-4 }
-```
-***
-
-### [max-line-length](https://github.com/alykhank/tailor/issues/13)
-Enforce a character limit on the length of each line.
-```bash
-tailor [-l <x>|--max-line-length <x>]
-```
-
-For example, limiting lines to 10 characters would trigger a violation for the following 14 character line:
-```swift
-let hello = 42
-```
-***
-
-### [max-name-length](https://github.com/alykhank/tailor/issues/13)
-Enforce a character limit on the length of each construct name for classes, enums, enumcases, structs, protocols, elements, functions, labels, setters, typealiases, types, variables, and constants.
-
-```bash
-tailor [--max-name-length <x>]
-```
-
-For example, limiting names to 10 characters would trigger a violation for the following 12 character constant name:
-```swift
-let my12CharName = 42
-```
-***
-
-### [One import per line](https://github.com/alykhank/tailor/issues/66)
-Multiple `import` statements should not be defined on a single line.
-
-*Preferred*
-```swift
-import Foundation
-import Cocoa
-```
-
-*Not Preferred*
-```swift
-import Foundation; import Cocoa
-```
-***
-
-### Whitespace rules
-  * [Whitespace around colon](#whitespace-around-colon)
-  * [Whitespace around arrow](#whitespace-around-arrow)
-  * [Whitespace between construct and opening brace](#whitespace-between-construct-and-opening-brace)
-
-### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
-
-There should be no whitespace preceding the colon, exactly one whitespace after the colon for:
-* [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations
-* [`dict`](#) literals and type
-* [`case`](#) statements
-
-However, for [conditional expressions](#conditional-expresions) there should be a single whitespace before and after the colon.
-####Variable declarations
-
-*Preferred*
-```swift
-var x: Int = 2
-```
-*Not Preferred*
-```swift
-var x : Int
-var y:   String
-```
-#### Dictionary literals and types
-
-*Preferred*
-```swift
-var x = [ 'key1': 1, 'key2': 2 ]
-var y: [ Int: String ]
-```
-
-*Not Preferred*
-```swift
-var x = [ 'key1' : 1, 'key2':  3]
-var y: [ Int :    String ]
-```
-
-#### Case statements
-
-*Preferred*
-```swift
-switch character {
-case "a": doSomething(a);
-default: alert();
-}
-```
-
-*Not Preferred*
-```swift
-switch character {
-case "a" : doSomething(a);
-default:     alert();
-}
-```
-
-#### Class, Struct, Protocol, and Extension declarations
-
-*Preferred*
-```swift
-class ClassName: BaseClass {
-}
-
-struct StructName: BaseStruct {
-}
-
-protocol ProtocolName: AnotherProtocol {
-}
-
-extension TypeName: ProtocolName {
-}
-```
-
-*Not Preferred*
-```swift
-class ClassName : BaseClass {
-}
-
-struct StructName:  BaseStruct {
-}
-
-protocol ProtocolName:AnotherProtocol {
-}
-
-extension TypeName : ProtocolName {
-}
-```
-
-#### Tuple declarations
-
-*Preferred*
-```swift
-var y = (key: 1, value: 2)
-```
-
-*Not Preferred*
-```swift
-var y = (key:1, value : 2)
-```
-
-#### Function declarations
-
-*Preferred*
-```swift
-func someFunction<T: SomeClass, U: SomeProtocol>(someT: T, someU: U) {
-}
-```
-
-*Not Preferred*
-```swift
-func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
-}
-```
-
-#### Conditional expressions
-
-*Preferred*
-```swift
-var x = condition ? a : b
-```
-
-*Not Preferred*
-```swift
-var x = condition ? a: b
-var x = condition ? a   : b
-```
-***
-
-### [Whitespace around arrow](https://github.com/alykhank/tailor/issues/89)
-
-Prefer a single space before and after '->'.
-
-#### Function and Closure declarations
-
-*Preferred*
-
-```swift
-func onePlusTwo() -> Int {
-  return 1 + 2
-}
-
-names.map() {
-  (name) -> Int in
-  return 1
-}
-```
-
-*Not Preferred*
-
-```swift
-func onePlusTwo()->Int {
-  return 1 + 2
-}
-
-names.map() {
-  (name)  ->  Int in
-  return 1
-}
-```
-
-#### Subscript declarations
-*Preferred*
-
-```swift
-struct TimesTable {
-    let multiplier: Int
-
-    subscript(index: Int) -> Int {
-        return multiplier * index
-    }
-}
-```
-
-*Not Preferred*
-
-```swift
-struct TimesTable {
-    let multiplier: Int
-
-    subscript(index: Int)-> Int {
-        return multiplier * index
-    }
-}
-```
-
-#### Function Types
-
-*Preferred*
-
-```swift
-func something() -> (Int, Int) -> (Int) {
-  // do something
-}
-```
-
-*Not Preferred*
-
-```swift
-func something() -> (Int, Int)-> (Int) {
-  // do something
-}
-
-func something() -> (Int, Int)  -> (Int) {
-  // do something
-}
-```
-***
-
-### [Whitespace between construct and opening brace](https://github.com/alykhank/tailor/issues/89)
-
-Single whitespace preferred between construct and opening brace.
-
-*Preferred*
-```swift
-func helloWorld {
- // do something
-}
-```
-
-*Not Preferred*
-```swift
-func helloWorld{
-    // do something
-}
-
-class helloWorld     {
-    var message: String
-}
-```
-***
-
-### [Flag leading whitespace in a file](https://github.com/alykhank/tailor/issues/115)
-*Preferred*
-```swift
-1 import Foundation
-```
-
-*Not Preferred*
-```swift
-1 ¬
-2 import Foundation
-```
-```swift
-1 ••import Foundation
-```
-***
-
-### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/122)
-Verify that source files terminate with a `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
-
-Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
-
-*Preferred*
-```swift
-let myConstant = 42¬
-<EOF>
-```
-
-*Not Preferred*
-```swift
-let myConstant = 42<EOF>
-```
-```swift
-let myConstant = 42¬
-¬
-¬
-<EOF>
-```
-***
-
-### [Flag trailing whitespace](https://github.com/alykhank/tailor/issues/113)
-*Preferred*
-```swift
-let number = 42¬
-```
-
-*Not Preferred*
-```swift
-let number = 42••¬
-```
-***
-
-### [Comment Whitespace Checks](https://github.com/alykhank/tailor/issues/89)
-
-Prefer _at least one_ whitespace character after a comment opening symbol (`//` or `/*`) and _at least one_ whitespace character before a comment closing symbol (`*/`).
-
-*Preferred*
-```swift
-// this is a comment
-
-/* This is a
-multiline comment */
-
-/* This is a
-multiline comment
-*/
-```
-
-*Not Preferred*
-```swift
-//this is a comment
-
-/*This is a
-multiline comment*/
-```
-***
-
-### [Blank lines around functions](https://github.com/alykhank/tailor/issues/89)
-
-Every function and method declaration should have _one_ blank line before and after itself. An exception to this rule are functions that are declared at the start of a file (only need one blank line after their declaration) or at the end of a file (only need one blank line before their declaration). Comments immediately before a function declaration (no blank lines between them and the function) are considered to be part of the declaration. 
-
-*Preferred*
-
-```swift
-func function1() {
-  var text = 1
-  var text = 2
-}
-
-function1()
-
-// a comment
-func function2() {
-  // something goes here
-}
-
-struct SomeStruct {
-
-  func function3() {
-    // something goes here
-  }
-
-  func function4() {
-    // something else goes here
-  };
-
-}
-
-func function5() {
-  // something goes here
-}
-```
-
-*Not Preferred*
-```swift
-func function1() {
-  var text = 1
-  var text = 2
-}
-function1()
-// a comment
-func function2() {
-  // something goes here
-}
-
-struct SomeStruct {
-  func function3() {
-    // something goes here
-  }
-  
-  func function4() {
-    // something else goes here
-  };
-}
-func function5() {
-  // something goes here
-}
 ```
