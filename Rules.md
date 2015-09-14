@@ -5,12 +5,12 @@
 * [ [constant-k-prefix]](#constant-k-prefix) Flag "k-prefixed" constants
 
 ### Whitespace
-* [ [whitespace]](#whitespace-rules) Whitespace rules
-* [ [file-leading-whitespace]](#flag-leading-whitespace-in-a-file) Flag leading whitespace in a file
-* [ [file-terminating-newline]](#single-newline-at-end-of-source-file) Single newline at end of source file
-* [ [trailing-whitespace]](#flag-trailing-whitespace) Flag trailing whitespace
-* [ [comment-whitespace]](#comment-whitespace-checks) Comment Whitespace Checks
-* [ [function-whitespace]](#blank-lines-around-functions) Blank lines around functions
+* [ [whitespace]](#whitespace) Whitespace rules
+* [ [leading-whitespace]](#leading-whitespace) Flag leading whitespace in a file
+* [ [terminating-newline]](#terminating-newline) Single newline at end of source file
+* [ [trailing-whitespace]](#trailing-whitespace) Flag trailing whitespace
+* [ [comment-whitespace]](#comment-whitespace) Comment whitespace checks
+* [ [function-whitespace]](#function-whitespace) Blank lines around functions
 
 ### Length
 * Restrict number of lines per file and construct body
@@ -24,11 +24,11 @@
   * [ [max-name-length]](#max-name-length)
 
 ### Others
-* [ [redundant-parentheses]](#flag-redundant-parentheses) Flag redundant parentheses
-* [ [brace-style]](#one-true-brace-style) One true brace style
-* [ [forced-type-cast]](#flag-force-casts) Flag force casts
-* [ [multiple-imports]](#one-import-per-line) One import per line
-* [ [terminating-semicolon]](#flag-semicolon-terminated-statements) Flag semicolon terminated statements
+* [ [redundant-parentheses]](#redundant-parentheses) Flag redundant parentheses
+* [ [brace-style]](#brace-style) One true brace style
+* [ [forced-type-cast]](#forced-type-cast) Flag force casts
+* [ [multiple-imports]](#multiple-imports) One import per line
+* [ [terminating-semicolon]](#terminating-semicolon) Flag semicolon terminated statements
 
 **Total: 22**
 
@@ -184,7 +184,7 @@ let kMaxHeight = 42
 ```
 ***
 
-### Whitespace rules
+### whitespace
   * [Whitespace around colon](#whitespace-around-colon)
   * [Whitespace around arrow](#whitespace-around-arrow)
   * [Whitespace between construct and opening brace](#whitespace-between-construct-and-opening-brace)
@@ -193,11 +193,11 @@ let kMaxHeight = 42
 
 There should be no whitespace preceding the colon, exactly one whitespace after the colon for:
 * [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations
-* [`dict`](#) literals and type
-* [`case`](#) statements
+* [`dict`](#dictionary-literals-and-types) literals and types
+* [`case`](#case-statements) statements
 
 However, for [conditional expressions](#conditional-expresions) there should be a single whitespace before and after the colon.
-####Variable declarations
+#### Variable declarations
 
 *Preferred*
 ```swift
@@ -393,7 +393,6 @@ func something() -> (Int, Int)  -> (Int) {
 ***
 
 ### [Whitespace between construct and opening brace](https://github.com/alykhank/tailor/issues/89)
-
 Single whitespace preferred between construct and opening brace.
 
 *Preferred*
@@ -415,7 +414,9 @@ class helloWorld     {
 ```
 ***
 
-### [Flag leading whitespace in a file](https://github.com/alykhank/tailor/issues/115)
+### [leading-whitespace](https://github.com/alykhank/tailor/issues/115)
+Verify that source files begin with a non-whitespace character.
+
 *Preferred*
 ```swift
 1 import Foundation
@@ -431,8 +432,8 @@ class helloWorld     {
 ```
 ***
 
-### [Single newline at end of source file](https://github.com/alykhank/tailor/issues/122)
-Verify that source files terminate with a `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
+### [terminating-newline](https://github.com/alykhank/tailor/issues/122)
+Verify that source files terminate with exactly one `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
 
 Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
 
@@ -454,7 +455,9 @@ let myConstant = 42¬
 ```
 ***
 
-### [Flag trailing whitespace](https://github.com/alykhank/tailor/issues/113)
+### [trailing-whitespace](https://github.com/alykhank/tailor/issues/113)
+Flag whitespace after the last non-whitespace character on each line until the newline.
+
 *Preferred*
 ```swift
 let number = 42¬
@@ -466,7 +469,7 @@ let number = 42••¬
 ```
 ***
 
-### [Comment Whitespace Checks](https://github.com/alykhank/tailor/issues/89)
+### [comment-whitespace](https://github.com/alykhank/tailor/issues/89)
 
 Prefer _at least one_ whitespace character after a comment opening symbol (`//` or `/*`) and _at least one_ whitespace character before a comment closing symbol (`*/`).
 
@@ -491,9 +494,9 @@ multiline comment*/
 ```
 ***
 
-### [Blank lines around functions](https://github.com/alykhank/tailor/issues/89)
+### [function-whitespace](https://github.com/alykhank/tailor/issues/89)
 
-Every function and method declaration should have _one_ blank line before and after itself. An exception to this rule are functions that are declared at the start of a file (only need one blank line after their declaration) or at the end of a file (only need one blank line before their declaration). Comments immediately before a function declaration (no blank lines between them and the function) are considered to be part of the declaration. 
+Every function and method declaration should have _one_ blank line before and after itself. An exception to this rule are functions that are declared at the start of a file (only need one blank line after their declaration) or at the end of a file (only need one blank line before their declaration). Comments immediately before a function declaration (no blank lines between them and the function) are considered to be part of the declaration.
 
 *Preferred*
 
@@ -543,7 +546,7 @@ struct SomeStruct {
   func function3() {
     // something goes here
   }
-  
+
   func function4() {
     // something else goes here
   };
@@ -653,7 +656,7 @@ let my12CharName = 42
 ```
 ***
 
-### [Flag redundant parentheses](https://github.com/alykhank/tailor/issues/72)
+### [redundant-parentheses](https://github.com/alykhank/tailor/issues/72)
 [Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Exception handling constructs](#exception-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dictionary`, `initializer patterns`) should not be enclosed in parentheses.
 
 #### Control flow constructs
@@ -830,7 +833,7 @@ var x = (2)
 ```
 ***
 
-### [One true brace style](https://github.com/alykhank/tailor/issues/86)
+### [brace-style](https://github.com/alykhank/tailor/issues/86)
 Definitions of
 - [`class`](#classes)
 - [`struct`](#structs)
@@ -843,7 +846,7 @@ Definitions of
 - [Getters and Setters](#getters-and-setters) (`set`, `get`)
 - [`extension`](#extensions)
 
-should follow the [One True Brace (OTB)](https://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS) style: 
+should follow the [One True Brace Style (1TBS)](https://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS):
 each construct has its opening brace one the same line along with the same indentation level as its header, the statements within the braces are indented, and the closing brace at the end is on the same indentation level as the header of the function at a line of its own. Braces are not omitted for a control statement with only a single statement in its scope.
 
 #### Classes
@@ -1163,7 +1166,7 @@ extension someExtension
 
 ***
 
-### [Flag force casts](https://github.com/alykhank/tailor/issues/114)
+### [forced-type-cast](https://github.com/alykhank/tailor/issues/114)
 Avoid using the forced form of the type cast operator (`as!`) because Swift is not able to determine at compile time if the type conversion will succeed.  In the event of an unsuccessful conversion, a runtime error will be triggered. The conditional form of the type cast operator (`as?`) is safer and should be used when possible.
 
 *Preferred*
@@ -1180,7 +1183,7 @@ print("Movie: '\(movie.name)', dir. \(movie.director)")
 ```
 ***
 
-### [One import per line](https://github.com/alykhank/tailor/issues/66)
+### [multiple-imports](https://github.com/alykhank/tailor/issues/66)
 Multiple `import` statements should not be defined on a single line.
 
 *Preferred*
@@ -1195,7 +1198,7 @@ import Foundation; import Cocoa
 ```
 ***
 
-### [Flag semicolon terminated statements](https://github.com/alykhank/tailor/issues/10)
+### [terminating-semicolon](https://github.com/alykhank/tailor/issues/10)
 
 Swift does not require a semicolon after each statement in your code unless you wish to combine multiple statements on a single line. Do not write multiple statements on a single line separated with semicolons.
 
