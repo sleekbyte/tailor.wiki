@@ -155,7 +155,7 @@ var Some_Var1able = someValue
 ***
 
 ### [constant-naming](https://github.com/sleekbyte/tailor/issues/12)
-Global constants should follow either UpperCamelCase or lowerCamelCase naming conventions. Local constants should follow lowerCamelCase naming conventions.
+Global constants should follow either *UpperCamelCase* or *lowerCamelCase* naming conventions. Local constants should follow *lowerCamelCase* naming conventions.
 
 *Preferred*
 ```swift
@@ -196,7 +196,7 @@ There should be no whitespace preceding the colon, exactly one whitespace after 
 * [`dict`](#dictionary-literals-and-types) literals and types
 * [`case`](#case-statements) statements
 
-However, for [conditional expressions](#conditional-expresions) there should be a single whitespace before and after the colon.
+However, for [conditional expressions](#conditional-expressions) there should be a single whitespace before and after the colon.
 #### Variable declarations
 
 *Preferred*
