@@ -1,10 +1,3 @@
-### Others
-* [ [redundant-parentheses]](#flag-redundant-parentheses) Flag redundant parentheses
-* [ [brace-style]](#one-true-brace-style) One true brace style
-* [ [forced-type-cast]](#flag-force-casts) Flag force casts
-* [ [multiple-imports]](#one-import-per-line) One import per line
-* [ [terminating-semicolon]](#flag-semicolon-terminated-statements) Flag semicolon terminated statements
-
 ### Naming
 * [ [upper-camel-case]](#uppercamelcase-naming) UpperCamelCase naming
 * [ [lower-camel-case]](#lowercamelcase-naming) lowerCamelCase naming
@@ -20,15 +13,22 @@
 * [ [function-whitespace]](#blank-lines-around-functions) Blank lines around functions
 
 ### Length
-* [ [blank]](#restrict-number-of-lines-per-file-and-construct-body) Restrict number of lines per file and construct body
-  * [ [max-class-length]](#)
-  * [ [max-struct-length]](#)
-  * [ [max-closure-length]](#)
-  * [ [max-function-length]](#)
-  * [ [max-file-length]](#)
-* [ [blank]](#restrict-lengths-of-lines-and-construct-names) Restrict lengths of lines and construct names
-  * [ [max-line-length]](#)
-  * [ [max-name-length]](#)
+* Restrict number of lines per file and construct body
+  * [ [max-class-length]](#max-class-length)
+  * [ [max-closure-length]](#max-closure-length)
+  * [ [max-file-length]](#max-file-length)
+  * [ [max-function-length]](#max-function-length)
+  * [ [max-struct-length]](#max-struct-length)
+* Restrict lengths of lines and construct names
+  * [ [max-line-length]](#max-line-length)
+  * [ [max-name-length]](#max-name-length)
+
+### Others
+* [ [redundant-parentheses]](#flag-redundant-parentheses) Flag redundant parentheses
+* [ [brace-style]](#one-true-brace-style) One true brace style
+* [ [forced-type-cast]](#flag-force-casts) Flag force casts
+* [ [multiple-imports]](#one-import-per-line) One import per line
+* [ [terminating-semicolon]](#flag-semicolon-terminated-statements) Flag semicolon terminated statements
 
 **Total: 22**
 
@@ -849,16 +849,70 @@ let kMaxHeight = 42
 ```
 ***
 
-### [Restrict number of lines per file and construct body](https://github.com/alykhank/tailor/issues/14)
+### [max-class-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the lengths of class bodies.
 ```bash
-tailor [--max-file-length <x>]
 tailor [--max-class-length <x>]
-tailor [--max-closure-length <x>]
-tailor [--max-funtion-length <x>]
-tailor [--max-struct-length <x>]
 ```
 
-Enforce a line limit on the lengths of files, and class, closure, function, or struct bodies.
+For example, limiting classes to 2 lines would trigger a violation for the following 3 line class:
+```swift
+1 class ThreeLineClass {
+2     // This class spans from lines 1-4.
+3
+4 }
+```
+***
+
+### [max-closure-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the lengths of closure bodies.
+```bash
+tailor [--max-closure-length <x>]
+```
+
+For example, limiting closures to 2 lines would trigger a violation for the following 3 line closure:
+```swift
+1 reversed = names.sort({ (s1: String, s2: String) -> Bool in
+2     // This closure spans from lines 1-4.
+3     return s1 > s2
+4 })
+```
+***
+
+### [max-file-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the length of each file.
+```bash
+tailor [--max-file-length <x>]
+```
+
+For example, limiting files to 2 lines would trigger a violation for the following 3 line file:
+```swift
+1 let myHello = "Hello,"
+2 let myWorld = " world!"
+3 println(myHello + myWorld)
+```
+***
+
+### [max-function-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the lengths of function bodies.
+```bash
+tailor [--max-function-length <x>]
+```
+
+For example, limiting functions to 2 lines would trigger a violation for the following 3 line function:
+```swift
+1 func helloWorld() {
+2     // This function spans from lines 1-4.
+3     println("Hello, world!")
+4 }
+```
+***
+
+### [max-struct-length](https://github.com/alykhank/tailor/issues/14)
+Enforce a line limit on the lengths of struct bodies.
+```bash
+tailor [--max-struct-length <x>]
+```
 
 For example, limiting structs to 2 lines would trigger a violation for the following 3 line struct:
 ```swift
