@@ -19,7 +19,7 @@
   * [ [max-file-length]](#max-file-length)
   * [ [max-function-length]](#max-function-length)
   * [ [max-struct-length]](#max-struct-length)
-* Restrict lengths of lines and construct names
+* Restrict number of characters per line and construct name
   * [ [max-line-length]](#max-line-length)
   * [ [max-name-length]](#max-name-length)
 
@@ -923,26 +923,24 @@ For example, limiting structs to 2 lines would trigger a violation for the follo
 ```
 ***
 
-### [Restrict lengths of lines and construct names](https://github.com/alykhank/tailor/issues/13)
+### [max-line-length](https://github.com/alykhank/tailor/issues/13)
+Enforce a character limit on the length of each line.
 ```bash
 tailor [-l <x>|--max-line-length <x>]
-tailor [--max-name-length <x>]
 ```
 
-Enforce a character limit on the length of each line, and names of:
-* classes
-* enums
-* enumcases
-* structs
-* protocols
-* elements
-* functions
-* labels
-* setters
-* typealiases
-* types
-* variables
-* constants
+For example, limiting lines to 10 characters would trigger a violation for the following 14 character line:
+```swift
+let hello = 42
+```
+***
+
+### [max-name-length](https://github.com/alykhank/tailor/issues/13)
+Enforce a character limit on the length of each construct name for classes, enums, enumcases, structs, protocols, elements, functions, labels, setters, typealiases, types, variables, and constants.
+
+```bash
+tailor [--max-name-length <x>]
+```
 
 For example, limiting names to 10 characters would trigger a violation for the following 12 character constant name:
 ```swift
