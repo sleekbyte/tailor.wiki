@@ -5,7 +5,7 @@
 * [ [constant-k-prefix]](#constant-k-prefix) Flag "k-prefixed" constants
 
 ### Whitespace
-* [ [whitespace]](#whitespace) Whitespace rules
+* [ [whitespace]](#whitespace-1) Whitespace rules
 * [ [leading-whitespace]](#leading-whitespace) Flag leading whitespace in a file
 * [ [terminating-newline]](#terminating-newline) Single newline at end of source file
 * [ [trailing-whitespace]](#trailing-whitespace) Flag trailing whitespace
@@ -34,7 +34,7 @@
 
 ***
 
-### [upper-camel-case](https://github.com/alykhank/tailor/issues/8)
+### [upper-camel-case](https://github.com/sleekbyte/tailor/issues/8)
 [`class`](#class-names), [`enum`](#enumeration-types), [enum value](#enumeration-values), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention : several words are joined together, and the first letter of every word is capitalized.
 
 #### Class names
@@ -127,7 +127,7 @@ protocol someprotocol {
 ```
 ***
 
-### [lower-camel-case](https://github.com/alykhank/tailor/issues/9)
+### [lower-camel-case](https://github.com/sleekbyte/tailor/issues/9)
 [`method`](#method-and-selector-names) and [`var`](#variable-names) names should follow *lowerCamelCase* naming convention: first letter of the entire word is lowercase, but subsequent first letters are uppercase.
 #### Method and selector names
 *Preferred*
@@ -154,7 +154,7 @@ var Some_Var1able = someValue
 ```
 ***
 
-### [constant-naming](https://github.com/alykhank/tailor/issues/12)
+### [constant-naming](https://github.com/sleekbyte/tailor/issues/12)
 Global constants should follow either UpperCamelCase or lowerCamelCase naming conventions. Local constants should follow lowerCamelCase naming conventions.
 
 *Preferred*
@@ -169,7 +169,7 @@ let max_height = 42
 ```
 ***
 
-### [constant-k-prefix](https://github.com/alykhank/tailor/issues/11)
+### [constant-k-prefix](https://github.com/sleekbyte/tailor/issues/11)
 Flag "k-prefixed" constants.
 
 *Preferred*
@@ -189,7 +189,7 @@ let kMaxHeight = 42
   * [Whitespace around arrow](#whitespace-around-arrow)
   * [Whitespace between construct and opening brace](#whitespace-between-construct-and-opening-brace)
 
-### [Whitespace around colon](https://github.com/alykhank/tailor/issues/89)
+### [Whitespace around colon](https://github.com/sleekbyte/tailor/issues/89)
 
 There should be no whitespace preceding the colon, exactly one whitespace after the colon for:
 * [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations
@@ -312,7 +312,7 @@ var x = condition ? a   : b
 ```
 ***
 
-### [Whitespace around arrow](https://github.com/alykhank/tailor/issues/89)
+### [Whitespace around arrow](https://github.com/sleekbyte/tailor/issues/89)
 
 Prefer a single space before and after '->'.
 
@@ -392,7 +392,7 @@ func something() -> (Int, Int)  -> (Int) {
 ```
 ***
 
-### [Whitespace between construct and opening brace](https://github.com/alykhank/tailor/issues/89)
+### [Whitespace between construct and opening brace](https://github.com/sleekbyte/tailor/issues/89)
 Single whitespace preferred between construct and opening brace.
 
 *Preferred*
@@ -414,7 +414,7 @@ class helloWorld     {
 ```
 ***
 
-### [leading-whitespace](https://github.com/alykhank/tailor/issues/115)
+### [leading-whitespace](https://github.com/sleekbyte/tailor/issues/115)
 Verify that source files begin with a non-whitespace character.
 
 *Preferred*
@@ -432,7 +432,7 @@ Verify that source files begin with a non-whitespace character.
 ```
 ***
 
-### [terminating-newline](https://github.com/alykhank/tailor/issues/122)
+### [terminating-newline](https://github.com/sleekbyte/tailor/issues/122)
 Verify that source files terminate with exactly one `\n` character. This ensures that the last line of the file is valid according to the [POSIX standard](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206). Also see [No Newline at End of File](https://robots.thoughtbot.com/no-newline-at-end-of-file) for more information.
 
 Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
@@ -455,7 +455,7 @@ let myConstant = 42¬
 ```
 ***
 
-### [trailing-whitespace](https://github.com/alykhank/tailor/issues/113)
+### [trailing-whitespace](https://github.com/sleekbyte/tailor/issues/113)
 Flag whitespace after the last non-whitespace character on each line until the newline.
 
 *Preferred*
@@ -469,7 +469,7 @@ let number = 42••¬
 ```
 ***
 
-### [comment-whitespace](https://github.com/alykhank/tailor/issues/89)
+### [comment-whitespace](https://github.com/sleekbyte/tailor/issues/89)
 
 Prefer _at least one_ whitespace character after a comment opening symbol (`//` or `/*`) and _at least one_ whitespace character before a comment closing symbol (`*/`).
 
@@ -494,7 +494,7 @@ multiline comment*/
 ```
 ***
 
-### [function-whitespace](https://github.com/alykhank/tailor/issues/89)
+### [function-whitespace](https://github.com/sleekbyte/tailor/issues/89)
 
 Every function and method declaration should have _one_ blank line before and after itself. An exception to this rule are functions that are declared at the start of a file (only need one blank line after their declaration) or at the end of a file (only need one blank line before their declaration). Comments immediately before a function declaration (no blank lines between them and the function) are considered to be part of the declaration.
 
@@ -557,7 +557,7 @@ func function5() {
 ```
 ***
 
-### [max-class-length](https://github.com/alykhank/tailor/issues/14)
+### [max-class-length](https://github.com/sleekbyte/tailor/issues/14)
 Enforce a line limit on the lengths of class bodies.
 ```bash
 tailor [--max-class-length <x>]
@@ -572,7 +572,7 @@ For example, limiting classes to 2 lines would trigger a violation for the follo
 ```
 ***
 
-### [max-closure-length](https://github.com/alykhank/tailor/issues/14)
+### [max-closure-length](https://github.com/sleekbyte/tailor/issues/14)
 Enforce a line limit on the lengths of closure bodies.
 ```bash
 tailor [--max-closure-length <x>]
@@ -587,7 +587,7 @@ For example, limiting closures to 2 lines would trigger a violation for the foll
 ```
 ***
 
-### [max-file-length](https://github.com/alykhank/tailor/issues/14)
+### [max-file-length](https://github.com/sleekbyte/tailor/issues/14)
 Enforce a line limit on the length of each file.
 ```bash
 tailor [--max-file-length <x>]
@@ -601,7 +601,7 @@ For example, limiting files to 2 lines would trigger a violation for the followi
 ```
 ***
 
-### [max-function-length](https://github.com/alykhank/tailor/issues/14)
+### [max-function-length](https://github.com/sleekbyte/tailor/issues/14)
 Enforce a line limit on the lengths of function bodies.
 ```bash
 tailor [--max-function-length <x>]
@@ -616,7 +616,7 @@ For example, limiting functions to 2 lines would trigger a violation for the fol
 ```
 ***
 
-### [max-struct-length](https://github.com/alykhank/tailor/issues/14)
+### [max-struct-length](https://github.com/sleekbyte/tailor/issues/14)
 Enforce a line limit on the lengths of struct bodies.
 ```bash
 tailor [--max-struct-length <x>]
@@ -631,7 +631,7 @@ For example, limiting structs to 2 lines would trigger a violation for the follo
 ```
 ***
 
-### [max-line-length](https://github.com/alykhank/tailor/issues/13)
+### [max-line-length](https://github.com/sleekbyte/tailor/issues/13)
 Enforce a character limit on the length of each line.
 ```bash
 tailor [-l <x>|--max-line-length <x>]
@@ -643,7 +643,7 @@ let hello = 42
 ```
 ***
 
-### [max-name-length](https://github.com/alykhank/tailor/issues/13)
+### [max-name-length](https://github.com/sleekbyte/tailor/issues/13)
 Enforce a character limit on the length of each construct name for classes, enums, enumcases, structs, protocols, elements, functions, labels, setters, typealiases, types, variables, and constants.
 
 ```bash
@@ -656,7 +656,7 @@ let my12CharName = 42
 ```
 ***
 
-### [redundant-parentheses](https://github.com/alykhank/tailor/issues/72)
+### [redundant-parentheses](https://github.com/sleekbyte/tailor/issues/72)
 [Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Exception handling constructs](#exception-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dictionary`, `initializer patterns`) should not be enclosed in parentheses.
 
 #### Control flow constructs
@@ -833,7 +833,7 @@ var x = (2)
 ```
 ***
 
-### [brace-style](https://github.com/alykhank/tailor/issues/86)
+### [brace-style](https://github.com/sleekbyte/tailor/issues/86)
 Definitions of
 - [`class`](#classes)
 - [`struct`](#structs)
@@ -1166,7 +1166,7 @@ extension someExtension
 
 ***
 
-### [forced-type-cast](https://github.com/alykhank/tailor/issues/114)
+### [forced-type-cast](https://github.com/sleekbyte/tailor/issues/114)
 Avoid using the forced form of the type cast operator (`as!`) because Swift is not able to determine at compile time if the type conversion will succeed.  In the event of an unsuccessful conversion, a runtime error will be triggered. The conditional form of the type cast operator (`as?`) is safer and should be used when possible.
 
 *Preferred*
@@ -1183,7 +1183,7 @@ print("Movie: '\(movie.name)', dir. \(movie.director)")
 ```
 ***
 
-### [multiple-imports](https://github.com/alykhank/tailor/issues/66)
+### [multiple-imports](https://github.com/sleekbyte/tailor/issues/66)
 Multiple `import` statements should not be defined on a single line.
 
 *Preferred*
@@ -1198,7 +1198,7 @@ import Foundation; import Cocoa
 ```
 ***
 
-### [terminating-semicolon](https://github.com/alykhank/tailor/issues/10)
+### [terminating-semicolon](https://github.com/sleekbyte/tailor/issues/10)
 
 Swift does not require a semicolon after each statement in your code unless you wish to combine multiple statements on a single line. Do not write multiple statements on a single line separated with semicolons.
 
