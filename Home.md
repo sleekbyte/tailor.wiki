@@ -1,3 +1,5 @@
+![Tailor](https://cloud.githubusercontent.com/assets/1350704/9867389/18ae2e06-5b3b-11e5-9b37-72a3e9621b9c.png)
+
 # Features
 * [Rules](https://github.com/alykhank/tailor/wiki/Rules)
 * [Automatic Xcode Integration](#automatic-xcode-integration)
