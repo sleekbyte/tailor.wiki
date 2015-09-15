@@ -57,5 +57,4 @@ Please review the [guidelines for contributing](https://github.com/alykhank/tail
 | [FindBugs](http://findbugs.sourceforge.net) | [GNU Lesser General Public License](http://findbugs.sourceforge.net/manual/license.html) |
 | [Checkstyle](http://checkstyle.sourceforge.net) | [GNU Lesser General Public License](http://checkstyle.sourceforge.net/license.html) |
 | [PMD](http://pmd.sourceforge.net) | [BSD-style](http://pmd.sourceforge.net/pmd-5.3.2/license.html) |
-| [pre-commit](http://pre-commit.com) | [MIT](https://github.com/pre-commit/pre-commit/blob/master/LICENSE) |
 | [Bundler](http://bundler.io) | [MIT](https://github.com/bundler/bundler/blob/master/LICENSE.md) |
