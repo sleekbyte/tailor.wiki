@@ -64,8 +64,9 @@ Options:
 * [Rules](https://github.com/alykhank/tailor/wiki/Rules)
 * [Cross-Platform](#cross-platform)
 * [Automatic Xcode Integration](#automatic-xcode-integration)
-* [Disable violations within Source Code](#disable-violations-within-source-code)
 * [Colourized Output](#colourized-output)
+* [Warnings, Errors, and Failing the Build](#warnings-errors-and-failing-the-build)
+* [Disable Violations within Source Code](#disable-violations-within-source-code)
 
 ### Cross-Platform
 Tailor may be used on Mac OS X via your shell or integrated with Xcode, as well as on Windows and Linux. Great news for when the Swift compiler comes to Linux later this year!
@@ -82,12 +83,6 @@ Tailor can be integrated with Xcode projects using the `--xcode` option.
 tailor --xcode /path/to/demo.xcodeproj/
 ```
 
-### Disable violations within Source Code
-Violations on a specific line may be disabled with a **trailing** single-line comment.
-```swift
-import Foundation; // tailor:disable
-```
-
 ### Colourized Output
 Tailor uses the following colour schemes to format CLI output:
 
@@ -97,6 +92,17 @@ Tailor uses the following colour schemes to format CLI output:
 <img width="962" alt="light-color" src="https://cloud.githubusercontent.com/assets/1791760/9807312/129ce45e-586f-11e5-8e26-fe818af0ec09.png">
 * **No colour theme** (enabled via `--no-color` option)
 <img width="962" alt="no-color" src="https://cloud.githubusercontent.com/assets/1791760/9807318/261811d4-586f-11e5-9010-0e627431bbb9.png">
+
+### Warnings, Errors, and Failing the Build
+`--max-severity` can be used to control the maximum severity of violation messages. It can be set to `error` or `warning` (by default, it is set to `warning`). Setting it to `error` allows you to distinguish between lower and higher priority messages. It also fails the build in Xcode, if any errors are reported (similar to how a compiler error fails the build in Xcode). With `max-severity` set to `warning`, all violation messages are warnings and the Xcode build will never fail.
+
+This setting also affects Tailor's exit code on the command-line, a failing build will `exit 1` whereas having warnings only will `exit 0`, allowing Tailor to be easily integrated into pre-commit hooks.
+
+### Disable Violations within Source Code
+Violations on a specific line may be disabled with a **trailing** single-line comment.
+```swift
+import Foundation; // tailor:disable
+```
 
 # Environment
 * [Java version 8 update 45](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
