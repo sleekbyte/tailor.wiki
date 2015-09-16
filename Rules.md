@@ -184,12 +184,12 @@ let kMaxHeight = 42
 ```
 ***
 
-### whitespace
+### [whitespace](https://github.com/sleekbyte/tailor/issues/89)
   * [Whitespace around colon](#whitespace-around-colon)
   * [Whitespace around arrow](#whitespace-around-arrow)
   * [Whitespace between construct and opening brace](#whitespace-between-construct-and-opening-brace)
 
-### [Whitespace around colon](https://github.com/sleekbyte/tailor/issues/89)
+### [Whitespace around colon]
 
 There should be no whitespace preceding the colon, exactly one whitespace after the colon for:
 * [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations
@@ -853,7 +853,7 @@ Definitions of
 - [`extension`](#extensions)
 
 should follow the [One True Brace Style (1TBS)](https://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS):
-each construct has its opening brace one the same line along with the same indentation level as its header, the statements within the braces are indented, and the closing brace at the end is on the same indentation level as the header of the function at a line of its own. Braces are not omitted for a control statement with only a single statement in its scope.
+each construct has its opening brace one the same line along with the same indentation level as its header, the statements within the braces are indented, and the closing brace at the end is on the same indentation level as the header of the function at a line of its own. Braces are not omitted for a control statement with only a single statement in its scope. Every opening brace must also have one space preceding it.
 
 #### Classes
 
@@ -871,8 +871,7 @@ class SomeClass
 {
 }
 
-class SomeClass: SomeSuperClass
-{
+class SomeClass: SomeSuperClass{
 }
 ```
 
@@ -892,8 +891,7 @@ struct SomeStruct
 {
 }
 
-struct SomeStruct : SomeParentStruct
-{
+struct SomeStruct : SomeParentStruct  {
 }
 ```
 
