@@ -342,6 +342,9 @@ names.map() {
   (name)  ->  Int in
   return 1
 }
+
+class SomeClass: SomeSuperClass{
+}
 ```
 
 #### Subscript declarations
@@ -367,6 +370,9 @@ struct TimesTable {
         return multiplier * index
     }
 }
+
+struct SomeStruct : SomeParentStruct   {
+}
 ```
 
 #### Function Types
@@ -386,7 +392,7 @@ func something() -> (Int, Int)-> (Int) {
   // do something
 }
 
-func something() -> (Int, Int)  -> (Int) {
+func something() -> (Int, Int)  -> (Int){
   // do something
 }
 ```
