@@ -13,8 +13,7 @@ curl -fsSL http://tailor.sh/install.sh | sh
 Windows (10+)
 
 ```powershell
-(New-Object System.Net.WebClient).DownloadString(
-"http://tailor.sh/install.ps1") | powershell -command -
+iex (new-object net.webclient).downloadstring('http://tailor.sh/install.ps1')
 ```
 
 You may also download Tailor via [GitHub Releases](https://github.com/sleekbyte/tailor/releases), then unzip, and symlink the `tailor/bin/tailor` shell script to a location in your `$PATH`.
