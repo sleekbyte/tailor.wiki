@@ -187,9 +187,8 @@ let kMaxHeight = 42
 ### [whitespace](https://github.com/sleekbyte/tailor/issues/89)
   * [Whitespace around colon](#whitespace-around-colon)
   * [Whitespace around arrow](#whitespace-around-arrow)
-  * [Whitespace between construct and opening brace](#whitespace-between-construct-and-opening-brace)
 
-### [Whitespace around colon]
+### Whitespace around colon
 
 There should be no whitespace preceding the colon, exactly one whitespace after the colon for:
 * [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations
@@ -312,7 +311,7 @@ var x = condition ? a   : b
 ```
 ***
 
-### [Whitespace around arrow](https://github.com/sleekbyte/tailor/issues/89)
+### Whitespace around arrow
 
 Prefer a single space before and after '->'.
 
@@ -394,28 +393,6 @@ func something() -> (Int, Int)-> (Int) {
 
 func something() -> (Int, Int)  -> (Int){
   // do something
-}
-```
-***
-
-### [Whitespace between construct and opening brace](https://github.com/sleekbyte/tailor/issues/89)
-Single whitespace preferred between construct and opening brace.
-
-*Preferred*
-```swift
-func helloWorld {
- // do something
-}
-```
-
-*Not Preferred*
-```swift
-func helloWorld{
-    // do something
-}
-
-class helloWorld     {
-    var message: String
 }
 ```
 ***
