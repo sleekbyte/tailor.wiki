@@ -68,8 +68,12 @@ Options:
 * [Colourized Output](#colourized-output)
 
 ### Cross-Platform
-Tailor may be used on Mac OS X via your shell or integrated with Xcode, as well as on Linux and Windows. Great news for when the Swift compiler comes to Linux later this year!
+Tailor may be used on Mac OS X via your shell or integrated with Xcode, as well as on Windows and Linux. Great news for when the Swift compiler comes to Linux later this year!
 
+#### Windows
+<img width="918" alt="windows" src="https://cloud.githubusercontent.com/assets/1791760/9902739/60843726-5c8e-11e5-8cf1-88ccf437fc5a.PNG">
+
+#### Linux
 ![Tailor on Ubuntu](https://cloud.githubusercontent.com/assets/1350704/9894130/2b959794-5bee-11e5-9ed2-84d035895239.png)
 
 ### Automatic Xcode Integration
