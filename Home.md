@@ -1,10 +1,76 @@
 ![Tailor](https://cloud.githubusercontent.com/assets/1350704/9867389/18ae2e06-5b3b-11e5-9b37-72a3e9621b9c.png)
 
+# Installation
+
+Requires Java (JRE or JDK) Version 8 or above: [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+Mac OS X (10.10+), Linux (Ubuntu, etc.)
+
+```bash
+curl -fsSL http://tailor.sh/install.sh | sh
+```
+
+Windows (10+)
+
+```powershell
+(New-Object System.Net.WebClient).DownloadString(
+"http://tailor.sh/install.ps1") | powershell -command -
+```
+
+You may also download Tailor via [GitHub Releases](https://github.com/sleekbyte/tailor/releases), then unzip, and symlink the `tailor/bin/tailor` shell script to a location in your `$PATH`.
+
+# Usage
+
+Run Tailor with a list of files and directories to analyze, or via Xcode.
+
+```bash
+$ tailor [options] [--] [[file|directory] ...]
+```
+
+Help for Tailor is accessible via the `[-h|--help]` option.
+
+```
+$ tailor -h
+Usage: tailor [options] [--] [[file|directory] ...]
+
+Perform static analysis on Swift source files.
+
+Invoking Tailor with at least one file or directory will analyze all Swift files at those paths. If
+no paths are provided, Tailor will analyze all Swift files found in '$SRCROOT' (if defined), which
+is set by Xcode when run in a Build Phase. Tailor may be set up as an Xcode Build Phase
+automatically with the --xcode option.
+
+Options:
+    --debug                                    print ANTLR error messages when parsing error occurs
+    --except=<rule1,rule2,...>                 run all rules except the specified ones
+ -h,--help                                     display help
+    --invert-color                             invert colorized console output
+ -l,--max-line-length=<0-999>                  maximum Line length (in characters)
+    --max-class-length=<0-999>                 maximum Class length (in lines)
+    --max-closure-length=<0-999>               maximum Closure length (in lines)
+    --max-file-length=<0-999>                  maximum File length (in lines)
+    --max-function-length=<0-999>              maximum Function length (in lines)
+    --max-name-length=<0-999>                  maximum Identifier name length (in characters)
+    --max-severity=<error|warning (default)>   maximum severity
+    --max-struct-length=<0-999>                maximum Struct length (in lines)
+    --no-color                                 disable colorized console output
+    --only=<rule1,rule2,...>                   run only the specified rules
+    --show-rules                               show description for each rule
+ -v,--version                                  display version
+    --xcode=<path/to/project.xcodeproj>        add Tailor Build Phase Run Script to Xcode Project
+```
+
 # Features
 * [Rules](https://github.com/alykhank/tailor/wiki/Rules)
+* [Cross-Platform](#cross-platform)
 * [Automatic Xcode Integration](#automatic-xcode-integration)
 * [Disable violations within Source Code](#disable-violations-within-source-code)
 * [Colourized Output](#colourized-output)
+
+### Cross-Platform
+Tailor may be used on Mac OS X via your shell or integrated with Xcode, as well as on Linux and Windows. Great news for when the Swift compiler comes to Linux later this year!
+
+![Tailor on Ubuntu](https://cloud.githubusercontent.com/assets/1350704/9894130/2b959794-5bee-11e5-9ed2-84d035895239.png)
 
 ### Automatic Xcode Integration
 Tailor can be integrated with Xcode projects using the `--xcode` option.
