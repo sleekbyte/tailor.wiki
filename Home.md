@@ -81,6 +81,9 @@ Tailor can be integrated with Xcode projects using the `--xcode` option.
 ```bash
 tailor --xcode /path/to/demo.xcodeproj/
 ```
+This adds the following Build Phase Run Script to your project's default target.
+![run-script](https://cloud.githubusercontent.com/assets/1791760/9933657/f7f29216-5d69-11e5-90f6-705a76473cb7.png)
+
 
 ### Colourized Output
 Tailor uses the following colour schemes to format CLI output:
