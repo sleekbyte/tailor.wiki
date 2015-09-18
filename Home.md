@@ -65,7 +65,7 @@ Options:
 ```
 
 # Features
-* [Rules](https://github.com/alykhank/tailor/wiki/Rules)
+* [Rules](https://github.com/sleekbyte/tailor/wiki/Rules)
 * [Cross-Platform](#cross-platform)
 * [Automatic Xcode Integration](#automatic-xcode-integration)
 * [Colourized Output](#colourized-output)
@@ -112,7 +112,7 @@ import Foundation; // tailor:disable
 ```
 
 # Developers
-Please review the [guidelines for contributing](https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md) to this repository.
+Please review the [guidelines for contributing](https://github.com/sleekbyte/tailor/blob/master/CONTRIBUTING.md) to this repository.
 
 ## Development Environment
 * [Java Version 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
