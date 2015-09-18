@@ -106,13 +106,12 @@ Violations on a specific line may be disabled with a **trailing** single-line co
 import Foundation; // tailor:disable
 ```
 
-# Environment
-* [Java version 8 update 45](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
-* [Homebrew](http://brew.sh)
-* [Gradle](https://gradle.org) (optional) 
-
 # Developers
 Please review the [guidelines for contributing](https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md) to this repository.
+
+## Development Environment
+* [Java Version 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Gradle](https://gradle.org) (optional, `./gradlew` may be used instead)
 
 # External Tools and Libraries
 
@@ -136,3 +135,6 @@ Please review the [guidelines for contributing](https://github.com/alykhank/tail
 | [Checkstyle](http://checkstyle.sourceforge.net) | [GNU Lesser General Public License](http://checkstyle.sourceforge.net/license.html) |
 | [PMD](http://pmd.sourceforge.net) | [BSD-style](http://pmd.sourceforge.net/pmd-5.3.2/license.html) |
 | [Bundler](http://bundler.io) | [MIT](https://github.com/bundler/bundler/blob/master/LICENSE.md) |
+
+# License
+Tailor is released under the MIT license. See [LICENSE.md](https://github.com/sleekbyte/tailor/blob/master/LICENSE.md) for details.
