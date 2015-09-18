@@ -24,15 +24,10 @@
 #### Development
 * [Team][team]
 * [Guidelines for contributing][contribution]
-* [Source Code][home]
 * [External Tools and Libraries][ext]
-* Changelog
+* [MIT License][license]
 
 [team]: https://github.com/alykhank/tailor/wiki/Team
 [contribution]: https://github.com/alykhank/tailor/blob/master/CONTRIBUTING.md
-[home]: https://github.com/alykhank/tailor
 [ext]: https://github.com/alykhank/tailor/wiki#external-tools-and-libraries
-
-#### License
-* [MIT][license]
-[license]: https://github.com/alykhank/tailor/blob/master/LICENSE.md
+[license]: https://github.com/alykhank/tailor/wiki#license
