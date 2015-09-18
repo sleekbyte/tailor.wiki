@@ -1,9 +1,9 @@
 # Menu
-#### Getting started
-* [Installation][install]
+#### Getting Started
+* [Installation][installation]
 * [Usage][usage]
 
-[install]: https://github.com/alykhank/tailor/wiki#installation
+[installation]: https://github.com/alykhank/tailor/wiki#installation
 [usage]: https://github.com/alykhank/tailor/wiki#usage
 
 #### Features
