@@ -1,6 +1,8 @@
-![Tailor](https://cloud.githubusercontent.com/assets/1350704/9867389/18ae2e06-5b3b-11e5-9b37-72a3e9621b9c.png)
+[![Tailor](https://cloud.githubusercontent.com/assets/1350704/9867389/18ae2e06-5b3b-11e5-9b37-72a3e9621b9c.png)](http://tailor.sh)
 
-# Installation
+# Getting Started
+
+## Installation
 
 Requires Java (JRE or JDK) Version 8 or above: [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
@@ -18,7 +20,7 @@ iex (new-object net.webclient).downloadstring('http://tailor.sh/install.ps1')
 
 You may also download Tailor via [GitHub Releases](https://github.com/sleekbyte/tailor/releases), then unzip, and symlink the `tailor/bin/tailor` shell script to a location in your `$PATH`.
 
-# Usage
+## Usage
 
 Run Tailor with a list of files and directories to analyze, or via Xcode.
 
