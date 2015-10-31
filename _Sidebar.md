@@ -13,6 +13,7 @@
 * [Colourized Output][color]
 * [Warnings, Errors, and Failing the Build][build]
 * [Disable Violations within Source Code][disable]
+* [Configuration][config]
 
 [rules]: https://github.com/sleekbyte/tailor/wiki/Rules
 [cross-platform]: https://github.com/sleekbyte/tailor/wiki#cross-platform
@@ -20,6 +21,7 @@
 [color]: https://github.com/sleekbyte/tailor/wiki#colourized-output
 [build]: https://github.com/sleekbyte/tailor/wiki#warnings-errors-and-failing-the-build
 [disable]: https://github.com/sleekbyte/tailor/wiki#disable-violations-within-source-code
+[config]: https://github.com/sleekbyte/tailor/wiki#configuration
 
 #### Development
 * [Team][team]
