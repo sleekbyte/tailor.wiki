@@ -31,7 +31,7 @@
 * [ [terminating-semicolon]](#terminating-semicolon) Flag semicolon terminated statements
 * [ [todo-syntax]](#todo-syntax) Verify TODO syntax
 
-**Total: 22**
+**Total: 23**
 
 ***
 
