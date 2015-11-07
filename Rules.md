@@ -188,6 +188,7 @@ let kMaxHeight = 42
 ### [whitespace](https://github.com/sleekbyte/tailor/issues/89)
   * [Whitespace around colon](#whitespace-around-colon)
   * [Whitespace around arrow](#whitespace-around-arrow)
+  * [Whitespace around comma](#whitespace-around-comma)
 
 ### Whitespace around colon
 
@@ -397,6 +398,58 @@ func something() -> (Int, Int)  -> (Int){
 }
 ```
 ***
+
+### Whitespace around comma
+
+Prefer no spaces before and exactly one space after a comma (',') in the following structures:
+
+* Generics
+* Type Inheritance Clauses
+
+#### Generics
+
+*Preferred*
+
+```swift
+func someFunction<T: SomeClass, U: SomeProtocol>(someT: T, someU: U) {
+    // function body goes here
+}
+
+func someFunction<T: SomeClass, U: SomeProtocol,
+	V: AnotherClass>(someT: T, someU: U) {
+    // function body goes here
+}
+```
+
+*Not Preferred*
+
+```swift
+func someFunction<T: SomeClass,U: SomeProtocol>(someT: T, someU: U) {
+    // function body goes here
+}
+
+func someFunction<T: SomeClass , U: SomeProtocol>(someT: T, someU: U) {
+    // function body goes here
+}
+```
+
+#### Type Inheritance Clauses
+
+*Preferred*
+
+```swift
+class Bicycle: Vehicle, TwoWheeler {
+    var hasBasket = false
+}
+```
+
+*Not Preferred*
+
+```swift
+class Bicycle: Vehicle,  TwoWheeler {
+    var hasBasket = false
+}
+```
 
 ### [leading-whitespace](https://github.com/sleekbyte/tailor/issues/115)
 Verify that source files begin with a non-whitespace character.
