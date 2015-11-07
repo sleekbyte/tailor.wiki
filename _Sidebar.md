@@ -7,7 +7,8 @@
 [usage]: https://github.com/sleekbyte/tailor/wiki#usage
 
 #### Features
-* [Rules][rules]
+* [Rules][wiki-rules]
+* [Rule List][rules]
 * [Cross-Platform][cross-platform]
 * [Automatic Xcode Integration][xcode]
 * [Colourized Output][color]
@@ -15,6 +16,7 @@
 * [Disable Violations within Source Code][disable]
 * [Configuration][config]
 
+[wiki-rules]: https://github.com/sleekbyte/tailor/wiki#rules
 [rules]: https://github.com/sleekbyte/tailor/wiki/Rules
 [cross-platform]: https://github.com/sleekbyte/tailor/wiki#cross-platform
 [xcode]: https://github.com/sleekbyte/tailor/wiki#automatic-xcode-integration
