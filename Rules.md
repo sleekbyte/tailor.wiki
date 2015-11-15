@@ -5,7 +5,10 @@
 * [ [constant-k-prefix]](#constant-k-prefix) Flag "k-prefixed" constants
 
 ### Whitespace
-* [ [whitespace]](#whitespace-1) Whitespace rules
+* [ [arrow-whitespace]](#arrow-whitespace) Flag arrows that are not space delimited
+* [ [colon-whitespace]](#colon-whitespace) Flag incorrect whitespace around colons
+* [ [comma-whitespace]](#comma-whitespace) Flag commas that are not left associated
+* [ [operator-whitespace]](#operator-whitespace) Flag operators that are not space delimited (only in operator declarations)
 * [ [leading-whitespace]](#leading-whitespace) Flag leading whitespace in a file
 * [ [terminating-newline]](#terminating-newline) Single newline at end of source file
 * [ [trailing-whitespace]](#trailing-whitespace) Flag trailing whitespace
@@ -31,7 +34,7 @@
 * [ [terminating-semicolon]](#terminating-semicolon) Flag semicolon terminated statements
 * [ [todo-syntax]](#todo-syntax) Verify TODO syntax
 
-**Total: 23**
+**Total: 26**
 
 ***
 
@@ -185,12 +188,94 @@ let kMaxHeight = 42
 ```
 ***
 
-### [whitespace](https://github.com/sleekbyte/tailor/issues/89)
-  * [Whitespace around colon](#whitespace-around-colon)
-  * [Whitespace around arrow](#whitespace-around-arrow)
-  * [Whitespace around comma](#whitespace-around-comma)
+### [arrow-whitespace](https://github.com/sleekbyte/tailor/issues/89)
 
-### Whitespace around colon
+Prefer a single space before and after '->'.
+
+#### Function and Closure declarations
+
+*Preferred*
+
+```swift
+func onePlusTwo() -> Int {
+  return 1 + 2
+}
+
+names.map() {
+  (name) -> Int in
+  return 1
+}
+```
+
+*Not Preferred*
+
+```swift
+func onePlusTwo()->Int {
+  return 1 + 2
+}
+
+names.map() {
+  (name)  ->  Int in
+  return 1
+}
+
+class SomeClass: SomeSuperClass{
+}
+```
+
+#### Subscript declarations
+*Preferred*
+
+```swift
+struct TimesTable {
+    let multiplier: Int
+
+    subscript(index: Int) -> Int {
+        return multiplier * index
+    }
+}
+```
+
+*Not Preferred*
+
+```swift
+struct TimesTable {
+    let multiplier: Int
+
+    subscript(index: Int)-> Int {
+        return multiplier * index
+    }
+}
+
+struct SomeStruct : SomeParentStruct   {
+}
+```
+
+#### Function Types
+
+*Preferred*
+
+```swift
+func something() -> (Int, Int) -> (Int) {
+  // do something
+}
+```
+
+*Not Preferred*
+
+```swift
+func something() -> (Int, Int)-> (Int) {
+  // do something
+}
+
+func something() -> (Int, Int)  -> (Int){
+  // do something
+}
+```
+
+***
+
+### [colon-whitespace](https://github.com/sleekbyte/tailor/issues/89)
 
 There should be no whitespace preceding the colon, exactly one whitespace after the colon for:
 * [`var`](#variable-declarations), [`class`](#class-struct-protocol-and-extension-declarations), [`struct`](#class-struct-protocol-and-extension-declarations), [`protocol`](#class-struct-protocol-and-extension-declarations), [`extension`](#class-struct-protocol-and-extension-declarations), [`func`](#function-declarations), and [`tuple`](#tuple-declarations) declarations
@@ -313,93 +398,7 @@ var x = condition ? a   : b
 ```
 ***
 
-### Whitespace around arrow
-
-Prefer a single space before and after '->'.
-
-#### Function and Closure declarations
-
-*Preferred*
-
-```swift
-func onePlusTwo() -> Int {
-  return 1 + 2
-}
-
-names.map() {
-  (name) -> Int in
-  return 1
-}
-```
-
-*Not Preferred*
-
-```swift
-func onePlusTwo()->Int {
-  return 1 + 2
-}
-
-names.map() {
-  (name)  ->  Int in
-  return 1
-}
-
-class SomeClass: SomeSuperClass{
-}
-```
-
-#### Subscript declarations
-*Preferred*
-
-```swift
-struct TimesTable {
-    let multiplier: Int
-
-    subscript(index: Int) -> Int {
-        return multiplier * index
-    }
-}
-```
-
-*Not Preferred*
-
-```swift
-struct TimesTable {
-    let multiplier: Int
-
-    subscript(index: Int)-> Int {
-        return multiplier * index
-    }
-}
-
-struct SomeStruct : SomeParentStruct   {
-}
-```
-
-#### Function Types
-
-*Preferred*
-
-```swift
-func something() -> (Int, Int) -> (Int) {
-  // do something
-}
-```
-
-*Not Preferred*
-
-```swift
-func something() -> (Int, Int)-> (Int) {
-  // do something
-}
-
-func something() -> (Int, Int)  -> (Int){
-  // do something
-}
-```
-***
-
-### Whitespace around comma
+### [comma-whitespace](https://github.com/sleekbyte/tailor/issues/89)
 
 Prefer no spaces before and exactly one space after a comma (',') in the following structures:
 
@@ -450,6 +449,32 @@ class Bicycle: Vehicle,  TwoWheeler {
     var hasBasket = false
 }
 ```
+
+***
+
+### [operator-whitespace](https://github.com/sleekbyte/tailor/issues/89)
+
+Prefer single space around operator in operator declarations.
+
+*Preferred*
+
+```swift
+infix operator -+* { precedence 70 associativity right }
+```
+
+*Not Preferred*
+
+```swift
+infix operator-+* { precedence 70 associativity right }
+
+infix operator -+*  { precedence 70 associativity right }
+
+infix operator -+*{ precedence 70 associativity right }
+
+infix operator  -+* { precedence 70 associativity right }
+```
+
+***
 
 ### [leading-whitespace](https://github.com/sleekbyte/tailor/issues/115)
 Verify that source files begin with a non-whitespace character.
