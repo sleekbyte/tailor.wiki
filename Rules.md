@@ -25,6 +25,7 @@
 * Restrict number of characters per line and construct name
   * [ [max-line-length]](#max-line-length)
   * [ [max-name-length]](#max-name-length)
+  * [ [min-name-length]](#min-name-length)
 
 ### Others
 * [ [redundant-parentheses]](#redundant-parentheses) Flag redundant parentheses
@@ -718,7 +719,7 @@ let hello = 42
 ***
 
 ### [max-name-length](https://github.com/sleekbyte/tailor/issues/13)
-Enforce a character limit on the length of each construct name for classes, enums, enumcases, structs, protocols, elements, functions, labels, setters, typealiases, types, variables, and constants.
+Enforce a character limit on the maximum length of each construct name for classes, enums, enumcases, structs, protocols, elements, functions, labels, setters, typealiases, types, variables, and constants.
 
 ```bash
 tailor [--max-name-length <x>]
@@ -727,6 +728,19 @@ tailor [--max-name-length <x>]
 For example, limiting names to 10 characters would trigger a violation for the following 12 character constant name:
 ```swift
 let my12CharName = 42
+```
+***
+
+### [min-name-length](https://github.com/sleekbyte/tailor/issues/90)
+Enforce a character limit on the minimum length of each construct name for classes, enums, enumcases, structs, protocols, elements, functions, labels, setters, typealiases, types, variables, and constants.
+
+```bash
+tailor [--min-name-length <x>]
+```
+
+For example, limiting names to at least 3 characters would trigger a violation for the following single character constant name:
+```swift
+let a = 42
 ```
 ***
 
