@@ -747,6 +747,8 @@ let a = 42
 ### [redundant-parentheses](https://github.com/sleekbyte/tailor/issues/72)
 [Control flow constructs](#control-flow-constructs) (`if`, `else if`, `switch`, `for`, `while`, `repeat-while`, and `guard` statements), [Exception handling constructs](#exception-handling-constructs) (`throw`, and `do/catch` statements), and [Initializers](#initializers) (`array`, `dictionary`, `initializer patterns`) should not be enclosed in parentheses.
 
+Additionally, method calls with no parameters and a trailing closure should not have empty parentheses following the method name.
+
 #### Control flow constructs
 
 - if, else if statement
@@ -919,6 +921,23 @@ var x: Int = (2)
 var y: String = ("Sleekbyte")
 var x = (2)
 ```
+
+#### Method calls
+
+*Preferred*
+```swift
+items.map {
+  item in item.transform()
+}
+```
+
+*Not Preferred*
+```swift
+items.map() {
+  item in item.transform()
+}
+```
+
 ***
 
 ### [brace-style](https://github.com/sleekbyte/tailor/issues/86)
