@@ -6,7 +6,7 @@
 
 ### Whitespace
 * [ [arrow-whitespace]](#arrow-whitespace) Flag arrows that are not space delimited
-* [ [angular-backet-whitespace]](#angular-bracket-whitespace) Check whitespace in and around angular brackets
+* [ [angule-bracket-whitespace]](#angule-bracket-whitespace) Check whitespace in and around angular brackets
 * [ [colon-whitespace]](#colon-whitespace) Flag incorrect whitespace around colons
 * [ [comma-whitespace]](#comma-whitespace) Flag commas that are not left associated
 * [ [operator-whitespace]](#operator-whitespace) Flag operators that are not space delimited (only in operator declarations)
