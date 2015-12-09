@@ -282,7 +282,7 @@ func something() -> (Int, Int)  -> (Int){
 
 There should be no whitespace immediately before/after an opening chevron (`<`) and before the closing chevron (`>`).
 
-#### Generic parameter list
+#### Generics
 
 *Preferred*
 ```swift
@@ -308,7 +308,7 @@ func simpleMax < T: Comparable >(x: T, _ y: T) -> T {
 
 *Preferred*
 ```swift
-func allItemsMatch <
+func allItemsMatch<
     C1: Container, C2: Container
     where C1.ItemType == C2.ItemType, C1.ItemType: Equatable>
     (someContainer: C1, _ anotherContainer: C2) -> Bool {}
@@ -564,6 +564,73 @@ let myConstant = 42¬
 ¬
 <EOF>
 ```
+***
+
+### [parentheses-whitespace](https://github.com/sleekbyte/tailor/issues/87)
+There should be no whitespace immediately before/after an opening parenthesis (`(`) and before the closing parenthesis (`)`).
+
+#### Functions
+*Preferred*
+```swift
+func sum(a: Int, b: Int) -> Int {
+  return a + b;
+}
+
+print("Hello, World!")
+```
+
+*Not Preferred*
+```swift
+func sum ( a: Int, b: Int ) -> Int {
+  return a + b;
+}
+
+print( "Hello, World!" )
+```
+
+#### Tuples
+*Preferred*
+```swift
+let tuple = (5, 2)
+```
+
+*Not Preferred*
+```swift
+let tuple = ( 5, 2 )
+```
+
+#### Conditionals
+*Preferred*
+```swift
+if (someCondition) {
+...
+}
+```
+
+*Not Preferred*
+```swift
+if ( true ) {
+...
+}
+```
+
+#### Initializers
+*Preferred*
+```swift
+class SomeClass {
+    init() {
+    }
+}
+```
+
+*Not Preferred*
+```swift
+class SomeClass {
+    init ( ) {
+    }
+}
+```
+
 ***
 
 ### [trailing-whitespace](https://github.com/sleekbyte/tailor/issues/113)
