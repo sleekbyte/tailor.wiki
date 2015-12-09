@@ -6,7 +6,7 @@
 
 ### Whitespace
 * [ [arrow-whitespace]](#arrow-whitespace) Flag arrows that are not space delimited
-* [ [angule-bracket-whitespace]](#angule-bracket-whitespace) Check whitespace in and around angular brackets
+* [ [angle-bracket-whitespace]](#angle-bracket-whitespace) Check whitespace in and around angular brackets
 * [ [colon-whitespace]](#colon-whitespace) Flag incorrect whitespace around colons
 * [ [comma-whitespace]](#comma-whitespace) Flag commas that are not left associated
 * [ [operator-whitespace]](#operator-whitespace) Flag operators that are not space delimited (only in operator declarations)
@@ -274,6 +274,52 @@ func something() -> (Int, Int)-> (Int) {
 func something() -> (Int, Int)  -> (Int){
   // do something
 }
+```
+
+***
+
+### [angle-bracket-whitespace](https://github.com/sleekbyte/tailor/issues/87)
+
+There should be no whitespace immediately before/after an opening chevron (`<`) and before the closing chevron (`>`).
+
+#### Generic parameter list
+
+*Preferred*
+```swift
+func simpleMax<T: Comparable>(x: T, _ y: T) -> T {
+    if x < y {
+        return y
+    }
+    return x
+}
+```
+
+*Not Preferred*
+```swift
+func simpleMax < T: Comparable >(x: T, _ y: T) -> T {
+    if x < y {
+        return y
+    }
+    return x
+}
+```
+
+#### Requirement list
+
+*Preferred*
+```swift
+func allItemsMatch <
+    C1: Container, C2: Container
+    where C1.ItemType == C2.ItemType, C1.ItemType: Equatable>
+    (someContainer: C1, _ anotherContainer: C2) -> Bool {}
+```
+
+*Not Preferred*
+```swift
+func allItemsMatch <
+    C1: Container, C2: Container
+    where C1.ItemType == C2.ItemType, C1.ItemType: Equatable >
+    (someContainer: C1, _ anotherContainer: C2) -> Bool {}
 ```
 
 ***
