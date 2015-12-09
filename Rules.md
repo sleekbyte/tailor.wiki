@@ -280,7 +280,7 @@ func something() -> (Int, Int)  -> (Int){
 
 ### [angle-bracket-whitespace](https://github.com/sleekbyte/tailor/issues/87)
 
-There should be no whitespace immediately before/after an opening chevron (`<`) and before the closing chevron (`>`).
+There should be no whitespace immediately before/after an opening chevron `<` and before the closing chevron `>`.
 
 #### Generics
 
@@ -567,7 +567,7 @@ let myConstant = 42¬
 ***
 
 ### [parentheses-whitespace](https://github.com/sleekbyte/tailor/issues/87)
-There should be no whitespace immediately before/after an opening parenthesis (`(`) and before the closing parenthesis (`)`).
+There should be no whitespace immediately before/after an opening parenthesis `(` and before the closing parenthesis `)`.
 
 #### Functions
 *Preferred*
@@ -603,14 +603,14 @@ let tuple = ( 5, 2 )
 *Preferred*
 ```swift
 if (someCondition) {
-...
+  ...
 }
 ```
 
 *Not Preferred*
 ```swift
-if ( true ) {
-...
+if ( someCondition ) {
+  ...
 }
 ```
 
@@ -618,16 +618,16 @@ if ( true ) {
 *Preferred*
 ```swift
 class SomeClass {
-    init() {
-    }
+  init() {
+  }
 }
 ```
 
 *Not Preferred*
 ```swift
 class SomeClass {
-    init ( ) {
-    }
+  init ( ) {
+  }
 }
 ```
 
