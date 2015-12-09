@@ -11,7 +11,7 @@
 * [ [comma-whitespace]](#comma-whitespace) Flag commas that are not left associated
 * [ [operator-whitespace]](#operator-whitespace) Flag operators that are not space delimited (only in operator declarations)
 * [ [leading-whitespace]](#leading-whitespace) Flag leading whitespace in a file
-* [ [parentheses-whitespace]](#parenthesis-whitespace) Check whitespace in and around parenthesis
+* [ [parentheses-whitespace]](#parentheses-whitespace) Check whitespace in and around parenthesis
 * [ [terminating-newline]](#terminating-newline) Single newline at end of source file
 * [ [trailing-whitespace]](#trailing-whitespace) Flag trailing whitespace
 * [ [comment-whitespace]](#comment-whitespace) Comment whitespace checks
