@@ -36,8 +36,9 @@
 * [ [multiple-imports]](#multiple-imports) One import per line
 * [ [terminating-semicolon]](#terminating-semicolon) Flag semicolon terminated statements
 * [ [todo-syntax]](#todo-syntax) Verify TODO syntax
+* [ [redundant-optional-binding]](#redundant-optional-binding) Flag redundant 'let'/'var' bindings in optional binding lists.
 
-**Total: 29**
+**Total: 30**
 
 ***
 
@@ -1579,4 +1580,30 @@ TODO comments should be defined separately using non-nested single line comments
 // TODO: Nested comments should not have TODOs // some comment
 
 //// TODO: Nested comments should not have TODOs
+```
+
+### [redundant-optional-binding](https://github.com/sleekbyte/tailor/issues/289)
+
+Optional binding lists should not have consecutive `var`/`let` bindings.  All constants must be preceded by at most one `let` binding.  All variables must be preceded by only one `var` binding.
+
+*Preferred*
+```swift
+if var a = a, b = b, c = c where c != 0 {
+    print("(a + b) / c = \((a + b) / c)")     // (a + b) / c = 5
+}
+
+if let a = a, b = b, var c = c where c != 0 {
+    print("(a + b) / c = \((a + b) / c)")     // (a + b) / c = 5
+}
+```
+
+*Not Preferred*
+```swift
+if var a = a, var b = b, var c = c where c != 0 {
+    print("(a + b) / c = \((a + b) / c)")     // (a + b) / c = 5
+}
+
+if let a = a, let b = b, var c = c where c != 0 {
+    print("(a + b) / c = \((a + b) / c)")     // (a + b) / c = 5
+}
 ```
