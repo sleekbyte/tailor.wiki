@@ -36,7 +36,7 @@
 * [ [multiple-imports]](#multiple-imports) One import per line
 * [ [terminating-semicolon]](#terminating-semicolon) Flag semicolon terminated statements
 * [ [todo-syntax]](#todo-syntax) Verify TODO syntax
-* [ [redundant-optional-binding]](#redundant-optional-binding) Flag redundant `let`/`var` bindings in optional binding lists.
+* [ [redundant-optional-binding]](#redundant-optional-binding) Flag redundant `let`/`var` bindings in optional binding lists
 
 **Total: 30**
 
