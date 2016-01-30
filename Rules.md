@@ -37,8 +37,9 @@
 * [ [terminating-semicolon]](#terminating-semicolon) Flag semicolon terminated statements
 * [ [todo-syntax]](#todo-syntax) Verify TODO syntax
 * [ [redundant-optional-binding]](#redundant-optional-binding) Flag redundant `let`/`var` bindings in optional binding lists
+* [ [trailing-closure]](#trailing-closure) Closures that are the last argument of a function should be passed using 'trailing closure' syntax.
 
-**Total: 30**
+**Total: 31**
 
 ***
 
@@ -1711,4 +1712,18 @@ if var a = a, var b = b, var c = c where c != 0 {
 if let a = a, let b = b, var c = c where c != 0 {
     print("(a + b) / c = \((a + b) / c)")     // (a + b) / c = 5
 }
+```
+
+### [trailing-closure](https://github.com/sleekbyte/tailor/issues/307)
+
+Closures that are the last argument of a function should be passed into the function using [trailing closure](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/Closures.html#//apple_ref/doc/uid/TP40014097-CH11-ID94) syntax.
+
+*Preferred*
+```swift
+reversed = names.sort { s1, s2 in return s1 > s2 }
+```
+
+*Not Preferred*
+```swift
+reversed = names.sort({ s1, s2 in return s1 > s2 })
 ```
