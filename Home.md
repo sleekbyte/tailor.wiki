@@ -4,8 +4,8 @@
   <a href="https://travis-ci.org/sleekbyte/tailor">
     <img src="https://travis-ci.org/sleekbyte/tailor.svg?branch=master" alt="Build Status">
   </a>
-  <a href="https://codecov.io/github/sleekbyte/tailor">
-    <img src="https://img.shields.io/codecov/c/github/sleekbyte/tailor/master.svg" alt="Code Coverage">
+  <a href="https://coveralls.io/github/sleekbyte/tailor">
+    <img src="https://coveralls.io/repos/github/sleekbyte/tailor/badge.svg" alt="Code Coverage">
   </a>
   <a href="https://www.codacy.com/app/sleekbot/tailor">
     <img src="https://img.shields.io/codacy/d6de692405d14aad98b479cef4c45724.svg" alt="Code Quality">
@@ -208,7 +208,11 @@ import Foundation; // tailor:disable
 ```
 
 ### Configuration
-The behavior of Tailor can be customized via the `.tailor.yml` configuration file. It enables you to include/exclude certain files and directories from analysis. You can tell Tailor which configuration file to use by specifying its file path via the `--config` CLI option. By default, Tailor will look for the configuration file in the directory where you will run Tailor from.
+The behavior of Tailor can be customized via the `.tailor.yml` configuration file. It enables you to 
+* include/exclude certain files and directories from analysis 
+* enable and disable specific analysis rules
+
+You can tell Tailor which configuration file to use by specifying its file path via the `--config` CLI option. By default, Tailor will look for the configuration file in the directory where you will run Tailor from.
 
 The file follows the [YAML 1.1](http://www.yaml.org/spec/1.1/) format.
 
@@ -231,6 +235,31 @@ exclude:
 * *Exclude* is given higher precedence than *Include*
 * Tailor recognizes the [Java Glob](https://docs.oracle.com/javase/tutorial/essential/io/fileOps.html#glob) syntax
 
+#### Enabling/Disabling rules
+Tailor allows you to individually disable (blacklist) or enable (whitelist) rules via the `except` and `only` labels.
+
+Here is an example showcasing how to enable certain rules:
+```YAML
+# Tailor will solely check for violations to the following rules
+only:
+    - upper-camel-case
+    - trailing-closure
+    - forced-type-cast
+    - redundant-parentheses
+```
+
+Here is an example showcasing how to disable certain rules:
+```YAML
+# Tailor will check for violations to all rules except for the following ones
+except:
+    - parenthesis-whitespace
+    - lower-camel-case
+```
+
+##### Notes
+* *only* is given precedence over *except*
+* Rules that are explicitly included/excluded via CLI will cause the `only`/`except` rules specified in `.tailor.yml` to be ignored
+
 ### Formatters
 
 Tailor's output format may be customized via the `-f`/`--format` option. The Xcode formatter is selected by default.
@@ -252,28 +281,30 @@ $ tailor main.swift
 Analyzed 1 file, skipped 0 files, and detected 5 violations (0 errors, 5 warnings).
 ```
 
-#### JSON Formatter
+#### [JSON](http://www.json.org) Formatter
 
-The `json` formatter outputs statistics for each file in a separate [JSON](http://www.json.org) object, and a final `summary` object indicating the parsing results and the violation counts.
+The `json` formatter outputs an array of violation messages for each file, and a `summary` object indicating the parsing results and the violation counts.
 
 ```
 $ tailor -f json main.swift
 {
-  "path": "/main.swift",
-  "violations": [
+  "files": [
     {
-      "severity": "warning",
-      "rule": "constant-naming",
-      "location": {
-        "line": 1,
-        "column": 5
-      },
-      "message": "Global Constant should be either lowerCamelCase or UpperCamelCase"
+      "path": "/main.swift",
+      "violations": [
+        {
+          "severity": "warning",
+          "rule": "constant-naming",
+          "location": {
+            "line": 1,
+            "column": 5
+          },
+          "message": "Global Constant should be either lowerCamelCase or UpperCamelCase"
+        }
+      ],
+      "parsed": true
     }
   ],
-  "parsed": true
-}
-{
   "summary": {
     "violations": 1,
     "warnings": 1,
@@ -317,6 +348,7 @@ Please review the [guidelines for contributing](https://github.com/sleekbyte/tai
 | [PMD](http://pmd.sourceforge.net) | [BSD-style](http://pmd.sourceforge.net/pmd-5.3.2/license.html) |
 | [JaCoCo](http://eclemma.org/jacoco/) | [Eclipse Public License v1.0](http://eclemma.org/license.html) |
 | [Codecov](https://codecov.io) | [Free for Open Source](https://codecov.io/#pricing) |
+| [Coveralls](https://coveralls.io) | [Free for Open Source](https://coveralls.io/pricing) |
 | [Bundler](http://bundler.io) | [MIT](https://github.com/bundler/bundler/blob/master/LICENSE.md) |
 | [Codacy](https://www.codacy.com) | [Free for Open Source](https://www.codacy.com/pricing) |
 | [System Rules](http://stefanbirkner.github.io/system-rules/) | [Common Public License 1.0](https://stefanbirkner.github.io/system-rules/license.html) |
