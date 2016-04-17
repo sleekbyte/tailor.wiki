@@ -323,7 +323,6 @@ func allItemsMatch <
     where C1.ItemType == C2.ItemType, C1.ItemType: Equatable >
     (someContainer: C1, _ anotherContainer: C2) -> Bool {}
 ```
-
 ***
 
 ### [colon-whitespace](https://github.com/sleekbyte/tailor/issues/89)
@@ -629,7 +628,6 @@ infix operator -+*{ precedence 70 associativity right }
 
 infix operator  -+* { precedence 70 associativity right }
 ```
-
 ***
 
 ### [leading-whitespace](https://github.com/sleekbyte/tailor/issues/115)
@@ -737,7 +735,6 @@ class SomeClass {
   }
 }
 ```
-
 ***
 
 ### [trailing-whitespace](https://github.com/sleekbyte/tailor/issues/113)
@@ -1159,7 +1156,6 @@ items.map() {
   item in item.transform()
 }
 ```
-
 ***
 
 ### [brace-style](https://github.com/sleekbyte/tailor/issues/86)
@@ -1490,7 +1486,6 @@ extension someExtension
 {
 }
 ```
-
 ***
 
 ### [forced-type-cast](https://github.com/sleekbyte/tailor/issues/114)
@@ -1663,6 +1658,7 @@ repeat {
 
 } while true;
 ```
+***
 
 ### [todo-syntax](https://github.com/sleekbyte/tailor/issues/68)
 TODO comments should be defined separately using non-nested single line comments. They should adhere to the `<TODO: description>` or `<TODO(developer-name): description>` syntax. Empty TODO comments will be flagged.
@@ -1687,6 +1683,7 @@ TODO comments should be defined separately using non-nested single line comments
 
 //// TODO: Nested comments should not have TODOs
 ```
+***
 
 ### [redundant-optional-binding](https://github.com/sleekbyte/tailor/issues/289)
 
@@ -1713,6 +1710,7 @@ if let a = a, let b = b, var c = c where c != 0 {
     print("(a + b) / c = \((a + b) / c)")     // (a + b) / c = 5
 }
 ```
+***
 
 ### [trailing-closure](https://github.com/sleekbyte/tailor/issues/307)
 
