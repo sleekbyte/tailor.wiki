@@ -134,6 +134,7 @@ protocol someprotocol {
 	// protocol definition goes here
 }
 ```
+
 ***
 
 ### [lower-camel-case](https://github.com/sleekbyte/tailor/issues/9)
@@ -161,6 +162,7 @@ var someVariable = someValue
 ```swift
 var Some_Var1able = someValue
 ```
+
 ***
 
 ### [constant-naming](https://github.com/sleekbyte/tailor/issues/12)
@@ -176,6 +178,7 @@ let maxHeight = 42
 ```swift
 let max_height = 42
 ```
+
 ***
 
 ### [constant-k-prefix](https://github.com/sleekbyte/tailor/issues/11)
@@ -191,6 +194,7 @@ let MaxHeight = 42
 ```swift
 let kMaxHeight = 42
 ```
+
 ***
 
 ### [arrow-whitespace](https://github.com/sleekbyte/tailor/issues/89)
@@ -323,6 +327,7 @@ func allItemsMatch <
     where C1.ItemType == C2.ItemType, C1.ItemType: Equatable >
     (someContainer: C1, _ anotherContainer: C2) -> Bool {}
 ```
+
 ***
 
 ### [colon-whitespace](https://github.com/sleekbyte/tailor/issues/89)
@@ -446,6 +451,7 @@ var x = condition ? a : b
 var x = condition ? a: b
 var x = condition ? a   : b
 ```
+
 ***
 
 ### [comma-whitespace](https://github.com/sleekbyte/tailor/issues/89)
@@ -628,6 +634,7 @@ infix operator -+*{ precedence 70 associativity right }
 
 infix operator  -+* { precedence 70 associativity right }
 ```
+
 ***
 
 ### [leading-whitespace](https://github.com/sleekbyte/tailor/issues/115)
@@ -646,6 +653,7 @@ Verify that source files begin with a non-whitespace character.
 ```swift
 1 ••import Foundation
 ```
+
 ***
 
 ### [terminating-newline](https://github.com/sleekbyte/tailor/issues/122)
@@ -669,6 +677,7 @@ let myConstant = 42¬
 ¬
 <EOF>
 ```
+
 ***
 
 ### [parentheses-whitespace](https://github.com/sleekbyte/tailor/issues/87)
@@ -735,6 +744,7 @@ class SomeClass {
   }
 }
 ```
+
 ***
 
 ### [trailing-whitespace](https://github.com/sleekbyte/tailor/issues/113)
@@ -749,6 +759,7 @@ let number = 42¬
 ```swift
 let number = 42••¬
 ```
+
 ***
 
 ### [comment-whitespace](https://github.com/sleekbyte/tailor/issues/89)
@@ -786,6 +797,7 @@ multi-line comment*/
 /**This is a multi-line
 documentation comment */
 ```
+
 ***
 
 ### [function-whitespace](https://github.com/sleekbyte/tailor/issues/89)
@@ -849,6 +861,7 @@ func function5() {
   // something goes here
 }
 ```
+
 ***
 
 ### [max-class-length](https://github.com/sleekbyte/tailor/issues/14)
@@ -864,6 +877,7 @@ For example, limiting classes to 2 lines would trigger a violation for the follo
 3
 4 }
 ```
+
 ***
 
 ### [max-closure-length](https://github.com/sleekbyte/tailor/issues/14)
@@ -879,6 +893,7 @@ For example, limiting closures to 2 lines would trigger a violation for the foll
 3     return s1 > s2
 4 })
 ```
+
 ***
 
 ### [max-file-length](https://github.com/sleekbyte/tailor/issues/14)
@@ -893,6 +908,7 @@ For example, limiting files to 2 lines would trigger a violation for the followi
 2 let myWorld = " world!"
 3 println(myHello + myWorld)
 ```
+
 ***
 
 ### [max-function-length](https://github.com/sleekbyte/tailor/issues/14)
@@ -908,6 +924,7 @@ For example, limiting functions to 2 lines would trigger a violation for the fol
 3     println("Hello, world!")
 4 }
 ```
+
 ***
 
 ### [max-struct-length](https://github.com/sleekbyte/tailor/issues/14)
@@ -923,6 +940,7 @@ For example, limiting structs to 2 lines would trigger a violation for the follo
 3
 4 }
 ```
+
 ***
 
 ### [max-line-length](https://github.com/sleekbyte/tailor/issues/13)
@@ -935,6 +953,7 @@ For example, limiting lines to 10 characters would trigger a violation for the f
 ```swift
 let hello = 42
 ```
+
 ***
 
 ### [max-name-length](https://github.com/sleekbyte/tailor/issues/13)
@@ -948,6 +967,7 @@ For example, limiting names to 10 characters would trigger a violation for the f
 ```swift
 let my12CharName = 42
 ```
+
 ***
 
 ### [min-name-length](https://github.com/sleekbyte/tailor/issues/90)
@@ -961,6 +981,7 @@ For example, limiting names to at least 3 characters would trigger a violation f
 ```swift
 let a = 42
 ```
+
 ***
 
 ### [redundant-parentheses](https://github.com/sleekbyte/tailor/issues/72)
@@ -1156,6 +1177,7 @@ items.map() {
   item in item.transform()
 }
 ```
+
 ***
 
 ### [brace-style](https://github.com/sleekbyte/tailor/issues/86)
@@ -1486,6 +1508,7 @@ extension someExtension
 {
 }
 ```
+
 ***
 
 ### [forced-type-cast](https://github.com/sleekbyte/tailor/issues/114)
@@ -1503,6 +1526,7 @@ if let movie = item as? Movie {
 let movie = item as! Movie
 print("Movie: '\(movie.name)', dir. \(movie.director)")
 ```
+
 ***
 
 ### [multiple-imports](https://github.com/sleekbyte/tailor/issues/66)
@@ -1518,6 +1542,7 @@ import Cocoa
 ```swift
 import Foundation; import Cocoa
 ```
+
 ***
 
 ### [terminating-semicolon](https://github.com/sleekbyte/tailor/issues/10)
@@ -1658,6 +1683,7 @@ repeat {
 
 } while true;
 ```
+
 ***
 
 ### [todo-syntax](https://github.com/sleekbyte/tailor/issues/68)
@@ -1683,6 +1709,7 @@ TODO comments should be defined separately using non-nested single line comments
 
 //// TODO: Nested comments should not have TODOs
 ```
+
 ***
 
 ### [redundant-optional-binding](https://github.com/sleekbyte/tailor/issues/289)
@@ -1710,6 +1737,7 @@ if let a = a, let b = b, var c = c where c != 0 {
     print("(a + b) / c = \((a + b) / c)")     // (a + b) / c = 5
 }
 ```
+
 ***
 
 ### [trailing-closure](https://github.com/sleekbyte/tailor/issues/307)
