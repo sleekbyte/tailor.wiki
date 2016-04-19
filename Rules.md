@@ -49,6 +49,7 @@
 #### Class names
 
 *Preferred*
+
 ```swift
 class SomeClass {
 	// class definition goes here
@@ -58,7 +59,9 @@ class SomeClass : SomeSuperClass {
 	// class definition goes here
 }
 ```
+
 *Not Preferred*
+
 ```swift
 class invalidClassName {
 	// class definition goes here
@@ -71,12 +74,15 @@ class inval1dCla$$Name : SomeSuperClass {
 #### Enumeration types
 
 *Preferred*
+
 ```swift
 enum SomeEnumeration {
 	// enumeration definition goes here
 }
 ```
+
 *Not Preferred*
+
 ```swift
 enum S0me_Enumer4t!on {
 	// enumeration definition goes here
@@ -86,6 +92,7 @@ enum S0me_Enumer4t!on {
 #### Enumeration values
 
 *Preferred*
+
 ```swift
 enum CompassPoint {
 	case North
@@ -96,6 +103,7 @@ enum CompassPoint {
 ```
 
 *Not Preferred*
+
 ```swift
 enum CompassPoint {
 	case N0rth
@@ -108,12 +116,15 @@ enum CompassPoint {
 #### Struct names
 
 *Preferred*
+
 ```swift
 struct SomeStructure {
 	// structure definition goes here
 }
 ```
+
 *Not Preferred*
+
 ```swift
 struct Some-Structure {
 	// structure definition goes here
@@ -123,12 +134,15 @@ struct Some-Structure {
 #### Protocol names
 
 *Preferred*
+
 ```swift
 protocol SomeProtocol {
 	// protocol definition goes here
 }
 ```
+
 *Not Preferred*
+
 ```swift
 protocol someprotocol {
 	// protocol definition goes here
@@ -140,13 +154,16 @@ protocol someprotocol {
 ### [lower-camel-case](https://github.com/sleekbyte/tailor/issues/9)
 [`method`](#method-and-selector-names) and [`var`](#variable-names) names should follow *lowerCamelCase* naming convention: first letter of the entire word is lowercase, but subsequent first letters are uppercase.
 #### Method and selector names
+
 *Preferred*
 ```swift
 func someMethod() {
 	// method definition goes here
 }
 ```
+
 *Not Preferred*
+
 ```swift
 func some-method() {
 	// method definition goes here
@@ -154,11 +171,15 @@ func some-method() {
 ```
 
 #### Variable names
+
 *Preferred*
+
 ```swift
 var someVariable = someValue
 ```
+
 *Not Preferred*
+
 ```swift
 var Some_Var1able = someValue
 ```
@@ -169,12 +190,14 @@ var Some_Var1able = someValue
 Global constants should follow either *UpperCamelCase* or *lowerCamelCase* naming conventions. Local constants should follow *lowerCamelCase* naming conventions.
 
 *Preferred*
+
 ```swift
 let MaxHeight = 42
 let maxHeight = 42
 ```
 
 *Not Preferred*
+
 ```swift
 let max_height = 42
 ```
@@ -185,12 +208,14 @@ let max_height = 42
 Flag "k-prefixed" constants.
 
 *Preferred*
+
 ```swift
 let maxHeight = 42
 let MaxHeight = 42
 ```
 
 *Not Preferred*
+
 ```swift
 let kMaxHeight = 42
 ```
@@ -233,6 +258,7 @@ class SomeClass: SomeSuperClass{
 ```
 
 #### Subscript declarations
+
 *Preferred*
 
 ```swift
@@ -291,6 +317,7 @@ There should be no whitespace immediately before/after an opening chevron `<` an
 #### Generics
 
 *Preferred*
+
 ```swift
 func simpleMax<T: Comparable>(x: T, _ y: T) -> T {
     if x < y {
@@ -301,6 +328,7 @@ func simpleMax<T: Comparable>(x: T, _ y: T) -> T {
 ```
 
 *Not Preferred*
+
 ```swift
 func simpleMax < T: Comparable >(x: T, _ y: T) -> T {
     if x < y {
@@ -313,6 +341,7 @@ func simpleMax < T: Comparable >(x: T, _ y: T) -> T {
 #### Requirement list
 
 *Preferred*
+
 ```swift
 func allItemsMatch<
     C1: Container, C2: Container
@@ -321,6 +350,7 @@ func allItemsMatch<
 ```
 
 *Not Preferred*
+
 ```swift
 func allItemsMatch <
     C1: Container, C2: Container
@@ -341,10 +371,13 @@ However, for [conditional expressions](#conditional-expressions) there should be
 #### Variable declarations
 
 *Preferred*
+
 ```swift
 var x: Int = 2
 ```
+
 *Not Preferred*
+
 ```swift
 var x : Int
 var y:   String
@@ -352,12 +385,14 @@ var y:   String
 #### Dictionary literals and types
 
 *Preferred*
+
 ```swift
 var x = [ 'key1': 1, 'key2': 2 ]
 var y: [ Int: String ]
 ```
 
 *Not Preferred*
+
 ```swift
 var x = [ 'key1' : 1, 'key2':  3]
 var y: [ Int :    String ]
@@ -366,6 +401,7 @@ var y: [ Int :    String ]
 #### Case statements
 
 *Preferred*
+
 ```swift
 switch character {
 case "a": doSomething(a);
@@ -374,6 +410,7 @@ default: alert();
 ```
 
 *Not Preferred*
+
 ```swift
 switch character {
 case "a" : doSomething(a);
@@ -384,6 +421,7 @@ default:     alert();
 #### Class, Struct, Protocol, and Extension declarations
 
 *Preferred*
+
 ```swift
 class ClassName: BaseClass {
 }
@@ -399,6 +437,7 @@ extension TypeName: ProtocolName {
 ```
 
 *Not Preferred*
+
 ```swift
 class ClassName : BaseClass {
 }
@@ -416,11 +455,13 @@ extension TypeName : ProtocolName {
 #### Tuple declarations
 
 *Preferred*
+
 ```swift
 var y = (key: 1, value: 2)
 ```
 
 *Not Preferred*
+
 ```swift
 var y = (key:1, value : 2)
 ```
@@ -428,12 +469,14 @@ var y = (key:1, value : 2)
 #### Function declarations
 
 *Preferred*
+
 ```swift
 func someFunction<T: SomeClass, U: SomeProtocol>(someT: T, someU: U) {
 }
 ```
 
 *Not Preferred*
+
 ```swift
 func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
 }
@@ -442,11 +485,13 @@ func someFunction<T : SomeClass, U:SomeProtocol>(someT: T, someU: U) {
 #### Conditional expressions
 
 *Preferred*
+
 ```swift
 var x = condition ? a : b
 ```
 
 *Not Preferred*
+
 ```swift
 var x = condition ? a: b
 var x = condition ? a   : b
@@ -641,11 +686,13 @@ infix operator  -+* { precedence 70 associativity right }
 Verify that source files begin with a non-whitespace character.
 
 *Preferred*
+
 ```swift
 1 import Foundation
 ```
 
 *Not Preferred*
+
 ```swift
 1 ¬
 2 import Foundation
@@ -662,12 +709,14 @@ Verify that source files terminate with exactly one `\n` character. This ensures
 Swift source files should terminate with exactly 1 `\n` character, not 0 nor more than 1.
 
 *Preferred*
+
 ```swift
 let myConstant = 42¬
 <EOF>
 ```
 
 *Not Preferred*
+
 ```swift
 let myConstant = 42<EOF>
 ```
@@ -684,7 +733,9 @@ let myConstant = 42¬
 There should be no whitespace immediately before/after an opening parenthesis `(` and before the closing parenthesis `)`.
 
 #### Functions
+
 *Preferred*
+
 ```swift
 func sum(a: Int, b: Int) -> Int {
   return a + b;
@@ -694,6 +745,7 @@ print("Hello, World!")
 ```
 
 *Not Preferred*
+
 ```swift
 func sum ( a: Int, b: Int ) -> Int {
   return a + b;
@@ -703,18 +755,23 @@ print( "Hello, World!" )
 ```
 
 #### Tuples
+
 *Preferred*
+
 ```swift
 let tuple = (5, 2)
 ```
 
 *Not Preferred*
+
 ```swift
 let tuple = ( 5, 2 )
 ```
 
 #### Conditionals
+
 *Preferred*
+
 ```swift
 if (someCondition) {
   ...
@@ -722,6 +779,7 @@ if (someCondition) {
 ```
 
 *Not Preferred*
+
 ```swift
 if ( someCondition ) {
   ...
@@ -729,7 +787,9 @@ if ( someCondition ) {
 ```
 
 #### Initializers
+
 *Preferred*
+
 ```swift
 class SomeClass {
   init() {
@@ -738,6 +798,7 @@ class SomeClass {
 ```
 
 *Not Preferred*
+
 ```swift
 class SomeClass {
   init ( ) {
@@ -751,11 +812,13 @@ class SomeClass {
 Flag whitespace after the last non-whitespace character on each line until the newline.
 
 *Preferred*
+
 ```swift
 let number = 42¬
 ```
 
 *Not Preferred*
+
 ```swift
 let number = 42••¬
 ```
@@ -767,6 +830,7 @@ let number = 42••¬
 Prefer _at least one_ whitespace character after a comment opening symbol (`//`, `///`, `/*`, or `/**`) and _at least one_ whitespace character before a comment closing symbol (`*/`).
 
 *Preferred*
+
 ```swift
 // This is a comment
 
@@ -786,6 +850,7 @@ comment
 ```
 
 *Not Preferred*
+
 ```swift
 //This is a comment
 
@@ -837,6 +902,7 @@ func function5() {
 ```
 
 *Not Preferred*
+
 ```swift
 func function1() {
   var text = 1
@@ -994,6 +1060,7 @@ Additionally, method calls with no parameters and a trailing closure should not 
 - if, else if statement
 
 *Preferred*
+
 ```swift
 if SomeCondition {
 
@@ -1002,6 +1069,7 @@ if SomeCondition {
 ```
 
 *Not Preferred*
+
 ```swift
 if (SomeCondition) {
 
@@ -1012,6 +1080,7 @@ if (SomeCondition) {
 - switch statement
 
 *Preferred*
+
 ```swift
 switch SomeData {
 	default:
@@ -1020,6 +1089,7 @@ switch SomeData {
 ```
 
 *Not Preferred*
+
 ```swift
 switch (SomeData) {
 	default:
@@ -1030,6 +1100,7 @@ switch (SomeData) {
 - for loop
 
 *Preferred*
+
 ```swift
 for var i = 0; i < 10; i+=1 {
 
@@ -1037,6 +1108,7 @@ for var i = 0; i < 10; i+=1 {
 ```
 
 *Not Preferred*
+
 ```swift
 for (var i = 0; i < 10; i+=1) {
 
@@ -1046,6 +1118,7 @@ for (var i = 0; i < 10; i+=1) {
 - while loop
 
 *Preferred*
+
 ```swift
 while SomeCondition {
 
@@ -1053,6 +1126,7 @@ while SomeCondition {
 ```
 
 *Not Preferred*
+
 ```swift
 while (SomeCondition) {
 
@@ -1062,6 +1136,7 @@ while (SomeCondition) {
 - repeat-while loop
 
 *Preferred*
+
 ```swift
 repeat {
 
@@ -1069,6 +1144,7 @@ repeat {
 ```
 
 *Not Preferred*
+
 ```swift
 repeat {
 
@@ -1078,11 +1154,13 @@ repeat {
 - guard clause
 
 *Preferred*
+
 ```swift
 guard true else {   }
 ```
 
 *Not Preferred*
+
 ```swift
 guard (true) else {   }
 ```
@@ -1091,6 +1169,7 @@ guard (true) else {   }
 - do/catch statement
 
 *Preferred*
+
 ```swift
 do  {
 
@@ -1100,6 +1179,7 @@ do  {
 ```
 
 *Not Preferred*
+
 ```swift
 do  {
 
@@ -1111,11 +1191,13 @@ do  {
 - throw statement
 
 *Preferred*
+
 ```swift
 throw SomeException
 ```
 
 *Not Preferred*
+
 ```swift
 throw (SomeException)
 ```
@@ -1125,11 +1207,13 @@ throw (SomeException)
 - array items
 
 *Preferred*
+
 ```swift
 var shoppingList: [String] = ["Eggs", "Milk"]
 ```
 
 *Not Preferred*
+
 ```swift
 var shoppingList: [String] = [("Eggs"), ("Milk")]
 ```
@@ -1137,11 +1221,13 @@ var shoppingList: [String] = [("Eggs"), ("Milk")]
 - dictionary items
 
 *Preferred*
+
 ```swift
 var airports: [String: String] = ["YYZ": "Toronto Pearson", "DUB": "Dublin"]
 ```
 
 *Not Preferred*
+
 ```swift
 var airports: [String: String] = [("YYZ"): ("Toronto Pearson"), ("DUB"): ("Dublin")]
 ```
@@ -1149,6 +1235,7 @@ var airports: [String: String] = [("YYZ"): ("Toronto Pearson"), ("DUB"): ("Dubli
 - initializer patterns
 
 *Preferred*
+
 ```swift
 var x: Int = 2
 var y: String = "Sleekbyte"
@@ -1156,6 +1243,7 @@ var x = 2
 ```
 
 *Not Preferred*
+
 ```swift
 var x: Int = (2)
 var y: String = ("Sleekbyte")
@@ -1165,6 +1253,7 @@ var x = (2)
 #### Method calls
 
 *Preferred*
+
 ```swift
 items.map {
   item in item.transform()
@@ -1172,6 +1261,7 @@ items.map {
 ```
 
 *Not Preferred*
+
 ```swift
 items.map() {
   item in item.transform()
@@ -1199,6 +1289,7 @@ each construct has its opening brace one the same line along with the same inden
 #### Classes
 
 *Preferred*
+
 ```swift
 class SomeClass {
 }
@@ -1206,7 +1297,9 @@ class SomeClass {
 class SomeClass: SomeSuperClass {
 }
 ```
+
 *Not Preferred*
+
 ```swift
 class SomeClass
 {
@@ -1219,6 +1312,7 @@ class SomeClass: SomeSuperClass{
 #### Structs
 
 *Preferred*
+
 ```swift
 struct SomeStruct {
 }
@@ -1226,7 +1320,9 @@ struct SomeStruct {
 struct SomeStruct : SomeParentStruct {
 }
 ```
+
 *Not Preferred*
+
 ```swift
 struct SomeStruct
 {
@@ -1239,6 +1335,7 @@ struct SomeStruct : SomeParentStruct  {
 #### Functions
 
 *Preferred*
+
 ```swift
 func someMethod() {
 }
@@ -1248,6 +1345,7 @@ func someOtherFunction () -> () {
 ```
 
 *Not Preferred*
+
 ```swift
 func someMethod()
 {
@@ -1263,6 +1361,7 @@ func someOtherFunction () -> ()
 - if, else if, and else statement
 
 *Preferred*
+
 ```swift
 if SomeCondition {
 
@@ -1272,6 +1371,7 @@ if SomeCondition {
 ```
 
 *Not Preferred*
+
 ```swift
 if SomeCondition
 {
@@ -1288,6 +1388,7 @@ else
 - switch statement
 
 *Preferred*
+
 ```swift
 switch SomeData {
 	default:
@@ -1296,6 +1397,7 @@ switch SomeData {
 ```
 
 *Not Preferred*
+
 ```swift
 switch SomeData
 {
@@ -1307,6 +1409,7 @@ switch SomeData
 - for loop
 
 *Preferred*
+
 ```swift
 for var i = 0; i < 10; i+=1 {
 
@@ -1314,6 +1417,7 @@ for var i = 0; i < 10; i+=1 {
 ```
 
 *Not Preferred*
+
 ```swift
 for var i = 0; i < 10; i+=1
 {
@@ -1324,6 +1428,7 @@ for var i = 0; i < 10; i+=1
 - while loop
 
 *Preferred*
+
 ```swift
 while SomeCondition {
 
@@ -1331,6 +1436,7 @@ while SomeCondition {
 ```
 
 *Not Preferred*
+
 ```swift
 while SomeCondition
 {
@@ -1341,6 +1447,7 @@ while SomeCondition
 - repeat-while loop
 
 *Preferred*
+
 ```swift
 repeat {
 
@@ -1348,6 +1455,7 @@ repeat {
 ```
 
 *Not Preferred*
+
 ```swift
 repeat
 {
@@ -1358,6 +1466,7 @@ repeat
 #### Initializers
 
 *Preferred*
+
 ```swift
 init(someParameter:Double, someOtherParameter:Double) {
    self.someMember = someParameter
@@ -1366,6 +1475,7 @@ init(someParameter:Double, someOtherParameter:Double) {
 ```
 
 *Not Preferred*
+
 ```swift
 init(someParameter:Double, someOtherParameter:Double)
 {
@@ -1377,6 +1487,7 @@ init(someParameter:Double, someOtherParameter:Double)
 #### Protocols
 
 *Preferred*
+
 ```swift
 protocol SomeProtocol {
 
@@ -1388,6 +1499,7 @@ protocol SomeOtherProtocol : X {
 ```
 
 *Not Preferred*
+
 ```swift
 protocol SomeProtocol
 {
@@ -1403,6 +1515,7 @@ protocol SomeOtherProtocol : X
 #### Enums
 
 *Preferred*
+
 ```swift
 enum SomeEnum {
     case A, B, C, D
@@ -1421,6 +1534,7 @@ enum SomeEnum: Int {
 ```
 
 *Not Preferred*
+
 ```swift
 enum SomeEnum
 {
@@ -1444,6 +1558,7 @@ enum SomeEnum: Int
 #### Closures
 
 *Preferred*
+
 ```swift
 func someFunction () -> () {
 // closure
@@ -1451,6 +1566,7 @@ func someFunction () -> () {
 ```
 
 *Not Preferred*
+
 ```swift
 func someFunction () -> ()
 {
@@ -1463,6 +1579,7 @@ func someFunction () -> ()
 - set
 
 *Preferred*
+
 ```swift
 set {
     oldValue = newValue / 2
@@ -1470,6 +1587,7 @@ set {
 ```
 
 *Not Preferred*
+
 ```swift
 set
 {
@@ -1480,6 +1598,7 @@ set
 - get
 
 *Preferred*
+
 ```swift
 get {
     return value * 2
@@ -1487,6 +1606,7 @@ get {
 ```
 
 *Not Preferred*
+
 ```swift
 get
 {
@@ -1497,12 +1617,14 @@ get
 #### Extensions
 
 *Preferred*
+
 ```swift
 extension someExtension {
 }
 ```
 
 *Not Preferred*
+
 ```swift
 extension someExtension
 {
@@ -1515,6 +1637,7 @@ extension someExtension
 Avoid using the forced form of the type cast operator (`as!`) because Swift is not able to determine at compile time if the type conversion will succeed.  In the event of an unsuccessful conversion, a runtime error will be triggered. The conditional form of the type cast operator (`as?`) is safer and should be used when possible.
 
 *Preferred*
+
 ```swift
 if let movie = item as? Movie {
     print("Movie: '\(movie.name)', dir. \(movie.director)")
@@ -1522,6 +1645,7 @@ if let movie = item as? Movie {
 ```
 
 *Not Preferred*
+
 ```swift
 let movie = item as! Movie
 print("Movie: '\(movie.name)', dir. \(movie.director)")
@@ -1533,12 +1657,14 @@ print("Movie: '\(movie.name)', dir. \(movie.director)")
 Multiple `import` statements should not be defined on a single line.
 
 *Preferred*
+
 ```swift
 import Foundation
 import Cocoa
 ```
 
 *Not Preferred*
+
 ```swift
 import Foundation; import Cocoa
 ```
@@ -1550,19 +1676,24 @@ import Foundation; import Cocoa
 Swift does not require a semicolon after each statement in your code unless you wish to combine multiple statements on a single line. Do not write multiple statements on a single line separated with semicolons.
 
 #### Imports
+
 *Preferred*
+
 ```swift
 import Foundation
 ```
 
 *Not Preferred*
+
 ```swift
 import Foundation;
 ```
 
 
 #### Enums and enum cases
+
 *Preferred*
+
 ```swift
 enum CompassPoint {
 	case North
@@ -1574,6 +1705,7 @@ enum CompassPoint {
 
 
 *Not Preferred*
+
 ```swift
 enum CompassPoint {
 	case North;
@@ -1584,7 +1716,9 @@ enum CompassPoint {
 ```
 
 #### Protocols
+
 *Preferred*
+
 ```swift
 protocol SomeProtocol {
 	var SomeMethod: String { get }
@@ -1595,6 +1729,7 @@ protocol SomeProtocol {
 ```
 
 *Not Preferred*
+
 ```swift
 protocol SomeProtocol {
 	var SomeMethod: String { get };
@@ -1605,7 +1740,9 @@ protocol SomeProtocol {
 ```
 
 #### Extensions
+
 *Preferred*
+
 ```swift
 extension SomeType {
 
@@ -1613,6 +1750,7 @@ extension SomeType {
 ```
 
 *Not Preferred*
+
 ```swift
 extension SomeType {
 
@@ -1620,7 +1758,9 @@ extension SomeType {
 ```
 
 #### Structs
+
 *Preferred*
+
 ```swift
 struct DemoStruct {
         var x: String // variables
@@ -1628,6 +1768,7 @@ struct DemoStruct {
 ```
 
 *Not Preferred*
+
 ```swift
 struct DemoStruct {
         var x: String // variables
@@ -1635,7 +1776,9 @@ struct DemoStruct {
 ```
 
 #### Classes
+
 *Preferred*
+
 ```swift
 class SomeClass {
 	let b = 2 // constants
@@ -1643,6 +1786,7 @@ class SomeClass {
 ```
 
 *Not Preferred*
+
 ```swift
 class SomeClass {
 	let b = 2 // constants
@@ -1650,7 +1794,9 @@ class SomeClass {
 ```
 
 #### Loops
+
 *Preferred*
+
 ```swift
 // while loop
 while true {
@@ -1668,6 +1814,7 @@ repeat {
 ```
 
 *Not Preferred*
+
 ```swift
 // while loop
 while true {
@@ -1690,12 +1837,14 @@ repeat {
 TODO comments should be defined separately using non-nested single line comments. They should adhere to the `<TODO: description>` or `<TODO(developer-name): description>` syntax. Empty TODO comments will be flagged.
 
 *Preferred*
+
 ```swift
 // TODO: <insert mandatory todo comment>
 // TODO(dev-name): <insert mandatory todo comment>
 ```
 
 *Not Preferred*
+
 ```swift
 // TODO:
 
@@ -1717,6 +1866,7 @@ TODO comments should be defined separately using non-nested single line comments
 Optional binding lists should not have consecutive `var`/`let` bindings.  All constants must be preceded by at most one `let` binding.  All variables must be preceded by only one `var` binding.
 
 *Preferred*
+
 ```swift
 if var a = a, b = b, c = c where c != 0 {
     print("(a + b) / c = \((a + b) / c)")     // (a + b) / c = 5
@@ -1728,6 +1878,7 @@ if let a = a, b = b, var c = c where c != 0 {
 ```
 
 *Not Preferred*
+
 ```swift
 if var a = a, var b = b, var c = c where c != 0 {
     print("(a + b) / c = \((a + b) / c)")     // (a + b) / c = 5
@@ -1745,11 +1896,13 @@ if let a = a, let b = b, var c = c where c != 0 {
 Closures that are the last argument of a function should be passed into the function using [trailing closure](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/Closures.html#//apple_ref/doc/uid/TP40014097-CH11-ID94) syntax.
 
 *Preferred*
+
 ```swift
 reversed = names.sort { s1, s2 in return s1 > s2 }
 ```
 
 *Not Preferred*
+
 ```swift
 reversed = names.sort({ s1, s2 in return s1 > s2 })
 ```
