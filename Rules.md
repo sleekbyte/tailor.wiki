@@ -314,6 +314,7 @@ func something() -> (Int, Int)  -> (Int){
 
 There should be no whitespace immediately before/after an opening chevron `<` and before the closing chevron `>`.
 
+ 
 #### Generics
 
 *Preferred*
@@ -356,6 +357,24 @@ func allItemsMatch <
     C1: Container, C2: Container
     where C1.ItemType == C2.ItemType, C1.ItemType: Equatable >
     (someContainer: C1, _ anotherContainer: C2) -> Bool {}
+```
+
+#### Operator Declarations
+
+An exception to this rule is made for operator declarations. The opening angle bracket (if used) in an operator declaration must have a single space preceding it.
+
+*Preferred*
+
+```swift
+func ++< <T where T: Comparable>(op1: T, op2: T) -> Bool {
+}
+```
+
+*Not Preferred*
+
+```swift
+func ++<<T where T: Comparable>(op1: T, op2: T) -> Bool {
+}
 ```
 
 ***
