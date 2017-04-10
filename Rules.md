@@ -129,7 +129,7 @@ protocol someprotocol {
 ***
 
 ### [lower-camel-case](https://github.com/sleekbyte/tailor/issues/9)
-[`method`](#method-and-selector-names), [`var`](#variable-names), and [enum value](#enumeration-values) names should follow *lowerCamelCase* naming convention: first letter of the entire word is lowercase, but subsequent first letters are uppercase.
+[`method`](#method-and-selector-names), [`var`](#variable-names), and [`enum value`](#enumeration-values) names should follow *lowerCamelCase* naming convention: first letter of the entire word is lowercase, but subsequent first letters are uppercase.
 #### Method and selector names
 
 *Preferred*
