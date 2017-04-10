@@ -44,7 +44,7 @@
 ***
 
 ### [upper-camel-case](https://github.com/sleekbyte/tailor/issues/8)
-[`class`](#class-names), [`enum`](#enumeration-types), [enum value](#enumeration-values), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention : several words are joined together, and the first letter of every word is capitalized.
+[`class`](#class-names), [`enum`](#enumeration-types), [`struct`](#struct-names), and [`protocol`](#protocol-names) names should follow *UpperCamelCase* naming convention : several words are joined together, and the first letter of every word is capitalized.
 
 #### Class names
 
@@ -71,6 +71,7 @@ class inval1dCla$$Name : SomeSuperClass {
 	// class definition goes here
 }
 ```
+
 #### Enumeration types
 
 *Preferred*
@@ -86,30 +87,6 @@ enum SomeEnumeration {
 ```swift
 enum S0me_Enumer4t!on {
 	// enumeration definition goes here
-}
-```
-
-#### Enumeration values
-
-*Preferred*
-
-```swift
-enum CompassPoint {
-	case North
-	case South
-	case East
-	case West
-}
-```
-
-*Not Preferred*
-
-```swift
-enum CompassPoint {
-	case N0rth
-	case Sou-th
-	case EAST
-	case We_$t
 }
 ```
 
@@ -152,7 +129,7 @@ protocol someprotocol {
 ***
 
 ### [lower-camel-case](https://github.com/sleekbyte/tailor/issues/9)
-[`method`](#method-and-selector-names) and [`var`](#variable-names) names should follow *lowerCamelCase* naming convention: first letter of the entire word is lowercase, but subsequent first letters are uppercase.
+[`method`](#method-and-selector-names), [`var`](#variable-names), and [enum value](#enumeration-values) names should follow *lowerCamelCase* naming convention: first letter of the entire word is lowercase, but subsequent first letters are uppercase.
 #### Method and selector names
 
 *Preferred*
@@ -182,6 +159,30 @@ var someVariable = someValue
 
 ```swift
 var Some_Var1able = someValue
+```
+
+#### Enumeration values
+
+*Preferred*
+
+```swift
+enum CompassPoint {
+	case north
+	case south
+	case east
+	case west
+}
+```
+
+*Not Preferred*
+
+```swift
+enum CompassPoint {
+	case N0rth
+	case Sou-th
+	case East
+	case WEST
+}
 ```
 
 ***
